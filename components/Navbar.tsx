@@ -5,14 +5,27 @@ import { useTranslations } from 'next-intl';
 import { Menu, X } from 'lucide-react';
 import Logo from '@/components/ui/Logo';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
+import { Link, usePathname } from '@/lib/navigation';
 
-// Section anchors on the home page for now. They become real pages in Phase 2.
+// Pages use the locale-aware Link; "#contact" stays a plain anchor to the footer of the current page
+// until the contact page exists (Phase 3).
 const NAV_LINKS = [
-  { key: 'solutions', href: '#solutions' },
-  { key: 'projects',  href: '#projects'  },
-  { key: 'process',   href: '#process'   },
-  { key: 'contact',   href: '#contact'   },
+  { key: 'solutions', href: '/services' },
+  { key: 'projects',  href: '/projects' },
+  { key: 'about',     href: '/about'    },
+  { key: 'contact',   href: '#contact'  },
 ] as const;
+
+function NavLink({ href, className, onClick, children }: { href: string; className: string; onClick?: () => void; children: React.ReactNode }) {
+  const pathname = usePathname();
+  if (href.startsWith('#')) return <a href={href} className={className} onClick={onClick}>{children}</a>;
+  const current = pathname === href || pathname.startsWith(`${href}/`);
+  return (
+    <Link href={href} className={className} onClick={onClick} aria-current={current ? 'page' : undefined}>
+      {children}
+    </Link>
+  );
+}
 
 // Temporary target for "Request a quote" until the contact page exists (Phase 3).
 const QUOTE_HREF = '#contact';
@@ -49,25 +62,25 @@ export default function Navbar() {
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 md:h-20 lg:px-8">
         {/* Logo */}
-        <a
-          href="#"
+        <Link
+          href="/"
           aria-label={t('home_aria')}
           className="shrink-0 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green"
         >
           <Logo className="h-8 md:h-9" priority />
-        </a>
+        </Link>
 
         {/* Desktop links */}
         <nav aria-label={t('main_label')} className="hidden items-center gap-7 lg:flex">
           {NAV_LINKS.map(({ key, href }) => (
-            <a
+            <NavLink
               key={key}
               href={href}
-              className="group relative text-sm font-medium text-nidam-muted transition-colors duration-200 hover:text-nidam-navy"
+              className="group relative text-sm font-medium text-nidam-muted transition-colors duration-200 hover:text-nidam-navy aria-[current=page]:text-nidam-navy"
             >
               {t(key)}
-              <span className="absolute -bottom-1 start-0 h-0.5 w-0 rounded-full bg-nidam-green transition-all duration-200 group-hover:w-full" />
-            </a>
+              <span className="absolute -bottom-1 start-0 h-0.5 w-0 rounded-full bg-nidam-green transition-all duration-200 group-hover:w-full group-aria-[current=page]:w-full" />
+            </NavLink>
           ))}
         </nav>
 
@@ -103,14 +116,14 @@ export default function Navbar() {
         <div id="mobile-menu" className="border-t border-nidam-line/70 lg:hidden">
           <nav aria-label={t('main_label')} className="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-4 sm:px-6">
             {NAV_LINKS.map(({ key, href }) => (
-              <a
+              <NavLink
                 key={key}
                 href={href}
                 onClick={() => setMenuOpen(false)}
-                className="rounded-lg px-2 py-3 text-base font-medium text-nidam-navy transition-colors hover:bg-nidam-green-soft"
+                className="rounded-lg px-2 py-3 text-base font-medium text-nidam-navy transition-colors hover:bg-nidam-green-soft aria-[current=page]:bg-nidam-green-soft"
               >
                 {t(key)}
-              </a>
+              </NavLink>
             ))}
             <div className="mt-2 flex flex-col gap-4 border-t border-nidam-line pt-4">
               <LanguageSwitcher className="px-1" />

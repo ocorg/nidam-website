@@ -13,7 +13,7 @@
     "menu_close": "Fermer le menu",
     "lang_label": "Changer de langue",
     "solutions": "Solutions",
-    "process": "Méthode"
+    "about": "À propos"
   },
   "whatsapp": {
     "prefill": "Bonjour NIDAM, je souhaite organiser mon activité.",
@@ -94,46 +94,7 @@
       "eyebrow": "Réalisations",
       "title": "Des systèmes utilisés tous les jours",
       "subtitle": "Quelques projets en production chez nos clients.",
-      "screenshot_alt": "Capture d’écran de {name}",
-      "features_label": "Fonctionnalités principales",
-      "items": {
-        "electro-zaki": {
-          "name": "Electro Zaki",
-          "sector": "Téléphonie et accessoires",
-          "summary": "Le système de gestion d’un magasin de téléphones : caisse et ventes, stock avec suivi IMEI, crédits clients, réparations et livraisons. Relié au site catalogue de la boutique.",
-          "features": [
-            "Point de vente",
-            "Stock et IMEI",
-            "Caisse du jour",
-            "Crédits clients",
-            "Réparations",
-            "Site catalogue"
-          ]
-        },
-        "lm3allem": {
-          "name": "Lm3allem Clothing",
-          "sector": "Prêt-à-porter et location de costumes",
-          "summary": "Une plateforme en 3 espaces pour une boutique de vêtements : le magasin, la vente et location de costumes, et la gestion pour le propriétaire. En arabe, utilisable sur téléphone.",
-          "features": [
-            "Point de vente",
-            "Locations et cautions",
-            "Stock par taille et couleur",
-            "Caisse et crédits",
-            "3 espaces"
-          ]
-        },
-        "solident": {
-          "name": "Association Solident",
-          "sector": "Association de santé bucco-dentaire",
-          "summary": "Le site public de l’association en 3 langues, avec dons et campagnes, plus un espace de gestion pour l’équipe : bénévoles, événements, tâches et projets.",
-          "features": [
-            "Site FR · AR · EN",
-            "Dons et campagnes",
-            "Bénévoles et inscriptions",
-            "Tâches et projets"
-          ]
-        }
-      }
+      "see_all": "Voir toutes les réalisations"
     },
     "process": {
       "eyebrow": "Notre méthode",
@@ -165,6 +126,345 @@
           "desc": "Une séance de suivi après le lancement, puis un support si vous le souhaitez."
         }
       ]
+    }
+  },
+  "services": {
+    "meta_title": "Services et solutions",
+    "meta_description": "Diagnostic gratuit, système sur mesure (Essentiel ou Pro), mise en service, formation incluse et support. Pour les commerces, PME et associations au Maroc.",
+    "eyebrow": "Services",
+    "title": "Tout pour organiser votre activité",
+    "subtitle": "Du premier diagnostic au suivi après le lancement, nous nous occupons de tout. Vous gardez le contrôle.",
+    "list_title": "Nos services",
+    "list": {
+      "diagnostic": {
+        "title": "Diagnostic",
+        "desc": "Un premier rendez-vous gratuit pour comprendre comment vous travaillez (papier, Excel, WhatsApp), ce qui bloque et ce que vous voulez. Vous repartez avec une recommandation et un devis."
+      },
+      "build": {
+        "title": "Conception et développement",
+        "desc": "Votre système est construit autour de votre activité réelle : ventes, stock, caisse, crédits, livraisons, adhérents, locations…"
+      },
+      "setup": {
+        "title": "Mise en service",
+        "desc": "Import de vos données existantes (Excel ou papier), création des comptes et des rôles, installation sur vos appareils."
+      },
+      "training": {
+        "title": "Formation",
+        "desc": "Votre équipe apprend à utiliser le système, rôle par rôle, avec des vidéos et un guide. Incluse dans chaque projet."
+      },
+      "support": {
+        "title": "Support et évolution",
+        "desc": "En option : corrections, petites modifications, sauvegardes et nouvelles fonctionnalités, avec un plan mensuel."
+      }
+    },
+    "compare": {
+      "title": "Essentiel ou Pro : la comparaison",
+      "criteria": "Critère",
+      "price_value": "À partir de {price} DH",
+      "rows": {
+        "for": "Idéal pour",
+        "tools": "Outils",
+        "users": "Utilisateurs",
+        "phone": "Sur téléphone",
+        "price": "Prix",
+        "training": "Formation",
+        "hosting": "Hébergement"
+      },
+      "essentiel": {
+        "for": "Petits commerces, associations, un seul site",
+        "tools": "Google Sheets, Apps Script, AppSheet",
+        "users": "Une petite équipe",
+        "phone": "Oui",
+        "training": "Incluse",
+        "hosting": "Sur votre compte Google"
+      },
+      "pro": {
+        "for": "Entreprises en croissance, plusieurs points de vente",
+        "tools": "Application web sur mesure",
+        "users": "Plusieurs rôles et espaces",
+        "phone": "Oui, installable comme une application",
+        "training": "Incluse",
+        "hosting": "Facturé au coût réel"
+      }
+    },
+    "training": {
+      "eyebrow": "Formation",
+      "title": "Une équipe autonome dès le premier jour",
+      "subtitle": "La formation est incluse dans chaque projet. Le but : que votre équipe utilise le système au quotidien sans dépendre de nous.",
+      "items": {
+        "onboarding": {
+          "title": "Séance de prise en main",
+          "desc": "Sur place ou à distance, adaptée à chaque rôle : propriétaire, gérant, employé."
+        },
+        "videos": {
+          "title": "Vidéos courtes",
+          "desc": "En darija ou en français, une vidéo par action clé : enregistrer une vente, clôturer la caisse…"
+        },
+        "guide": {
+          "title": "Guide pratique",
+          "desc": "Un guide d’une ou deux pages qui reste avec l’équipe."
+        },
+        "followup": {
+          "title": "Séance de suivi",
+          "desc": "2 à 4 semaines après le lancement, pour corriger les habitudes et répondre aux questions."
+        }
+      }
+    },
+    "faq": {
+      "eyebrow": "Questions fréquentes",
+      "title": "Vos questions, nos réponses",
+      "items": [
+        {
+          "q": "Combien de temps prend un projet ?",
+          "a": "Cela dépend du nombre de modules et de la solution choisie. Après le diagnostic, vous recevez un planning précis avec le devis."
+        },
+        {
+          "q": "Je ne suis pas à l’aise avec l’informatique. Est-ce un problème ?",
+          "a": "Non. Les écrans sont pensés pour être simples, et la formation est incluse : chaque membre de l’équipe apprend ce dont il a besoin, avec des vidéos et un guide."
+        },
+        {
+          "q": "Que deviennent mes données Excel ou papier ?",
+          "a": "Nous les importons dans votre nouveau système lors de la mise en service. Vous ne repartez pas de zéro."
+        },
+        {
+          "q": "Mes données sont-elles en sécurité ?",
+          "a": "Chaque utilisateur a ses propres accès, selon son rôle. Les sauvegardes font partie du plan de support."
+        },
+        {
+          "q": "Y a-t-il des frais chaque mois ?",
+          "a": "Le support mensuel est optionnel. Pour NIDAM Pro, l’hébergement est facturé au coût réel. Tout est indiqué clairement dans le devis."
+        },
+        {
+          "q": "Avez-vous un tarif pour les associations ?",
+          "a": "Oui, les associations bénéficient d’un tarif réduit. Parlons-en pendant le diagnostic."
+        },
+        {
+          "q": "Mon système pourra-t-il évoluer ?",
+          "a": "Oui. Nous pouvons ajouter des modules ou des fonctionnalités au fur et à mesure que votre activité grandit."
+        }
+      ]
+    }
+  },
+  "projects": {
+    "meta_title": "Réalisations",
+    "meta_description": "Des systèmes de gestion utilisés chaque jour par des commerces et des associations au Maroc : point de vente, stock, caisse, locations, dons.",
+    "eyebrow": "Réalisations",
+    "title": "Des systèmes utilisés tous les jours",
+    "subtitle": "Chaque projet est construit autour de la façon de travailler du client. Voici quelques systèmes en production.",
+    "screenshot_alt": "Capture d’écran de {name}, données client floutées",
+    "features_label": "Fonctionnalités principales",
+    "see_project": "Voir le projet",
+    "tier_essentiel": "NIDAM Essentiel",
+    "tier_pro": "NIDAM Pro",
+    "filter_label": "Filtrer par secteur",
+    "filter_all": "Tous",
+    "filter_commerce": "Commerce",
+    "filter_association": "Association",
+    "back": "Toutes les réalisations",
+    "blur_note": "Les données du client sont floutées.",
+    "story_label": "Le projet",
+    "section_context": "Le contexte",
+    "section_problem": "Le problème",
+    "section_solution": "La solution",
+    "section_features": "Fonctionnalités clés",
+    "section_stack": "Comment c’est construit",
+    "stack_intro": "Une solution {tier}, construite avec :",
+    "items": {
+      "electro-zaki": {
+        "name": "Electro Zaki",
+        "sector": "Téléphonie et accessoires",
+        "summary": "Le système de gestion d’un magasin de téléphones : caisse et ventes, stock avec suivi IMEI, crédits clients, réparations et livraisons. Relié au site catalogue de la boutique.",
+        "features": [
+          "Point de vente",
+          "Stock et IMEI",
+          "Caisse du jour",
+          "Crédits clients",
+          "Réparations",
+          "Site catalogue"
+        ],
+        "context": "Electro Zaki est un magasin de téléphones et d’accessoires. Il vend des téléphones neufs et d’occasion, des accessoires, et répare des appareils.",
+        "problem": "Le stock, la caisse, les crédits clients, les réparations et les livraisons étaient suivis à la main ou dans des outils séparés. Difficile de savoir quel téléphone était vendu, à qui, et ce qu’il restait en caisse.",
+        "solution": "Un terminal de gestion sur mesure, utilisé chaque jour au magasin : point de vente, stock avec numéro IMEI, caisse du jour, crédits clients, réparations, livraisons et fournisseurs. Le stock alimente aussi le site catalogue de la boutique.",
+        "highlights": [
+          {
+            "title": "Point de vente",
+            "desc": "Vente, échange, retour ou commande, en espèces, par virement ou en plusieurs fois."
+          },
+          {
+            "title": "Suivi IMEI",
+            "desc": "Chaque téléphone a son numéro IMEI : on sait s’il est en stock, vendu, réservé ou en réparation."
+          },
+          {
+            "title": "Caisse du jour",
+            "desc": "Ouverture et clôture de caisse, avec le montant attendu calculé automatiquement."
+          },
+          {
+            "title": "Crédits clients",
+            "desc": "Chaque client qui paie en plusieurs fois est suivi jusqu’au dernier paiement."
+          },
+          {
+            "title": "Réparations et livraisons",
+            "desc": "Les réparations et les commandes à livrer sont suivies étape par étape."
+          },
+          {
+            "title": "Site catalogue relié",
+            "desc": "Les produits en stock apparaissent sur le site de la boutique, sans double saisie."
+          },
+          {
+            "title": "Rapports sur Telegram",
+            "desc": "Le propriétaire reçoit les chiffres clés et les alertes sur son téléphone."
+          },
+          {
+            "title": "Accès par rôle",
+            "desc": "Propriétaire, gérant et employé ont chacun leurs propres accès."
+          }
+        ]
+      },
+      "lm3allem": {
+        "name": "Lm3allem Clothing",
+        "sector": "Prêt-à-porter et location de costumes",
+        "summary": "Une plateforme en 3 espaces pour une boutique de vêtements : le magasin, la vente et location de costumes, et la gestion pour le propriétaire. En arabe, utilisable sur téléphone.",
+        "features": [
+          "Point de vente",
+          "Locations et cautions",
+          "Stock par taille et couleur",
+          "Caisse et crédits",
+          "3 espaces"
+        ],
+        "context": "Lm3allem Clothing est une boutique de vêtements qui vend du prêt-à-porter et propose la vente et la location de costumes.",
+        "problem": "Les locations, les retours, les cautions et les ventes étaient difficiles à suivre sur papier, et le propriétaire n’avait pas de vue d’ensemble.",
+        "solution": "Une plateforme en 3 espaces, en arabe et utilisable sur téléphone : le magasin, les costumes (vente et location) et la gestion pour le propriétaire. Chaque employé n’accède qu’aux espaces qui le concernent.",
+        "highlights": [
+          {
+            "title": "Point de vente",
+            "desc": "Ventes rapides avec tailles et couleurs, même pendant une coupure internet."
+          },
+          {
+            "title": "Location de costumes",
+            "desc": "Chaque location suit ses étapes, de la réservation au retour, avec caution et paiements."
+          },
+          {
+            "title": "Retours",
+            "desc": "Les retours sont enregistrés proprement ; le stock et la caisse se mettent à jour."
+          },
+          {
+            "title": "Caisse et crédits",
+            "desc": "Une caisse par espace, et le suivi des clients qui paient plus tard."
+          },
+          {
+            "title": "Tableau de bord",
+            "desc": "Le propriétaire voit les revenus, les dépenses et l’activité en un coup d’œil."
+          },
+          {
+            "title": "Permissions",
+            "desc": "Le propriétaire choisit qui accède à quoi, espace par espace."
+          }
+        ]
+      },
+      "solident": {
+        "name": "Association Solident",
+        "sector": "Association de santé bucco-dentaire",
+        "summary": "Le site public de l’association en 3 langues, avec dons et campagnes, plus un espace de gestion pour l’équipe : bénévoles, événements, tâches et projets.",
+        "features": [
+          "Site FR · AR · EN",
+          "Dons et campagnes",
+          "Bénévoles et inscriptions",
+          "Tâches et projets"
+        ],
+        "context": "Solident est une association de jeunes chirurgiens-dentistes du nord du Maroc qui organise des caravanes dentaires et des actions de prévention.",
+        "problem": "L’association avait besoin d’une présence en ligne crédible pour ses partenaires et donateurs, et d’un outil commun pour organiser le travail de ses bénévoles.",
+        "solution": "Un site public en français, arabe et anglais, avec dons et campagnes, relié à un espace d’administration et à un espace membres : un seul outil, une seule connexion.",
+        "highlights": [
+          {
+            "title": "Site en 3 langues",
+            "desc": "Présentation, programmes, actions, événements et partenaires, en FR, AR et EN."
+          },
+          {
+            "title": "Dons et campagnes",
+            "desc": "Suivi des campagnes et des dons, vérifiés par l’équipe."
+          },
+          {
+            "title": "Événements et inscriptions",
+            "desc": "Publication des événements et inscriptions en ligne."
+          },
+          {
+            "title": "Bénévoles",
+            "desc": "Les candidatures de bénévoles sont centralisées et suivies."
+          },
+          {
+            "title": "Espace membres",
+            "desc": "Tâches, projets, cellules, agenda et inventaire pour toute l’équipe."
+          },
+          {
+            "title": "Accès par rôle",
+            "desc": "Administrateur, trésorier, RH, média et membre ont chacun leurs accès."
+          }
+        ]
+      }
+    }
+  },
+  "about": {
+    "meta_title": "À propos",
+    "meta_description": "NIDAM veut dire « système » en arabe. Basés à Meknès, nous construisons des systèmes de gestion sur mesure pour les commerces, PME et associations au Maroc.",
+    "eyebrow": "À propos",
+    "title": "NIDAM, c’est « système » en arabe",
+    "subtitle": "Nous aidons les commerces, PME et associations du Maroc à remplacer le désordre par un système clair, que leur équipe utilise vraiment.",
+    "story": {
+      "title": "Notre histoire",
+      "paragraphs": [
+        "Au Maroc, beaucoup de commerces et d’associations gèrent encore leur activité avec un cahier, un fichier Excel ou une conversation WhatsApp. Ça fonctionne, jusqu’au jour où une vente est oubliée, un crédit client se perd ou la caisse ne tombe pas juste.",
+        "NIDAM a été fondé par Oussama, étudiant en administration des affaires à HECI Business School à Meknès et développeur autodidacte. Il a commencé par des outils sur Google Sheets pour de petits commerces, puis a construit des plateformes web complètes pour des clients qui grandissaient.",
+        "Aujourd’hui, plus de 5 systèmes conçus par NIDAM sont utilisés chaque jour, dans des magasins et des associations. Toujours avec la même idée : un outil simple, fait pour votre activité, et une équipe formée pour s’en servir."
+      ]
+    },
+    "name": {
+      "eyebrow": "Le nom",
+      "meaning": "Nidam (نظام) veut dire « système », « ordre », « organisation ». C’est exactement ce que nous apportons à nos clients."
+    },
+    "logo": {
+      "eyebrow": "Le logo",
+      "title": "Un emblème inspiré du zellige",
+      "subtitle": "Notre emblème reprend la géométrie des motifs marocains. Chaque élément a un sens.",
+      "symbols": [
+        {
+          "title": "La grille",
+          "desc": "Au centre, une grille structurée : les données de votre activité, enfin rangées."
+        },
+        {
+          "title": "Les losanges",
+          "desc": "En haut et en bas, deux losanges inspirés du zellige : l’ancrage marocain de NIDAM."
+        },
+        {
+          "title": "L’arche et le bouclier",
+          "desc": "Une silhouette qui protège : un système fiable qui tient tout ensemble."
+        },
+        {
+          "title": "Le vert et le bleu",
+          "desc": "Le vert pour la croissance, le bleu marine pour la confiance et la structure."
+        }
+      ]
+    },
+    "values": {
+      "eyebrow": "Nos valeurs",
+      "title": "Ce qui guide notre travail",
+      "items": {
+        "simple": {
+          "title": "Simplicité",
+          "desc": "Des écrans clairs que toute l’équipe comprend, même sans être à l’aise avec l’informatique."
+        },
+        "custom": {
+          "title": "Sur mesure",
+          "desc": "Le système s’adapte à votre façon de travailler, pas l’inverse."
+        },
+        "local": {
+          "title": "Proximité",
+          "desc": "Basés à Meknès, nous parlons darija, arabe, français et anglais, sur place ou à distance."
+        },
+        "autonomy": {
+          "title": "Autonomie",
+          "desc": "Formation incluse : votre équipe devient indépendante dans l’utilisation du système."
+        }
+      }
     }
   },
   "cta_section": {

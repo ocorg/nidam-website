@@ -13,7 +13,7 @@
     "menu_close": "Close menu",
     "lang_label": "Change language",
     "solutions": "Solutions",
-    "process": "How we work"
+    "about": "About"
   },
   "whatsapp": {
     "prefill": "Hello NIDAM, I'd like to organize my business.",
@@ -94,46 +94,7 @@
       "eyebrow": "Projects",
       "title": "Systems used every day",
       "subtitle": "A few projects in production with our clients.",
-      "screenshot_alt": "Screenshot of {name}",
-      "features_label": "Main features",
-      "items": {
-        "electro-zaki": {
-          "name": "Electro Zaki",
-          "sector": "Phones and accessories",
-          "summary": "The management system of a phone shop: point of sale, stock with IMEI tracking, customer credit, repairs and deliveries. Connected to the shop’s online catalogue.",
-          "features": [
-            "Point of sale",
-            "Stock and IMEI",
-            "Daily cash register",
-            "Customer credit",
-            "Repairs",
-            "Online catalogue"
-          ]
-        },
-        "lm3allem": {
-          "name": "Lm3allem Clothing",
-          "sector": "Clothing and suit rental",
-          "summary": "A 3-area platform for a clothing store: the shop, suit sales and rentals, and the owner’s back office. In Arabic, usable on a phone.",
-          "features": [
-            "Point of sale",
-            "Rentals and deposits",
-            "Stock by size and colour",
-            "Cash and credit",
-            "3 areas"
-          ]
-        },
-        "solident": {
-          "name": "Association Solident",
-          "sector": "Oral health association",
-          "summary": "The association’s public website in 3 languages, with donations and campaigns, plus a management area for the team: volunteers, events, tasks and projects.",
-          "features": [
-            "Site FR · AR · EN",
-            "Donations and campaigns",
-            "Volunteers and sign-ups",
-            "Tasks and projects"
-          ]
-        }
-      }
+      "see_all": "See all projects"
     },
     "process": {
       "eyebrow": "How we work",
@@ -165,6 +126,345 @@
           "desc": "A follow-up session after launch, then ongoing support if you want it."
         }
       ]
+    }
+  },
+  "services": {
+    "meta_title": "Services and solutions",
+    "meta_description": "Free diagnostic, custom system (Essentiel or Pro), setup, training included and support. For shops, SMEs and associations in Morocco.",
+    "eyebrow": "Services",
+    "title": "Everything to organize your business",
+    "subtitle": "From the first diagnostic to follow-up after launch, we handle it all. You stay in control.",
+    "list_title": "Our services",
+    "list": {
+      "diagnostic": {
+        "title": "Diagnostic",
+        "desc": "A free first meeting to understand how you work today (paper, Excel, WhatsApp), what gets in the way and what you want. You leave with a recommendation and a quote."
+      },
+      "build": {
+        "title": "Design and build",
+        "desc": "Your system is built around how your business really works: sales, stock, cash, credit, deliveries, members, rentals…"
+      },
+      "setup": {
+        "title": "Setup",
+        "desc": "Import of your existing data (Excel or paper), user accounts and roles, installation on your devices."
+      },
+      "training": {
+        "title": "Training",
+        "desc": "Your team learns to use the system, role by role, with videos and a guide. Included in every project."
+      },
+      "support": {
+        "title": "Support and evolution",
+        "desc": "Optional: fixes, small changes, backups and new features, with a monthly plan."
+      }
+    },
+    "compare": {
+      "title": "Essentiel or Pro: side by side",
+      "criteria": "Criteria",
+      "price_value": "From {price} DH",
+      "rows": {
+        "for": "Best for",
+        "tools": "Tools",
+        "users": "Users",
+        "phone": "On a phone",
+        "price": "Price",
+        "training": "Training",
+        "hosting": "Hosting"
+      },
+      "essentiel": {
+        "for": "Small shops, associations, one location",
+        "tools": "Google Sheets, Apps Script, AppSheet",
+        "users": "A small team",
+        "phone": "Yes",
+        "training": "Included",
+        "hosting": "On your Google account"
+      },
+      "pro": {
+        "for": "Growing businesses, several locations",
+        "tools": "Custom web application",
+        "users": "Several roles and areas",
+        "phone": "Yes, installable like an app",
+        "training": "Included",
+        "hosting": "Billed at actual cost"
+      }
+    },
+    "training": {
+      "eyebrow": "Training",
+      "title": "An independent team from day one",
+      "subtitle": "Training is included in every project. The goal: your team uses the system every day without depending on us.",
+      "items": {
+        "onboarding": {
+          "title": "Onboarding session",
+          "desc": "On site or remote, adapted to each role: owner, manager, staff."
+        },
+        "videos": {
+          "title": "Short videos",
+          "desc": "In Darija or French, one video per key action: recording a sale, closing the till…"
+        },
+        "guide": {
+          "title": "Quick guide",
+          "desc": "A one or two-page guide that stays with the team."
+        },
+        "followup": {
+          "title": "Follow-up session",
+          "desc": "2 to 4 weeks after launch, to fix habits and answer questions."
+        }
+      }
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Your questions, answered",
+      "items": [
+        {
+          "q": "How long does a project take?",
+          "a": "It depends on the number of modules and the solution you choose. After the diagnostic, you get a clear schedule with the quote."
+        },
+        {
+          "q": "I’m not comfortable with computers. Is that a problem?",
+          "a": "No. The screens are designed to be simple, and training is included: each team member learns what they need, with videos and a guide."
+        },
+        {
+          "q": "What happens to my Excel or paper data?",
+          "a": "We import it into your new system during setup. You don’t start from scratch."
+        },
+        {
+          "q": "Is my data safe?",
+          "a": "Each user has their own access, based on their role. Backups are part of the support plan."
+        },
+        {
+          "q": "Are there monthly fees?",
+          "a": "Monthly support is optional. For NIDAM Pro, hosting is billed at actual cost. Everything is clearly stated in the quote."
+        },
+        {
+          "q": "Do you have a rate for associations?",
+          "a": "Yes, associations get a reduced rate. Let’s talk about it during the diagnostic."
+        },
+        {
+          "q": "Can my system grow later?",
+          "a": "Yes. We can add modules or features as your business grows."
+        }
+      ]
+    }
+  },
+  "projects": {
+    "meta_title": "Projects",
+    "meta_description": "Management systems used every day by shops and associations in Morocco: point of sale, stock, cash register, rentals, donations.",
+    "eyebrow": "Projects",
+    "title": "Systems used every day",
+    "subtitle": "Every project is built around how the client works. Here are some systems in production.",
+    "screenshot_alt": "Screenshot of {name}, client data blurred",
+    "features_label": "Main features",
+    "see_project": "See the project",
+    "tier_essentiel": "NIDAM Essentiel",
+    "tier_pro": "NIDAM Pro",
+    "filter_label": "Filter by sector",
+    "filter_all": "All",
+    "filter_commerce": "Retail",
+    "filter_association": "Association",
+    "back": "All projects",
+    "blur_note": "Client data is blurred.",
+    "story_label": "The project",
+    "section_context": "Context",
+    "section_problem": "The problem",
+    "section_solution": "The solution",
+    "section_features": "Key features",
+    "section_stack": "How it’s built",
+    "stack_intro": "A {tier} solution, built with:",
+    "items": {
+      "electro-zaki": {
+        "name": "Electro Zaki",
+        "sector": "Phones and accessories",
+        "summary": "The management system of a phone shop: point of sale, stock with IMEI tracking, customer credit, repairs and deliveries. Connected to the shop’s online catalogue.",
+        "features": [
+          "Point of sale",
+          "Stock and IMEI",
+          "Daily cash register",
+          "Customer credit",
+          "Repairs",
+          "Online catalogue"
+        ],
+        "context": "Electro Zaki is a phone and accessories shop. It sells new and second-hand phones and accessories, and repairs devices.",
+        "problem": "Stock, cash, customer credit, repairs and deliveries were tracked by hand or in separate tools. It was hard to know which phone was sold, to whom, and how much cash was left in the till.",
+        "solution": "A custom management terminal used every day in the shop: point of sale, stock with IMEI numbers, daily cash register, customer credit, repairs, deliveries and suppliers. The stock also feeds the shop’s online catalogue.",
+        "highlights": [
+          {
+            "title": "Point of sale",
+            "desc": "Sale, trade-in, return or order, paid in cash, by transfer or in instalments."
+          },
+          {
+            "title": "IMEI tracking",
+            "desc": "Every phone has its IMEI: you know if it is in stock, sold, reserved or under repair."
+          },
+          {
+            "title": "Daily cash register",
+            "desc": "Open and close the till, with the expected amount calculated automatically."
+          },
+          {
+            "title": "Customer credit",
+            "desc": "Every customer paying in instalments is tracked until the last payment."
+          },
+          {
+            "title": "Repairs and deliveries",
+            "desc": "Repairs and orders to deliver are followed step by step."
+          },
+          {
+            "title": "Connected catalogue site",
+            "desc": "Products in stock appear on the shop’s website, with no double entry."
+          },
+          {
+            "title": "Telegram reports",
+            "desc": "The owner gets key figures and alerts on their phone."
+          },
+          {
+            "title": "Role-based access",
+            "desc": "Owner, manager and staff each have their own access."
+          }
+        ]
+      },
+      "lm3allem": {
+        "name": "Lm3allem Clothing",
+        "sector": "Clothing and suit rental",
+        "summary": "A 3-area platform for a clothing store: the shop, suit sales and rentals, and the owner’s back office. In Arabic, usable on a phone.",
+        "features": [
+          "Point of sale",
+          "Rentals and deposits",
+          "Stock by size and colour",
+          "Cash and credit",
+          "3 areas"
+        ],
+        "context": "Lm3allem Clothing is a clothing store selling ready-to-wear, with suit sales and rentals.",
+        "problem": "Rentals, returns, deposits and sales were hard to follow on paper, and the owner had no overall view.",
+        "solution": "A 3-area platform, in Arabic and usable on a phone: the shop, suits (sales and rentals) and the owner’s back office. Each employee only sees the areas that concern them.",
+        "highlights": [
+          {
+            "title": "Point of sale",
+            "desc": "Fast sales with sizes and colours, even during an internet outage."
+          },
+          {
+            "title": "Suit rentals",
+            "desc": "Each rental follows its steps, from booking to return, with deposit and payments."
+          },
+          {
+            "title": "Returns",
+            "desc": "Returns are recorded properly; stock and cash update on their own."
+          },
+          {
+            "title": "Cash and credit",
+            "desc": "One till per area, and tracking of customers who pay later."
+          },
+          {
+            "title": "Dashboard",
+            "desc": "The owner sees revenue, expenses and activity at a glance."
+          },
+          {
+            "title": "Permissions",
+            "desc": "The owner decides who can access what, area by area."
+          }
+        ]
+      },
+      "solident": {
+        "name": "Association Solident",
+        "sector": "Oral health association",
+        "summary": "The association’s public website in 3 languages, with donations and campaigns, plus a management area for the team: volunteers, events, tasks and projects.",
+        "features": [
+          "Site FR · AR · EN",
+          "Donations and campaigns",
+          "Volunteers and sign-ups",
+          "Tasks and projects"
+        ],
+        "context": "Solident is an association of young dentists from northern Morocco that runs dental caravans and prevention campaigns.",
+        "problem": "The association needed a credible online presence for partners and donors, and a shared tool to organise its volunteers’ work.",
+        "solution": "A public website in French, Arabic and English, with donations and campaigns, connected to an admin area and a members area: one tool, one login.",
+        "highlights": [
+          {
+            "title": "Site in 3 languages",
+            "desc": "About, programmes, actions, events and partners, in FR, AR and EN."
+          },
+          {
+            "title": "Donations and campaigns",
+            "desc": "Campaigns and donations tracked, checked by the team."
+          },
+          {
+            "title": "Events and sign-ups",
+            "desc": "Events published with online registration."
+          },
+          {
+            "title": "Volunteers",
+            "desc": "Volunteer applications collected and followed up in one place."
+          },
+          {
+            "title": "Members area",
+            "desc": "Tasks, projects, teams, calendar and inventory for the whole team."
+          },
+          {
+            "title": "Role-based access",
+            "desc": "Admin, treasurer, HR, media and member each have their own access."
+          }
+        ]
+      }
+    }
+  },
+  "about": {
+    "meta_title": "About",
+    "meta_description": "NIDAM means “system” in Arabic. Based in Meknès, we build custom management systems for shops, SMEs and associations in Morocco.",
+    "eyebrow": "About",
+    "title": "NIDAM means “system” in Arabic",
+    "subtitle": "We help shops, SMEs and associations in Morocco replace disorder with a clear system their team actually uses.",
+    "story": {
+      "title": "Our story",
+      "paragraphs": [
+        "In Morocco, many shops and associations still run their business with a notebook, an Excel file or a WhatsApp chat. It works, until a sale is forgotten, a customer credit gets lost or the till doesn’t add up.",
+        "NIDAM was founded by Oussama, a Business Administration student at HECI Business School in Meknès and a self-taught developer. He started with Google Sheets tools for small shops, then built complete web platforms for clients who were growing.",
+        "Today, more than 5 systems designed by NIDAM are used every day in shops and associations. Always with the same idea: a simple tool, made for your business, and a team trained to use it."
+      ]
+    },
+    "name": {
+      "eyebrow": "The name",
+      "meaning": "Nidam (نظام) means “system”, “order”, “organization”. That is exactly what we bring to our clients."
+    },
+    "logo": {
+      "eyebrow": "The logo",
+      "title": "An emblem inspired by zellige",
+      "subtitle": "Our emblem follows the geometry of Moroccan patterns. Each part has a meaning.",
+      "symbols": [
+        {
+          "title": "The grid",
+          "desc": "At the centre, a structured grid: your business data, finally in order."
+        },
+        {
+          "title": "The diamonds",
+          "desc": "Top and bottom, two zellige-inspired diamonds: NIDAM’s Moroccan roots."
+        },
+        {
+          "title": "The arch and shield",
+          "desc": "A protective shape: a reliable system that holds everything together."
+        },
+        {
+          "title": "Green and navy",
+          "desc": "Green for growth, navy for trust and structure."
+        }
+      ]
+    },
+    "values": {
+      "eyebrow": "Our values",
+      "title": "What guides our work",
+      "items": {
+        "simple": {
+          "title": "Simplicity",
+          "desc": "Clear screens the whole team understands, even without being comfortable with computers."
+        },
+        "custom": {
+          "title": "Custom-built",
+          "desc": "The system adapts to the way you work, not the other way around."
+        },
+        "local": {
+          "title": "Close to you",
+          "desc": "Based in Meknès, we speak Darija, Arabic, French and English, on site or remotely."
+        },
+        "autonomy": {
+          "title": "Independence",
+          "desc": "Training included: your team becomes independent in using the system."
+        }
+      }
     }
   },
   "cta_section": {

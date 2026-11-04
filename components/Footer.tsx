@@ -2,6 +2,7 @@ import { useTranslations } from 'next-intl';
 import { MapPin, MessageCircle, Mail, Phone } from 'lucide-react';
 import Logo from '@/components/ui/Logo';
 import ZelligePattern from '@/components/ui/ZelligePattern';
+import { Link } from '@/lib/navigation';
 import { EMAIL, PHONE_DISPLAY, PHONE_E164, whatsappUrl } from '@/content/site';
 
 // Light footer: the logo's navy wordmark needs a light background (no white logo version yet).
@@ -21,9 +22,9 @@ export default function Footer() {
         <div className="mb-12 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div className="flex flex-col gap-4">
-            <a href="#" aria-label={tNav('home_aria')} className="w-fit">
+            <Link href="/" aria-label={tNav('home_aria')} className="w-fit">
               <Logo className="h-9" />
-            </a>
+            </Link>
             <p className="max-w-[240px] text-sm leading-relaxed text-nidam-muted">{t('tagline')}</p>
           </div>
 
@@ -31,9 +32,9 @@ export default function Footer() {
           <div>
             <h3 className={heading}>{t('nav_title')}</h3>
             <ul className="flex flex-col gap-2">
-              {(['solutions', 'projects', 'process'] as const).map((key) => (
+              {([['solutions', '/services'], ['projects', '/projects'], ['about', '/about']] as const).map(([key, href]) => (
                 <li key={key}>
-                  <a href={`#${key}`} className={link}>{tNav(key)}</a>
+                  <Link href={href} className={link}>{tNav(key)}</Link>
                 </li>
               ))}
             </ul>

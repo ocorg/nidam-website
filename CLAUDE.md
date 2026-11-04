@@ -292,7 +292,7 @@ public/brand/                           → Logo files
 
 **Phase 0: Audit the existing project.** ✅ Done 2026-11-04. Result: keep the Next.js 14 + next-intl + Tailwind base; fix brand tokens, fonts, logo, RTL classes, contact config; rewrite content to match this brief; build the missing pages.
 **Phase 1: Foundation.** ✅ Done 2026-11-04. Design tokens, fonts, layout (header, footer, language switcher, WhatsApp button), i18n + RTL.
-**Phase 2: Pages.** Home ✅ (2026-11-04), then Services, Projects (+ detail template), About.
+**Phase 2: Pages.** ✅ Done 2026-11-04. Home, Services, Projects (+ detail pages), About. All pages statically rendered (setRequestLocale).
 **Phase 3: Lead capture.** Contact form, Server Action, Neon table, notifications, toasts.
 **Phase 4: Polish.** Animations, SEO, legal pages, accessibility and performance pass, Arabic review.
 **Phase 5: Launch.** Next.js upgrade, Vercel production deploy on `nidam-website.vercel.app` (custom domain possible later), analytics **[TO CONFIRM: e.g. Vercel Analytics]**.

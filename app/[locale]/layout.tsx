@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { Readex_Pro } from 'next/font/google';
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages, getTranslations } from 'next-intl/server';
+import { notFound } from 'next/navigation';
+import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
@@ -15,6 +16,10 @@ const readex = Readex_Pro({
   variable: '--font-readex',
   display: 'swap',
 });
+
+export function generateStaticParams() {
+  return locales.map((locale) => ({ locale }));
+}
 
 export async function generateMetadata({
   params: { locale },
@@ -49,6 +54,9 @@ export default async function LocaleLayout({
   children: React.ReactNode;
   params: { locale: string };
 }) {
+  if (!(locales as readonly string[]).includes(locale)) notFound();
+  // Enables static rendering for every page under this layout
+  setRequestLocale(locale);
   const messages = await getMessages();
 
   return (
