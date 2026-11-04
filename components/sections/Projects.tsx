@@ -23,7 +23,7 @@ function ProjectScreenshot({ src, alt }: ProjectScreenshotProps) {
   return (
     <div
       className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-xl
-                 bg-[#1B2D4F] flex items-center justify-center"
+                 bg-nidam-navy flex items-center justify-center"
       style={{
         backgroundImage:
           'radial-gradient(circle, rgba(255,255,255,0.07) 1px, transparent 1px)',
@@ -46,7 +46,7 @@ function TechTags() {
       {TECH_TAGS.map((tag) => (
         <span
           key={tag}
-          className="text-xs font-medium border border-[#E2E8F0] text-[#4A5568] rounded-full px-3 py-1"
+          className="text-xs font-medium border border-nidam-line text-nidam-muted rounded-full px-3 py-1"
         >
           {tag}
         </span>
@@ -60,7 +60,7 @@ function StatusBadge({ label }: { label: string }) {
   return (
     <div className="flex items-center gap-1.5">
       <span
-        className="w-2 h-2 rounded-full bg-[#09B43A] animate-pulse flex-shrink-0"
+        className="w-2 h-2 rounded-full bg-nidam-green-dark animate-pulse flex-shrink-0"
         aria-hidden="true"
       />
       <span className="text-sm text-green-700 font-medium">{label}</span>
@@ -75,7 +75,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="py-24 bg-[#F8FAFC]"
+      className="py-24 bg-nidam-surface"
       aria-labelledby="projects-title"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -87,10 +87,10 @@ export default function Projects() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <h2 id="projects-title" className="text-4xl font-bold text-[#1B2D4F]">
+          <h2 id="projects-title" className="text-4xl font-bold text-nidam-navy">
             {t('title')}
           </h2>
-          <p className="text-xl font-semibold text-[#1B2D4F] mt-2">
+          <p className="text-xl font-semibold text-nidam-navy mt-2">
             {t('subtitle')}
           </p>
         </motion.div>
@@ -121,10 +121,10 @@ export default function Projects() {
                 <Badge variant="default">{t('project1_sector')}</Badge>
                 <StatusBadge label={t('project1_status')} />
               </div>
-              <h3 className="text-2xl font-bold text-[#1B2D4F] mb-3">
+              <h3 className="text-2xl font-bold text-nidam-navy mb-3">
                 {t('project1_title')}
               </h3>
-              <p className="text-[#4A5568] leading-relaxed">
+              <p className="text-nidam-muted leading-relaxed">
                 {t('project1_desc')}
               </p>
               <TechTags />
@@ -145,10 +145,10 @@ export default function Projects() {
                 <Badge variant="navy">{t('project2_sector')}</Badge>
                 <StatusBadge label={t('project2_status')} />
               </div>
-              <h3 className="text-2xl font-bold text-[#1B2D4F] mb-3">
+              <h3 className="text-2xl font-bold text-nidam-navy mb-3">
                 {t('project2_title')}
               </h3>
-              <p className="text-[#4A5568] leading-relaxed">
+              <p className="text-nidam-muted leading-relaxed">
                 {t('project2_desc')}
               </p>
               <TechTags />

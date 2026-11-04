@@ -4,22 +4,22 @@ import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
 import { MessageCircle } from 'lucide-react';
 import ZelligePattern from '@/components/ui/ZelligePattern';
-import { WHATSAPP_URL } from '@/lib/constants';
+import { whatsappUrl } from '@/content/site';
 
 /* ── Browser-chrome SaaS mockup ─────────────────────────────────── */
 function BrowserMockup() {
   const bars = [58, 42, 80, 52, 68, 38, 90];
 
   return (
-    <div className="rounded-2xl shadow-2xl overflow-hidden bg-white border border-[#E2E8F0]">
+    <div className="rounded-2xl shadow-2xl overflow-hidden bg-white border border-nidam-line">
       {/* Browser chrome */}
-      <div className="bg-[#1B2D4F] px-4 py-3 flex items-center gap-3">
+      <div className="bg-nidam-navy px-4 py-3 flex items-center gap-3">
         <div className="flex gap-1.5" aria-hidden="true">
           <div className="w-3 h-3 rounded-full bg-red-400" />
           <div className="w-3 h-3 rounded-full bg-yellow-400" />
           <div className="w-3 h-3 rounded-full bg-green-400" />
         </div>
-        <div className="flex-1 bg-[#0f1a2e] rounded-full px-4 py-1.5">
+        <div className="flex-1 bg-nidam-navy-deep rounded-full px-4 py-1.5">
           <span className="text-[10px] text-white/30 select-none">
             nidam-terminal.vercel.app
           </span>
@@ -29,10 +29,10 @@ function BrowserMockup() {
       {/* Dashboard layout */}
       <div className="flex" style={{ height: '300px' }}>
         {/* Sidebar */}
-        <div className="w-12 bg-[#1B2D4F] flex flex-col items-center pt-4 pb-4 gap-4 flex-shrink-0">
+        <div className="w-12 bg-nidam-navy flex flex-col items-center pt-4 pb-4 gap-4 flex-shrink-0">
           {/* Active nav item */}
           <div
-            className="w-8 h-8 rounded-xl bg-[#09B43A] flex items-center justify-center"
+            className="w-8 h-8 rounded-xl bg-nidam-green-dark flex items-center justify-center"
             aria-hidden="true"
           >
             <div className="grid grid-cols-2 gap-0.5">
@@ -52,19 +52,19 @@ function BrowserMockup() {
         </div>
 
         {/* Main area */}
-        <div className="flex-1 bg-[#F8FAFC] p-4 overflow-hidden">
+        <div className="flex-1 bg-nidam-surface p-4 overflow-hidden">
           {/* Page title placeholder */}
           <div className="flex items-center justify-between mb-3">
-            <div className="w-24 h-2.5 bg-[#1B2D4F]/25 rounded-full" aria-hidden="true" />
-            <div className="w-16 h-6 bg-[#09B43A]/80 rounded-full" aria-hidden="true" />
+            <div className="w-24 h-2.5 bg-nidam-navy/25 rounded-full" aria-hidden="true" />
+            <div className="w-16 h-6 bg-nidam-green-dark/80 rounded-full" aria-hidden="true" />
           </div>
 
           {/* KPI cards */}
           <div className="grid grid-cols-3 gap-2 mb-3">
             {[
-              { label: 'Ventes', val: '142', color: 'bg-[#09B43A]/70' },
-              { label: 'Stock',  val: '1 247', color: 'bg-[#1B2D4F]/50' },
-              { label: 'Profit', val: '+18%',  color: 'bg-[#09B43A]/50' },
+              { label: 'Ventes', val: '142', color: 'bg-nidam-green-dark/70' },
+              { label: 'Stock',  val: '1 247', color: 'bg-nidam-navy/50' },
+              { label: 'Profit', val: '+18%',  color: 'bg-nidam-green-dark/50' },
             ].map(({ label, color }) => (
               <div
                 key={label}
@@ -90,8 +90,8 @@ function BrowserMockup() {
                   key={i}
                   className={`flex-1 rounded-t transition-all ${
                     i === bars.length - 1
-                      ? 'bg-[#09B43A]'
-                      : 'bg-[#1B2D4F]/20'
+                      ? 'bg-nidam-green-dark'
+                      : 'bg-nidam-navy/20'
                   }`}
                   style={{ height: `${h}%` }}
                   aria-hidden="true"
@@ -115,6 +115,7 @@ function BrowserMockup() {
 /* ── Hero section ────────────────────────────────────────────────── */
 export default function Hero() {
   const t = useTranslations('hero');
+  const tWa = useTranslations('whatsapp');
 
   return (
     <section
@@ -131,9 +132,9 @@ export default function Hero() {
             transition={{ duration: 0.6, ease: 'easeOut' }}
           >
             {/* Live badge */}
-            <div className="inline-flex items-center gap-2 bg-[#F0FBF3] border border-green-200 rounded-full px-4 py-1.5 mb-6">
+            <div className="inline-flex items-center gap-2 bg-nidam-green-soft border border-green-200 rounded-full px-4 py-1.5 mb-6">
               <span
-                className="w-2 h-2 rounded-full bg-[#09B43A] animate-pulse flex-shrink-0"
+                className="w-2 h-2 rounded-full bg-nidam-green-dark animate-pulse flex-shrink-0"
                 aria-hidden="true"
               />
               <span className="text-sm font-medium text-green-700">
@@ -144,32 +145,30 @@ export default function Hero() {
             {/* Headline */}
             <h1
               id="hero-title"
-              className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#1B2D4F] leading-tight rtl:text-right"
+              className="text-3xl sm:text-4xl md:text-5xl font-bold text-nidam-navy leading-tight"
             >
               {t('title')}
             </h1>
 
             {/* Subtitle */}
-            <p className="text-lg text-[#4A5568] max-w-lg mt-4 leading-relaxed rtl:text-right">
+            <p className="text-lg text-nidam-muted max-w-lg mt-4 leading-relaxed">
               {t('subtitle')}
             </p>
 
             {/* CTA buttons */}
-            <div className="flex flex-wrap gap-4 mt-8 rtl:flex-row-reverse">
+            <div className="flex flex-wrap gap-4 mt-8">
               <a
-                href={WHATSAPP_URL}
+                href={whatsappUrl(tWa('prefill'))}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Démarrer un projet sur WhatsApp"
-                className="inline-flex items-center gap-2 bg-[#09B43A] text-white rounded-full px-6 py-3 font-semibold hover:bg-[#059429] transition-colors duration-200 text-sm"
+                className="inline-flex items-center gap-2 bg-nidam-green-dark text-white rounded-full px-6 py-3 font-semibold hover:bg-nidam-green-darker transition-colors duration-200 text-sm"
               >
                 <MessageCircle size={18} aria-hidden="true" />
                 {t('cta_primary')}
               </a>
               <a
                 href="#projects"
-                aria-label="Voir nos réalisations"
-                className="inline-flex items-center gap-2 border-2 border-[#1B2D4F] text-[#1B2D4F] rounded-full px-6 py-3 font-semibold hover:bg-[#1B2D4F] hover:text-white transition-colors duration-200 text-sm"
+                className="inline-flex items-center gap-2 border-2 border-nidam-navy text-nidam-navy rounded-full px-6 py-3 font-semibold hover:bg-nidam-navy hover:text-white transition-colors duration-200 text-sm"
               >
                 {t('cta_secondary')}
               </a>
@@ -185,7 +184,7 @@ export default function Hero() {
           >
             {/* Zellige pattern background for this column */}
             <div className="absolute inset-0 overflow-hidden rounded-3xl" aria-hidden="true">
-              <ZelligePattern id="hero" opacity={0.08} color="#09B43A" />
+              <ZelligePattern id="hero" opacity={0.08} color="rgb(0 173 60)" />
             </div>
 
             {/* Browser mockup with hover rotation */}

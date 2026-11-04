@@ -2,16 +2,18 @@
 
 import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
-import { MessageCircle, CalendarDays } from 'lucide-react';
+import { MessageCircle, FileText } from 'lucide-react';
 import ZelligePattern from '@/components/ui/ZelligePattern';
-import { WHATSAPP_URL, CALENDLY_URL } from '@/lib/constants';
+import { whatsappUrl } from '@/content/site';
 
 export default function CTASection() {
   const t = useTranslations('cta_section');
+  const tWa = useTranslations('whatsapp');
+  const tNav = useTranslations('nav');
 
   return (
     <section
-      className="relative overflow-hidden bg-[#1B2D4F] py-24"
+      className="relative overflow-hidden bg-nidam-navy py-24"
       aria-labelledby="cta-title"
     >
       <ZelligePattern id="cta" color="white" opacity={0.04} />
@@ -46,32 +48,28 @@ export default function CTASection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="flex flex-wrap gap-4 justify-center mt-10 rtl:flex-row-reverse"
+          className="flex flex-wrap gap-4 justify-center mt-10"
         >
           {/* WhatsApp */}
           <a
-            href={WHATSAPP_URL}
+            href={whatsappUrl(tWa('prefill'))}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Écrire sur WhatsApp"
-            className="inline-flex items-center gap-2 bg-white text-[#1B2D4F] font-semibold rounded-full px-7 py-3.5 text-sm
-                       hover:bg-[#F0FBF3] transition-colors duration-200"
+            className="inline-flex items-center gap-2 bg-white text-nidam-navy font-semibold rounded-full px-7 py-3.5 text-sm
+                       hover:bg-nidam-green-soft transition-colors duration-200"
           >
             <MessageCircle size={18} aria-hidden="true" />
             {t('whatsapp_cta')}
           </a>
 
-          {/* Calendly */}
+          {/* Request a quote */}
           <a
-            href={CALENDLY_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Réserver un créneau"
+            href="#contact"
             className="inline-flex items-center gap-2 bg-transparent border-2 border-white text-white font-semibold rounded-full px-7 py-3.5 text-sm
                        hover:bg-white/10 transition-colors duration-200"
           >
-            <CalendarDays size={18} aria-hidden="true" />
-            {t('calendly_cta')}
+            <FileText size={18} aria-hidden="true" />
+            {tNav('cta')}
           </a>
         </motion.div>
       </div>

@@ -15,17 +15,17 @@ export default function SocialProof() {
 
   const stats: StatItem[] = [
     {
-      icon: <CheckCircle2 size={24} className="text-[#09B43A]" aria-hidden="true" />,
+      icon: <CheckCircle2 size={24} className="text-nidam-green-dark" aria-hidden="true" />,
       valueKey: 'stat1_value',
       labelKey: 'stat1_label',
     },
     {
-      icon: <Zap size={24} className="text-[#09B43A]" aria-hidden="true" />,
+      icon: <Zap size={24} className="text-nidam-green-dark" aria-hidden="true" />,
       valueKey: 'stat2_value',
       labelKey: 'stat2_label',
     },
     {
-      icon: <Star size={24} className="text-[#09B43A]" aria-hidden="true" />,
+      icon: <Star size={24} className="text-nidam-green-dark" aria-hidden="true" />,
       valueKey: 'stat3_value',
       labelKey: 'stat3_label',
     },
@@ -33,7 +33,7 @@ export default function SocialProof() {
 
   return (
     <div
-      className="w-full bg-[#F0FBF3] border-y py-6"
+      className="w-full bg-nidam-green-soft border-y py-6"
       style={{ borderColor: 'rgba(9, 180, 58, 0.2)' }}
       aria-label="Indicateurs clés"
     >
@@ -50,10 +50,10 @@ export default function SocialProof() {
             >
               {icon}
               <div>
-                <p className="text-3xl font-bold text-[#1B2D4F] leading-none ltr-numbers">
+                <p className="text-3xl font-bold text-nidam-navy leading-none ltr-numbers">
                   {t(valueKey)}
                 </p>
-                <p className="text-sm text-[#4A5568] mt-0.5">{t(labelKey)}</p>
+                <p className="text-sm text-nidam-muted mt-0.5">{t(labelKey)}</p>
               </div>
             </motion.div>
           ))}

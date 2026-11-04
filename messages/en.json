@@ -5,7 +5,12 @@
     "pricing": "Pricing",
     "about": "About",
     "contact": "Contact",
-    "cta": "Start a project"
+    "cta": "Request a quote",
+    "home_aria": "NIDAM, back to home",
+    "main_label": "Main navigation",
+    "menu_open": "Open menu",
+    "menu_close": "Close menu",
+    "lang_label": "Change language"
   },
   "hero": {
     "badge": "2 platforms in production",
@@ -70,7 +75,7 @@
     "scale_period": "Annual renewable contract",
     "pricing_note": "All prices are exclusive of tax. Eligible SMEs may receive up to 70% co-financing through the Maroc PME MOUSSANADA TI program. Contact us for details.",
     "cta_start": "Get started",
-    "cta_book": "Book a call",
+    "cta_book": "Contact us",
     "feature_stocks": "1 module of your choice (inventory, sales or members)",
     "feature_training_2h": "User training (2h)",
     "feature_docs": "User documentation",
@@ -101,9 +106,8 @@
   },
   "cta_section": {
     "title": "Ready to digitize your business?",
-    "subtitle": "Discuss your project on WhatsApp or book a free 30-minute diagnostic consultation.",
-    "whatsapp_cta": "Write on WhatsApp",
-    "calendly_cta": "Book a time slot"
+    "subtitle": "Message us on WhatsApp or request a quote. The first 30-minute diagnostic is free.",
+    "whatsapp_cta": "Write on WhatsApp"
   },
   "footer": {
     "tagline": "Management systems for Moroccan SMEs and associations.",
@@ -113,6 +117,17 @@
     "legal": "Legal notice · Privacy policy",
     "service1": "Retail management",
     "service2": "Association platforms",
-    "service3": "SME solutions"
+    "service3": "SME solutions",
+    "location": "Meknès, Morocco",
+    "email_aria": "Send us an email"
+  },
+  "whatsapp": {
+    "prefill": "Hello NIDAM, I'd like to organize my business.",
+    "button_aria": "Message us on WhatsApp",
+    "label": "WhatsApp"
+  },
+  "meta": {
+    "title": "NIDAM | Your business, organized.",
+    "description": "NIDAM builds custom management systems for shops, SMEs and associations in Morocco: stock, cash register, customer credit, members. Training included. Based in Meknès."
   }
 }

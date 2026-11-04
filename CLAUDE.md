@@ -210,11 +210,11 @@ All pages exist in **FR / EN / AR**. URL structure: `/fr/...`, `/en/...`, `/ar/.
 - **Wordmark:** "NiDam" in a custom rounded geometric sans, navy blue, with characteristic gaps/cuts in the letters.
 - Source files are in `/public/brand/` (currently PNG: `Nidam-01.png`, `Nidam-02.png`; SVG versions welcome later). Never redraw, stretch or recolor the logo.
 
-### Colors (sampled from the logo, approximate) **[exact HEX TO CONFIRM from source file]**
+### Colors (measured from `/public/brand/*.png` on 2026-11-04)
 | Token | Value | Use |
 |---|---|---|
-| `--nidam-green` | `#00A93A` | Brand accent, CTAs, highlights, icons |
-| `--nidam-navy` | `#173759` | Headings, text, dark sections, header/footer |
+| `--nidam-green` | `#00AD3C` | Brand accent, CTAs, highlights, icons |
+| `--nidam-navy` | `#153654` | Headings, text, dark sections, header/footer |
 | `--green-soft` | tint of green (~10%) | Badges, backgrounds of highlight blocks |
 | `--navy-deep` | darker navy | Dark mode background / hero gradients |
 | `--surface` | off-white (e.g. `#F7F9FB`) | Page background |
@@ -302,6 +302,6 @@ public/brand/                           → Logo files
 - Final price amounts (grid in section 3 is a research-based proposal).
 - Confirmation of each case-study result, and which clients can be named / shown.
 - Social media links; professional email address.
-- Exact brand HEX colors and SVG logo files.
+- SVG versions of the logo, and a white/reversed version for dark backgrounds.
 - Lead notification channel (email, Google Sheet, both).
 - Whether a CMS is needed later.

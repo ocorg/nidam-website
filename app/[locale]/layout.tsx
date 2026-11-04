@@ -1,37 +1,46 @@
 import type { Metadata } from 'next';
-import { Inter, Cairo } from 'next/font/google';
+import { Readex_Pro } from 'next/font/google';
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages } from 'next-intl/server';
+import { getMessages, getTranslations } from 'next-intl/server';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import WhatsAppButton from '@/components/WhatsAppButton';
+import { locales } from '@/lib/navigation';
+import { SITE_URL } from '@/content/site';
 import '../globals.css';
 
-const inter = Inter({
-  subsets: ['latin'],
-  variable: '--font-inter',
+// One font for Latin and Arabic, so all three languages look consistent.
+const readex = Readex_Pro({
+  subsets: ['latin', 'arabic'],
+  variable: '--font-readex',
   display: 'swap',
-  weight: ['400', '500', '600', '700'],
 });
 
-const cairo = Cairo({
-  subsets: ['arabic', 'latin'],
-  variable: '--font-cairo',
-  display: 'swap',
-  weight: ['400', '500', '600', '700'],
-});
+export async function generateMetadata({
+  params: { locale },
+}: {
+  params: { locale: string };
+}): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: 'meta' });
 
-export const metadata: Metadata = {
-  title: 'NiDam — Plateformes de gestion pour PMEs marocaines',
-  description:
-    'NiDam conçoit et déploie des plateformes de gestion sur mesure pour les PMEs, commerces et associations du Maroc en moins de 15 jours.',
-  keywords: ['gestion', 'PME', 'Maroc', 'ERP', 'plateforme', 'Meknès', 'NiDam'],
-  openGraph: {
-    title: 'NiDam — Plateformes de gestion pour PMEs marocaines',
-    description:
-      'Systèmes opérationnels déployés en moins de 15 jours pour les PMEs, commerces et associations du Maroc.',
-    type: 'website',
-  },
-};
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: t('title'),
+    description: t('description'),
+    alternates: {
+      canonical: `/${locale}`,
+      languages: Object.fromEntries(locales.map((l) => [l, `/${l}`])),
+    },
+    openGraph: {
+      title: t('title'),
+      description: t('description'),
+      url: `/${locale}`,
+      siteName: 'NIDAM',
+      locale,
+      type: 'website',
+    },
+  };
+}
 
 export default async function LocaleLayout({
   children,
@@ -43,16 +52,13 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   return (
-    <html
-      lang={locale}
-      dir={locale === 'ar' ? 'rtl' : 'ltr'}
-      className={`${inter.variable} ${cairo.variable}`}
-    >
-      <body className={`antialiased ${locale === 'ar' ? 'font-arabic' : 'font-sans'}`}>
+    <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} className={readex.variable}>
+      <body className="font-sans antialiased">
         <NextIntlClientProvider locale={locale} messages={messages}>
           <Navbar />
           {children}
           <Footer />
+          <WhatsAppButton />
         </NextIntlClientProvider>
       </body>
     </html>

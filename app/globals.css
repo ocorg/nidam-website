@@ -2,23 +2,38 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ─── NIDAM brand tokens (see CLAUDE.md §6) ───────────────────────
+   Values are "R G B" so Tailwind can add opacity.
+   green        #00AD3C  logo green: icons, accents, highlights (not for white text)
+   green-dark   #007F35  buttons with white text (passes WCAG AA contrast)
+   navy         #153654  logo navy: headings, body text, structure          */
+:root {
+  --nidam-green: 0 173 60;
+  --nidam-green-dark: 0 127 53;
+  --nidam-green-darker: 0 107 44;
+  --green-soft: 230 247 236;
+  --nidam-navy: 21 54 84;
+  --navy-deep: 12 34 56;
+  --surface: 247 249 251;
+  --ink-muted: 84 101 122;
+  --line: 227 232 238;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  font-family: var(--font-inter), system-ui, sans-serif;
+  background-color: rgb(var(--surface));
+  color: rgb(var(--nidam-navy));
 }
 
-html[lang="ar"] body {
-  font-family: var(--font-cairo), Arial, sans-serif;
-}
-
-[dir="rtl"] * {
+[dir='rtl'] * {
   letter-spacing: 0;
 }
 
-[dir="rtl"] .ltr-numbers {
+/* Keep numbers and prices left-to-right inside Arabic text */
+[dir='rtl'] .ltr-numbers {
   direction: ltr;
   unicode-bidi: isolate;
 }
@@ -28,4 +43,17 @@ html[lang="ar"] body {
   inset: 0;
   pointer-events: none;
   z-index: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

@@ -14,19 +14,19 @@ interface ServiceCard {
 
 const CARDS: ServiceCard[] = [
   {
-    icon: <ShoppingCart size={24} className="text-[#09B43A]" aria-hidden="true" />,
+    icon: <ShoppingCart size={24} className="text-nidam-green-dark" aria-hidden="true" />,
     titleKey: 'card1_title',
     descKey:  'card1_desc',
     badgeKey: 'card1_badge',
   },
   {
-    icon: <Users size={24} className="text-[#09B43A]" aria-hidden="true" />,
+    icon: <Users size={24} className="text-nidam-green-dark" aria-hidden="true" />,
     titleKey: 'card2_title',
     descKey:  'card2_desc',
     badgeKey: 'card2_badge',
   },
   {
-    icon: <Settings2 size={24} className="text-[#09B43A]" aria-hidden="true" />,
+    icon: <Settings2 size={24} className="text-nidam-green-dark" aria-hidden="true" />,
     titleKey: 'card3_title',
     descKey:  'card3_desc',
     badgeKey: 'card3_badge',
@@ -51,16 +51,16 @@ export default function Services() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <p className="text-sm font-semibold uppercase tracking-widest text-[#09B43A]">
+          <p className="text-sm font-semibold uppercase tracking-widest text-nidam-green-dark">
             {t('label')}
           </p>
           <h2
             id="services-title"
-            className="text-4xl font-bold text-[#1B2D4F] mt-2"
+            className="text-4xl font-bold text-nidam-navy mt-2"
           >
             {t('title')}
           </h2>
-          <p className="text-lg text-[#4A5568] max-w-xl mx-auto mt-3 leading-relaxed">
+          <p className="text-lg text-nidam-muted max-w-xl mx-auto mt-3 leading-relaxed">
             {t('subtitle')}
           </p>
         </motion.div>
@@ -74,23 +74,23 @@ export default function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="group flex flex-col gap-4 bg-white border border-[#E2E8F0] rounded-2xl p-8 cursor-default
+              className="group flex flex-col gap-4 bg-white border border-nidam-line rounded-2xl p-8 cursor-default
                          transition-all duration-200
-                         hover:border-[#09B43A] hover:shadow-lg hover:-translate-y-1"
+                         hover:border-nidam-green hover:shadow-lg hover:-translate-y-1"
             >
               {/* Icon */}
               <div
-                className="w-12 h-12 rounded-xl bg-[#F0FBF3] flex items-center justify-center flex-shrink-0"
+                className="w-12 h-12 rounded-xl bg-nidam-green-soft flex items-center justify-center flex-shrink-0"
                 aria-hidden="true"
               >
                 {icon}
               </div>
 
               {/* Text */}
-              <h3 className="text-xl font-bold text-[#1B2D4F]">
+              <h3 className="text-xl font-bold text-nidam-navy">
                 {t(titleKey)}
               </h3>
-              <p className="text-[#4A5568] text-sm leading-relaxed flex-1">
+              <p className="text-nidam-muted text-sm leading-relaxed flex-1">
                 {t(descKey)}
               </p>
 

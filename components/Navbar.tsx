@@ -2,190 +2,129 @@
 
 import { useState, useEffect } from 'react';
 import { useTranslations } from 'next-intl';
-import { useLocale } from 'next-intl';
-import { usePathname, useRouter } from '@/lib/navigation';
-import type { Locale } from '@/lib/navigation';
 import { Menu, X } from 'lucide-react';
-import { WHATSAPP_URL } from '@/lib/constants';
-import NiDamIcon from '@/components/ui/NiDamIcon';
+import Logo from '@/components/ui/Logo';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
 
-const NAV_LINKS: { key: string; href: string }[] = [
+// Section anchors on the home page for now. They become real pages in Phase 2.
+const NAV_LINKS = [
   { key: 'services', href: '#services' },
   { key: 'projects', href: '#projects' },
   { key: 'pricing',  href: '#pricing'  },
   { key: 'about',    href: '#about'    },
   { key: 'contact',  href: '#contact'  },
-];
+] as const;
 
-const LOCALES: { code: Locale; label: string }[] = [
-  { code: 'fr', label: 'FR'      },
-  { code: 'en', label: 'EN'      },
-  { code: 'ar', label: 'عربية'   },
-];
+// Temporary target for "Request a quote" until the contact page exists (Phase 3).
+const QUOTE_HREF = '#contact';
 
 export default function Navbar() {
-  const [scrolled, setScrolled]   = useState(false);
-  const [menuOpen, setMenuOpen]   = useState(false);
-  const t        = useTranslations('nav');
-  const locale   = useLocale();
-  const pathname = usePathname();
-  const router   = useRouter();
+  const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const t = useTranslations('nav');
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 60);
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  function switchLocale(next: Locale) {
-    router.replace(pathname, { locale: next });
-  }
+  // Close the mobile menu with the Escape key
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setMenuOpen(false);
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [menuOpen]);
+
+  const glass = scrolled || menuOpen;
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
-        scrolled ? 'bg-white/95 backdrop-blur-sm shadow-sm' : 'bg-transparent'
+      className={`fixed inset-x-0 top-0 z-50 border-b transition-all duration-200 ${
+        glass
+          ? 'border-nidam-line/70 bg-white/75 shadow-sm shadow-nidam-navy/5 backdrop-blur-md'
+          : 'border-transparent bg-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Main bar */}
-        <div className="flex items-center justify-between h-16 md:h-20 rtl:flex-row-reverse">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 md:h-20 lg:px-8">
+        {/* Logo */}
+        <a
+          href="#"
+          aria-label={t('home_aria')}
+          className="shrink-0 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green"
+        >
+          <Logo className="h-8 md:h-9" priority />
+        </a>
 
-          {/* Logo */}
-          <a
-            href="#"
-            className="flex items-center gap-2.5 flex-shrink-0 group"
-            aria-label="NiDam — retour à l'accueil"
-          >
-            <NiDamIcon size={32} />
-            <span className="font-bold text-xl text-[#1B2D4F] tracking-tight">
-              NiDam
-            </span>
-          </a>
-
-          {/* Desktop nav links */}
-          <nav className="hidden md:flex items-center gap-7" aria-label="Navigation principale">
-            {NAV_LINKS.map(({ key, href }) => (
-              <a
-                key={key}
-                href={href}
-                className="relative text-sm font-medium text-[#4A5568] hover:text-[#09B43A] transition-colors duration-200 group"
-              >
-                {t(key)}
-                <span className="absolute -bottom-0.5 left-0 rtl:left-auto rtl:right-0 w-0 h-0.5 bg-[#09B43A] rounded-full transition-all duration-200 group-hover:w-full" />
-              </a>
-            ))}
-          </nav>
-
-          {/* Desktop right: lang switcher + CTA */}
-          <div className="hidden md:flex items-center gap-5 rtl:flex-row-reverse">
-            {/* Language switcher */}
-            <div className="flex items-center gap-1" dir="ltr" aria-label="Changer de langue">
-              {LOCALES.map(({ code, label }, idx) => (
-                <span key={code} className="flex items-center gap-1">
-                  <button
-                    onClick={() => switchLocale(code)}
-                    aria-label={`Langue : ${code.toUpperCase()}`}
-                    aria-current={locale === code ? 'true' : undefined}
-                    className={`
-                      text-sm px-1.5 py-0.5 rounded transition-colors duration-200
-                      ${code === 'ar' ? 'font-arabic' : 'font-medium tracking-wide'}
-                      ${locale === code
-                        ? 'text-[#09B43A] font-semibold'
-                        : 'text-[#4A5568] hover:text-[#1B2D4F]'}
-                    `}
-                  >
-                    {label}
-                  </button>
-                  {idx < LOCALES.length - 1 && (
-                    <span aria-hidden="true" className="text-[#E2E8F0] select-none">|</span>
-                  )}
-                </span>
-              ))}
-            </div>
-
-            {/* CTA button */}
+        {/* Desktop links */}
+        <nav aria-label={t('main_label')} className="hidden items-center gap-7 lg:flex">
+          {NAV_LINKS.map(({ key, href }) => (
             <a
-              href={WHATSAPP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Démarrer un projet sur WhatsApp"
-              className="bg-[#09B43A] text-white rounded-full px-5 py-2.5 text-sm font-semibold hover:bg-[#059429] transition-colors duration-200 whitespace-nowrap"
+              key={key}
+              href={href}
+              className="group relative text-sm font-medium text-nidam-muted transition-colors duration-200 hover:text-nidam-navy"
             >
-              {t('cta')}
+              {t(key)}
+              <span className="absolute -bottom-1 start-0 h-0.5 w-0 rounded-full bg-nidam-green transition-all duration-200 group-hover:w-full" />
             </a>
-          </div>
+          ))}
+        </nav>
 
-          {/* Mobile hamburger */}
-          <button
-            className="md:hidden p-2 text-[#1B2D4F] rounded-lg hover:bg-[#F0FBF3] transition-colors"
-            onClick={() => setMenuOpen((o) => !o)}
-            aria-label={menuOpen ? 'Fermer le menu' : 'Ouvrir le menu'}
-            aria-expanded={menuOpen}
+        {/* Desktop: language + CTA */}
+        <div className="hidden items-center gap-5 lg:flex">
+          <LanguageSwitcher />
+          <a
+            href={QUOTE_HREF}
+            className="whitespace-nowrap rounded-full bg-nidam-green-dark px-5 py-2.5 text-sm font-semibold text-white
+                       transition-all duration-200 hover:bg-nidam-green-darker active:scale-[0.97]
+                       focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green focus-visible:ring-offset-2"
           >
-            {menuOpen ? <X size={22} /> : <Menu size={22} />}
-          </button>
+            {t('cta')}
+          </a>
         </div>
+
+        {/* Mobile menu toggle */}
+        <button
+          type="button"
+          onClick={() => setMenuOpen((o) => !o)}
+          aria-label={menuOpen ? t('menu_close') : t('menu_open')}
+          aria-expanded={menuOpen}
+          aria-controls="mobile-menu"
+          className="rounded-lg p-2 text-nidam-navy transition-colors hover:bg-nidam-green-soft lg:hidden
+                     focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green"
+        >
+          {menuOpen ? <X size={22} /> : <Menu size={22} />}
+        </button>
       </div>
 
       {/* Mobile drawer */}
       {menuOpen && (
-        <div className="md:hidden bg-white border-t border-[#E2E8F0] shadow-lg">
-          <div className="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-1">
-            {/* Nav links */}
+        <div id="mobile-menu" className="border-t border-nidam-line/70 lg:hidden">
+          <nav aria-label={t('main_label')} className="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-4 sm:px-6">
             {NAV_LINKS.map(({ key, href }) => (
               <a
                 key={key}
                 href={href}
                 onClick={() => setMenuOpen(false)}
-                className="py-3 px-2 text-sm font-medium text-[#4A5568] hover:text-[#09B43A] rounded-lg hover:bg-[#F0FBF3] transition-colors"
+                className="rounded-lg px-2 py-3 text-base font-medium text-nidam-navy transition-colors hover:bg-nidam-green-soft"
               >
                 {t(key)}
               </a>
             ))}
-
-            {/* Divider */}
-            <div className="border-t border-[#E2E8F0] mt-2 pt-3">
-              {/* Language switcher mobile */}
-              <div
-                className="flex items-center gap-1 px-2 mb-3"
-                dir="ltr"
-                aria-label="Changer de langue"
-              >
-                {LOCALES.map(({ code, label }, idx) => (
-                  <span key={code} className="flex items-center gap-1">
-                    <button
-                      onClick={() => switchLocale(code)}
-                      aria-label={`Langue : ${code.toUpperCase()}`}
-                      className={`
-                        text-sm px-2 py-1 rounded transition-colors
-                        ${code === 'ar' ? 'font-arabic' : 'font-medium'}
-                        ${locale === code
-                          ? 'text-[#09B43A] font-semibold'
-                          : 'text-[#4A5568]'}
-                      `}
-                    >
-                      {label}
-                    </button>
-                    {idx < LOCALES.length - 1 && (
-                      <span aria-hidden="true" className="text-[#E2E8F0]">|</span>
-                    )}
-                  </span>
-                ))}
-              </div>
-
-              {/* CTA full-width */}
+            <div className="mt-2 flex flex-col gap-4 border-t border-nidam-line pt-4">
+              <LanguageSwitcher className="px-1" />
               <a
-                href={WHATSAPP_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Démarrer un projet sur WhatsApp"
-                className="block w-full bg-[#09B43A] text-white rounded-full px-5 py-3 text-sm font-semibold text-center hover:bg-[#059429] transition-colors"
+                href={QUOTE_HREF}
+                onClick={() => setMenuOpen(false)}
+                className="block w-full rounded-full bg-nidam-green-dark px-5 py-3 text-center text-sm font-semibold text-white
+                           transition-colors hover:bg-nidam-green-darker"
               >
                 {t('cta')}
               </a>
             </div>
-          </div>
+          </nav>
         </div>
       )}
     </header>

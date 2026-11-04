@@ -13,7 +13,7 @@ interface ZelligePatternProps {
 export default function ZelligePattern({
   id,
   opacity = 0.06,
-  color = '#09B43A',
+  color = 'rgb(0 173 60)',
   className = '',
 }: ZelligePatternProps) {
   const patternId = `zellige-${id}`;

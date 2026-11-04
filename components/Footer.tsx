@@ -1,115 +1,95 @@
 import { useTranslations } from 'next-intl';
-import { MapPin, MessageCircle, Mail } from 'lucide-react';
-import NiDamIcon from '@/components/ui/NiDamIcon';
+import { MapPin, MessageCircle, Mail, Phone } from 'lucide-react';
+import Logo from '@/components/ui/Logo';
 import ZelligePattern from '@/components/ui/ZelligePattern';
-import { WHATSAPP_URL, EMAIL, LOCATION } from '@/lib/constants';
+import { EMAIL, PHONE_DISPLAY, PHONE_E164, whatsappUrl } from '@/content/site';
 
+// Light footer: the logo's navy wordmark needs a light background (no white logo version yet).
 export default function Footer() {
   const t = useTranslations('footer');
   const tNav = useTranslations('nav');
+  const tWa = useTranslations('whatsapp');
+
+  const heading = 'mb-4 text-xs font-semibold uppercase tracking-widest text-nidam-muted';
+  const link = 'text-sm text-nidam-navy transition-colors hover:text-nidam-green-dark';
 
   return (
-    <footer id="contact" className="relative bg-[#0F1A2E] text-white overflow-hidden">
-      <ZelligePattern id="footer" color="white" opacity={0.03} />
+    <footer id="contact" className="relative overflow-hidden border-t border-nidam-line bg-white">
+      <ZelligePattern id="footer" color="rgb(21 54 84)" opacity={0.035} />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
-        {/* Four-column grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
-
-          {/* Column 1 — Brand */}
+      <div className="relative z-10 mx-auto max-w-7xl px-4 pb-8 pt-16 sm:px-6 lg:px-8">
+        <div className="mb-12 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          {/* Brand */}
           <div className="flex flex-col gap-4">
-            <a href="#" className="flex items-center gap-2.5 group" aria-label="NiDam">
-              <NiDamIcon size={36} />
-              <span className="font-bold text-xl tracking-tight">NiDam</span>
+            <a href="#" aria-label={tNav('home_aria')} className="w-fit">
+              <Logo className="h-9" />
             </a>
-            <p className="text-sm text-gray-400 leading-relaxed max-w-[220px]">
-              {t('tagline')}
-            </p>
-            <div className="flex items-center gap-2 text-sm text-gray-400">
-              <MapPin size={14} className="text-[#09B43A] flex-shrink-0" aria-hidden="true" />
-              <span>{LOCATION}</span>
-            </div>
+            <p className="max-w-[240px] text-sm leading-relaxed text-nidam-muted">{t('tagline')}</p>
           </div>
 
-          {/* Column 2 — Navigation */}
+          {/* Navigation */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-4">
-              {t('nav_title')}
-            </h3>
+            <h3 className={heading}>{t('nav_title')}</h3>
             <ul className="flex flex-col gap-2">
               {(['services', 'projects', 'pricing', 'about'] as const).map((key) => (
                 <li key={key}>
-                  <a
-                    href={`#${key}`}
-                    className="text-sm text-gray-300 hover:text-[#09B43A] transition-colors"
-                  >
-                    {tNav(key)}
-                  </a>
+                  <a href={`#${key}`} className={link}>{tNav(key)}</a>
                 </li>
               ))}
             </ul>
           </div>
 
-          {/* Column 3 — Services */}
+          {/* Services */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-4">
-              {t('services_title')}
-            </h3>
+            <h3 className={heading}>{t('services_title')}</h3>
             <ul className="flex flex-col gap-2">
               {(['service1', 'service2', 'service3'] as const).map((key) => (
-                <li key={key}>
-                  <span className="text-sm text-gray-300">{t(key)}</span>
-                </li>
+                <li key={key} className="text-sm text-nidam-navy">{t(key)}</li>
               ))}
             </ul>
           </div>
 
-          {/* Column 4 — Contact */}
+          {/* Contact */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-4">
-              {t('contact_title')}
-            </h3>
+            <h3 className={heading}>{t('contact_title')}</h3>
             <ul className="flex flex-col gap-3">
               <li>
                 <a
-                  href={WHATSAPP_URL}
+                  href={whatsappUrl(tWa('prefill'))}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Contacter sur WhatsApp"
-                  className="flex items-center gap-2 text-sm text-gray-300 hover:text-[#09B43A] transition-colors"
+                  className={`flex items-center gap-2 ${link}`}
                 >
-                  <MessageCircle size={15} className="text-[#09B43A] flex-shrink-0" aria-hidden="true" />
-                  WhatsApp
+                  <MessageCircle size={15} className="shrink-0 text-nidam-green" aria-hidden="true" />
+                  {tWa('label')}
                 </a>
               </li>
               <li>
-                <a
-                  href={`mailto:${EMAIL}`}
-                  aria-label={`Envoyer un email à ${EMAIL}`}
-                  className="flex items-center gap-2 text-sm text-gray-300 hover:text-[#09B43A] transition-colors"
-                >
-                  <Mail size={15} className="text-[#09B43A] flex-shrink-0" aria-hidden="true" />
-                  {EMAIL}
+                <a href={`tel:${PHONE_E164}`} className={`flex items-center gap-2 ${link}`}>
+                  <Phone size={15} className="shrink-0 text-nidam-green" aria-hidden="true" />
+                  <span dir="ltr">{PHONE_DISPLAY}</span>
                 </a>
               </li>
               <li>
-                <div className="flex items-center gap-2 text-sm text-gray-400">
-                  <MapPin size={15} className="text-[#09B43A] flex-shrink-0" aria-hidden="true" />
-                  {LOCATION}
-                </div>
+                <a href={`mailto:${EMAIL}`} aria-label={`${t('email_aria')}: ${EMAIL}`} className={`flex items-center gap-2 ${link}`}>
+                  <Mail size={15} className="shrink-0 text-nidam-green" aria-hidden="true" />
+                  <span dir="ltr">{EMAIL}</span>
+                </a>
+              </li>
+              <li className="flex items-center gap-2 text-sm text-nidam-navy">
+                <MapPin size={15} className="shrink-0 text-nidam-green" aria-hidden="true" />
+                {t('location')}
               </li>
             </ul>
           </div>
         </div>
 
         {/* Bottom bar */}
-        <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 rtl:sm:flex-row-reverse">
-          <p className="text-sm text-gray-400">
-            © {new Date().getFullYear()} NiDam
+        <div className="flex flex-col items-center justify-between gap-4 border-t border-nidam-line pt-6 sm:flex-row">
+          <p className="text-sm text-nidam-muted">
+            © <span className="ltr-numbers">{new Date().getFullYear()}</span> NIDAM
           </p>
-          <p className="text-sm text-gray-400">
-            {t('legal')}
-          </p>
+          <p className="text-sm text-nidam-muted">{t('legal')}</p>
         </div>
       </div>
     </footer>

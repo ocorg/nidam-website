@@ -5,7 +5,12 @@
     "pricing": "Tarifs",
     "about": "À propos",
     "contact": "Contact",
-    "cta": "Démarrer un projet"
+    "cta": "Demander un devis",
+    "home_aria": "NIDAM, retour à l’accueil",
+    "main_label": "Navigation principale",
+    "menu_open": "Ouvrir le menu",
+    "menu_close": "Fermer le menu",
+    "lang_label": "Changer de langue"
   },
   "hero": {
     "badge": "2 plateformes en production",
@@ -70,7 +75,7 @@
     "scale_period": "Contrat annuel reconductible",
     "pricing_note": "Tous les tarifs sont exprimés HT. Les PMEs éligibles peuvent bénéficier d'une prise en charge jusqu'à 70% via le programme MOUSSANADA TI de Maroc PME. Contactez-nous pour en savoir plus.",
     "cta_start": "Démarrer",
-    "cta_book": "Prendre rendez-vous",
+    "cta_book": "Nous contacter",
     "feature_stocks": "1 module au choix (stocks, ventes ou membres)",
     "feature_training_2h": "Formation utilisateur (2h)",
     "feature_docs": "Documentation d'utilisation",
@@ -101,9 +106,8 @@
   },
   "cta_section": {
     "title": "Prêt à digitaliser votre activité ?",
-    "subtitle": "Discutez de votre projet sur WhatsApp ou réservez un créneau de 30 minutes pour un diagnostic gratuit.",
-    "whatsapp_cta": "Écrire sur WhatsApp",
-    "calendly_cta": "Réserver un créneau"
+    "subtitle": "Écrivez-nous sur WhatsApp ou demandez un devis. Le premier diagnostic de 30 minutes est gratuit.",
+    "whatsapp_cta": "Écrire sur WhatsApp"
   },
   "footer": {
     "tagline": "Systèmes de gestion pour PMEs et associations marocaines.",
@@ -113,6 +117,17 @@
     "legal": "Mentions légales · Politique de confidentialité",
     "service1": "Gestion de commerce",
     "service2": "Plateformes associatives",
-    "service3": "Solutions PME"
+    "service3": "Solutions PME",
+    "location": "Meknès, Maroc",
+    "email_aria": "Nous envoyer un email"
+  },
+  "whatsapp": {
+    "prefill": "Bonjour NIDAM, je souhaite organiser mon activité.",
+    "button_aria": "Nous écrire sur WhatsApp",
+    "label": "WhatsApp"
+  },
+  "meta": {
+    "title": "NIDAM | Votre activité, organisée.",
+    "description": "NIDAM conçoit des systèmes de gestion sur mesure pour les commerces, PME et associations au Maroc : stock, caisse, crédits clients, adhérents. Formation incluse. Basé à Meknès."
   }
 }

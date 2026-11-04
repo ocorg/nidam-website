@@ -11,13 +11,13 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantClasses: Record<ButtonVariant, string> = {
   default:
-    'bg-[#09B43A] text-white hover:bg-[#059429] border border-transparent',
+    'bg-nidam-green-dark text-white hover:bg-nidam-green-darker border border-transparent',
   outline:
-    'bg-transparent text-[#1B2D4F] border border-[#1B2D4F] hover:bg-[#1B2D4F] hover:text-white',
+    'bg-transparent text-nidam-navy border border-nidam-navy hover:bg-nidam-navy hover:text-white',
   ghost:
-    'bg-transparent text-[#1B2D4F] hover:bg-[#F0FBF3] border border-transparent',
+    'bg-transparent text-nidam-navy hover:bg-nidam-green-soft border border-transparent',
   secondary:
-    'bg-[#1B2D4F] text-white hover:bg-[#0f1a2e] border border-transparent',
+    'bg-nidam-navy text-white hover:bg-nidam-navy-deep border border-transparent',
 };
 
 const sizeClasses: Record<ButtonSize, string> = {
@@ -36,7 +36,7 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
           inline-flex items-center justify-center gap-2
           rounded-full font-semibold
           transition-all duration-200
-          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09B43A] focus-visible:ring-offset-2
+          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green focus-visible:ring-offset-2
           disabled:opacity-50 disabled:pointer-events-none
           ${variantClasses[variant]}
           ${sizeClasses[size]}
