@@ -1,108 +1,171 @@
 {
+  "meta": {
+    "title": "NIDAM | Your business, organized.",
+    "description": "NIDAM builds custom management systems for shops, SMEs and associations in Morocco: stock, cash register, customer credit, members. Training included. Based in Meknès."
+  },
   "nav": {
-    "services": "Services",
     "projects": "Projects",
-    "pricing": "Pricing",
-    "about": "About",
     "contact": "Contact",
     "cta": "Request a quote",
     "home_aria": "NIDAM, back to home",
     "main_label": "Main navigation",
     "menu_open": "Open menu",
     "menu_close": "Close menu",
-    "lang_label": "Change language"
+    "lang_label": "Change language",
+    "solutions": "Solutions",
+    "process": "How we work"
   },
-  "hero": {
-    "badge": "2 platforms in production",
-    "title": "Your business, driven by your data.",
-    "subtitle": "NiDam builds and deploys custom management platforms for Moroccan SMEs, retailers, and associations — in under 15 days.",
-    "cta_primary": "Start a project",
-    "cta_secondary": "See our work"
+  "whatsapp": {
+    "prefill": "Hello NIDAM, I'd like to organize my business.",
+    "button_aria": "Message us on WhatsApp",
+    "label": "WhatsApp"
   },
-  "social_proof": {
-    "stat1_value": "2",
-    "stat1_label": "platforms in production",
-    "stat2_value": "< 15d",
-    "stat2_label": "deployment time",
-    "stat3_value": "100%",
-    "stat3_label": "custom-built"
-  },
-  "services": {
-    "label": "Our services",
-    "title": "What we build",
-    "subtitle": "Not showcase websites. Operational systems your teams use every day.",
-    "card1_title": "Retail management",
-    "card1_desc": "Inventory, sales, labeling and reports. Everything a shop needs to run operations without Excel spreadsheets.",
-    "card1_badge": "Starter or Growth",
-    "card2_title": "Association platforms",
-    "card2_desc": "Members, dues, events, tasks. A central interface for associations looking to professionalize their operations.",
-    "card2_badge": "Starter or Growth",
-    "card3_title": "Custom SME solutions",
-    "card3_desc": "Specific needs, complex workflows, multiple teams. We build exactly what you need.",
-    "card3_badge": "Growth or Scale"
-  },
-  "projects": {
-    "label": "Case studies",
-    "title": "Our work",
-    "subtitle": "Systems in production. Not prototypes.",
-    "project1_sector": "Retail",
-    "project1_title": "BZG Group Terminal",
-    "project1_desc": "Mini-ERP deployed for Electro Zaki and Hamid Phones — two electronics shops in Meknès. Full stock management, sales tracking, automated Phomemo label printing, and performance reports.",
-    "project1_status": "Live in production",
-    "project2_sector": "Association",
-    "project2_title": "Solident Terminal",
-    "project2_desc": "Full management platform for Association Solident — a dental student and professional association in Meknès. Member and dues management, task and project tracking, events, and internal communication.",
-    "project2_status": "Live in production"
-  },
-  "pricing": {
-    "label": "Pricing",
-    "title": "Pricing built for the Moroccan market",
-    "subtitle": "Transparent. No surprises. Eligible for Maroc PME co-financing.",
-    "starter_title": "Starter",
-    "starter_tagline": "Get started quickly and well",
-    "starter_price": "8,000 – 12,000 DH",
-    "starter_period": "one-time implementation",
-    "starter_monthly": "+ 500 DH / month",
-    "growth_title": "Growth",
-    "growth_tagline": "For SMEs that want more",
-    "growth_badge": "Most popular",
-    "growth_price": "20,000 – 45,000 DH",
-    "growth_period": "one-time implementation",
-    "growth_monthly": "+ 1,000 – 1,500 DH / month",
-    "scale_title": "Scale",
-    "scale_tagline": "Long-term partnership",
-    "scale_price": "3,000 – 5,000 DH / month",
-    "scale_period": "Annual renewable contract",
-    "pricing_note": "All prices are exclusive of tax. Eligible SMEs may receive up to 70% co-financing through the Maroc PME MOUSSANADA TI program. Contact us for details.",
-    "cta_start": "Get started",
-    "cta_book": "Contact us",
-    "feature_stocks": "1 module of your choice (inventory, sales or members)",
-    "feature_training_2h": "User training (2h)",
-    "feature_docs": "User documentation",
-    "feature_hosting": "Cloud hosting included",
-    "feature_deploy_14": "Deployment in 7 to 14 days",
-    "feature_3_modules": "3 to 5 custom modules",
-    "feature_integrations": "Advanced integrations (email, SMS, Excel exports)",
-    "feature_dashboard": "Management dashboard",
-    "feature_training_4h": "Team training (4h)",
-    "feature_support": "Priority support for 3 months",
-    "feature_deploy_6w": "Deployment in 3 to 6 weeks",
-    "feature_unlimited": "Unlimited feature updates (defined annual volume)",
-    "feature_audit": "Annual performance audit",
-    "feature_new_staff": "New staff onboarding training",
-    "feature_response": "Guaranteed 24-hour response"
-  },
-  "about": {
-    "label": "About NiDam",
-    "title": "A local developer. Systems that work.",
-    "p1": "NiDam was born from a simple observation: Moroccan SMEs and associations deserve management tools built for their reality — in French and Arabic, maintained locally, by someone who picks up the phone.",
-    "p2": "NiDam is not a web agency that makes showcase sites. It is a systems agency — founded in Meknès, built around two real clients, and whose very name (نظام — nidhām) means 'system' in Arabic.",
-    "counter1_value": "2",
-    "counter1_label": "systems in production",
-    "counter2_value": "< 15d",
-    "counter2_label": "average deployment time",
-    "stack_title": "Our tech stack",
-    "cta_link": "Explore our services"
+  "home": {
+    "hero": {
+      "badge": "5+ systems in production",
+      "subtitle": "NIDAM turns your notebooks, Excel files and WhatsApp messages into a simple management system built around your business. For shops, SMEs and associations in Morocco.",
+      "chip_stock": "Stock up to date",
+      "chip_training": "Training included",
+      "screenshot_alt": "Point of sale of a phone shop running on a NIDAM system",
+      "title": "Your business, driven by your data."
+    },
+    "numbers": {
+      "label": "NIDAM in numbers",
+      "systems_value": "5+",
+      "systems_label": "systems in production",
+      "custom_value": "100%",
+      "custom_label": "custom-built",
+      "diagnostic_value": "0 DH",
+      "diagnostic_label": "for the first diagnostic"
+    },
+    "pain": {
+      "eyebrow": "Before / After",
+      "title": "No more notebooks, fragile Excel files and lost messages.",
+      "subtitle": "You keep your way of working. NIDAM makes it clear, fast and reliable.",
+      "before_title": "Today",
+      "after_title": "With NIDAM",
+      "before_items": [
+        "Sales and stock written in a notebook",
+        "Excel files that break or get lost",
+        "Orders scattered across WhatsApp",
+        "Forgotten customer credit",
+        "Cash counted by hand every evening"
+      ],
+      "after_items": [
+        "Every sale recorded in seconds",
+        "Stock updated in real time",
+        "Orders and deliveries in one place",
+        "Every customer credit tracked until paid",
+        "Daily cash calculated automatically"
+      ]
+    },
+    "tiers": {
+      "eyebrow": "Our solutions",
+      "title": "Which solution fits you?",
+      "subtitle": "Two offers, both custom-built. We help you choose during the free diagnostic.",
+      "from": "From",
+      "currency": "DH",
+      "for_label": "Who is it for?",
+      "included": "Included in every project: free diagnostic, setup, import of your data and training for your team.",
+      "essentiel": {
+        "name": "NIDAM Essentiel",
+        "tagline": "Simple and fast, on Google tools",
+        "for": "Small shops, single-site businesses, associations, tight budgets.",
+        "features": [
+          "Quick to set up",
+          "Built on Google Sheets, which you already know",
+          "Works on your phone",
+          "Low cost"
+        ]
+      },
+      "pro": {
+        "name": "NIDAM Pro",
+        "tagline": "Your own web platform",
+        "for": "Growing businesses with several users, roles or locations.",
+        "features": [
+          "Custom web application",
+          "Several areas and roles, with secure access",
+          "Fast, even with lots of data",
+          "Grows with your business"
+        ]
+      }
+    },
+    "projects": {
+      "eyebrow": "Projects",
+      "title": "Systems used every day",
+      "subtitle": "A few projects in production with our clients.",
+      "screenshot_alt": "Screenshot of {name}",
+      "features_label": "Main features",
+      "items": {
+        "electro-zaki": {
+          "name": "Electro Zaki",
+          "sector": "Phones and accessories",
+          "summary": "The management system of a phone shop: point of sale, stock with IMEI tracking, customer credit, repairs and deliveries. Connected to the shop’s online catalogue.",
+          "features": [
+            "Point of sale",
+            "Stock and IMEI",
+            "Daily cash register",
+            "Customer credit",
+            "Repairs",
+            "Online catalogue"
+          ]
+        },
+        "lm3allem": {
+          "name": "Lm3allem Clothing",
+          "sector": "Clothing and suit rental",
+          "summary": "A 3-area platform for a clothing store: the shop, suit sales and rentals, and the owner’s back office. In Arabic, usable on a phone.",
+          "features": [
+            "Point of sale",
+            "Rentals and deposits",
+            "Stock by size and colour",
+            "Cash and credit",
+            "3 areas"
+          ]
+        },
+        "solident": {
+          "name": "Association Solident",
+          "sector": "Oral health association",
+          "summary": "The association’s public website in 3 languages, with donations and campaigns, plus a management area for the team: volunteers, events, tasks and projects.",
+          "features": [
+            "Site FR · AR · EN",
+            "Donations and campaigns",
+            "Volunteers and sign-ups",
+            "Tasks and projects"
+          ]
+        }
+      }
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "From notebook to system, in 6 steps",
+      "subtitle": "We’re with you from the first meeting until after launch.",
+      "steps": [
+        {
+          "title": "Diagnostic",
+          "desc": "We look at how you work today, your pain points and your goals. Free."
+        },
+        {
+          "title": "Mockup",
+          "desc": "You see what your system will look like before we build it."
+        },
+        {
+          "title": "Build",
+          "desc": "We build the system around how your business really works."
+        },
+        {
+          "title": "Setup",
+          "desc": "Go-live, user accounts and import of your Excel or paper data."
+        },
+        {
+          "title": "Training",
+          "desc": "Each team member learns to use it, with videos and a quick guide."
+        },
+        {
+          "title": "Follow-up",
+          "desc": "A follow-up session after launch, then ongoing support if you want it."
+        }
+      ]
+    }
   },
   "cta_section": {
     "title": "Ready to digitize your business?",
@@ -110,24 +173,15 @@
     "whatsapp_cta": "Write on WhatsApp"
   },
   "footer": {
-    "tagline": "Management systems for Moroccan SMEs and associations.",
+    "tagline": "Custom management systems for shops, SMEs and associations in Morocco.",
     "nav_title": "Navigation",
     "services_title": "Services",
     "contact_title": "Contact",
     "legal": "Legal notice · Privacy policy",
-    "service1": "Retail management",
-    "service2": "Association platforms",
-    "service3": "SME solutions",
+    "service1": "NIDAM Essentiel",
+    "service2": "NIDAM Pro",
+    "service3": "Training and support",
     "location": "Meknès, Morocco",
     "email_aria": "Send us an email"
-  },
-  "whatsapp": {
-    "prefill": "Hello NIDAM, I'd like to organize my business.",
-    "button_aria": "Message us on WhatsApp",
-    "label": "WhatsApp"
-  },
-  "meta": {
-    "title": "NIDAM | Your business, organized.",
-    "description": "NIDAM builds custom management systems for shops, SMEs and associations in Morocco: stock, cash register, customer credit, members. Training included. Based in Meknès."
   }
 }

@@ -1,108 +1,171 @@
 {
+  "meta": {
+    "title": "NIDAM | Votre activité, organisée.",
+    "description": "NIDAM conçoit des systèmes de gestion sur mesure pour les commerces, PME et associations au Maroc : stock, caisse, crédits clients, adhérents. Formation incluse. Basé à Meknès."
+  },
   "nav": {
-    "services": "Services",
-    "projects": "Projets",
-    "pricing": "Tarifs",
-    "about": "À propos",
+    "projects": "Réalisations",
     "contact": "Contact",
     "cta": "Demander un devis",
     "home_aria": "NIDAM, retour à l’accueil",
     "main_label": "Navigation principale",
     "menu_open": "Ouvrir le menu",
     "menu_close": "Fermer le menu",
-    "lang_label": "Changer de langue"
+    "lang_label": "Changer de langue",
+    "solutions": "Solutions",
+    "process": "Méthode"
   },
-  "hero": {
-    "badge": "2 plateformes en production",
-    "title": "Votre entreprise, pilotée par vos données.",
-    "subtitle": "NiDam conçoit et déploie des plateformes de gestion sur mesure pour les PMEs, commerces et associations du Maroc — en moins de 15 jours.",
-    "cta_primary": "Démarrer un projet",
-    "cta_secondary": "Voir nos réalisations"
+  "whatsapp": {
+    "prefill": "Bonjour NIDAM, je souhaite organiser mon activité.",
+    "button_aria": "Nous écrire sur WhatsApp",
+    "label": "WhatsApp"
   },
-  "social_proof": {
-    "stat1_value": "2",
-    "stat1_label": "plateformes en production",
-    "stat2_value": "< 15j",
-    "stat2_label": "délai de déploiement",
-    "stat3_value": "100%",
-    "stat3_label": "sur mesure"
-  },
-  "services": {
-    "label": "Nos services",
-    "title": "Ce que nous construisons",
-    "subtitle": "Pas des sites vitrines. Des systèmes opérationnels que vos équipes utilisent au quotidien.",
-    "card1_title": "Gestion de commerce",
-    "card1_desc": "Stocks, ventes, étiquetage et rapports. Tout ce dont un commerce a besoin pour piloter ses opérations sans tableur Excel.",
-    "card1_badge": "Starter ou Growth",
-    "card2_title": "Plateformes associatives",
-    "card2_desc": "Membres, cotisations, événements, tâches. Une interface centrale pour les associations qui veulent se professionnaliser.",
-    "card2_badge": "Starter ou Growth",
-    "card3_title": "Solutions PME sur mesure",
-    "card3_desc": "Besoins spécifiques, flux complexes, équipes multiples. Nous construisons exactement ce dont vous avez besoin.",
-    "card3_badge": "Growth ou Scale"
-  },
-  "projects": {
-    "label": "Réalisations",
-    "title": "Nos réalisations",
-    "subtitle": "Des systèmes en production. Pas des prototypes.",
-    "project1_sector": "Commerce de détail",
-    "project1_title": "BZG Group Terminal",
-    "project1_desc": "Mini-ERP déployé pour Electro Zaki et Hamid Phones — deux commerces d'électronique à Meknès. Gestion complète des stocks, suivi des ventes, étiquetage automatisé via imprimante Phomemo, et rapports de performance.",
-    "project1_status": "En production",
-    "project2_sector": "Association",
-    "project2_title": "Solident Terminal",
-    "project2_desc": "Plateforme de gestion complète pour l'Association Solident — association estudiantine et professionnelle dentaire à Meknès. Gestion des membres et cotisations, suivi des tâches et projets internes, événements et communication interne.",
-    "project2_status": "En production"
-  },
-  "pricing": {
-    "label": "Tarifs",
-    "title": "Des tarifs calibrés pour le marché marocain",
-    "subtitle": "Transparent. Sans surprise. Éligible au soutien Maroc PME.",
-    "starter_title": "Starter",
-    "starter_tagline": "Démarrer vite et bien",
-    "starter_price": "8 000 – 12 000 DH",
-    "starter_period": "implémentation unique",
-    "starter_monthly": "+ 500 DH / mois",
-    "growth_title": "Growth",
-    "growth_tagline": "Pour les PMEs qui veulent plus",
-    "growth_badge": "Le plus populaire",
-    "growth_price": "20 000 – 45 000 DH",
-    "growth_period": "implémentation unique",
-    "growth_monthly": "+ 1 000 – 1 500 DH / mois",
-    "scale_title": "Scale",
-    "scale_tagline": "Partenariat long terme",
-    "scale_price": "3 000 – 5 000 DH / mois",
-    "scale_period": "Contrat annuel reconductible",
-    "pricing_note": "Tous les tarifs sont exprimés HT. Les PMEs éligibles peuvent bénéficier d'une prise en charge jusqu'à 70% via le programme MOUSSANADA TI de Maroc PME. Contactez-nous pour en savoir plus.",
-    "cta_start": "Démarrer",
-    "cta_book": "Nous contacter",
-    "feature_stocks": "1 module au choix (stocks, ventes ou membres)",
-    "feature_training_2h": "Formation utilisateur (2h)",
-    "feature_docs": "Documentation d'utilisation",
-    "feature_hosting": "Hébergement cloud inclus",
-    "feature_deploy_14": "Déploiement en 7 à 14 jours",
-    "feature_3_modules": "3 à 5 modules sur mesure",
-    "feature_integrations": "Intégrations avancées (email, SMS, exports Excel)",
-    "feature_dashboard": "Tableau de bord de pilotage",
-    "feature_training_4h": "Formation équipe (4h)",
-    "feature_support": "Support prioritaire 3 mois",
-    "feature_deploy_6w": "Déploiement en 3 à 6 semaines",
-    "feature_unlimited": "Évolutions illimitées (volume annuel défini)",
-    "feature_audit": "Audit annuel de performance",
-    "feature_new_staff": "Formation nouveaux collaborateurs",
-    "feature_response": "Réponse garantie sous 24 heures"
-  },
-  "about": {
-    "label": "À propos de NiDam",
-    "title": "Un développeur local. Des systèmes qui fonctionnent.",
-    "p1": "NiDam est née d'un constat simple : les PMEs et associations marocaines méritent des outils de gestion adaptés à leur réalité — en français et en arabe, maintenus localement, par quelqu'un qui répond quand on l'appelle.",
-    "p2": "NiDam n'est pas une agence web qui fait des sites vitrines. C'est une agence de systèmes — fondée à Meknès, construite autour de deux clients réels, et dont le nom lui-même (نظام — nidhām) signifie « système » en arabe.",
-    "counter1_value": "2",
-    "counter1_label": "systèmes en production",
-    "counter2_value": "< 15j",
-    "counter2_label": "délai moyen de déploiement",
-    "stack_title": "Notre stack technique",
-    "cta_link": "Découvrir nos services"
+  "home": {
+    "hero": {
+      "badge": "5+ systèmes en production",
+      "subtitle": "NIDAM transforme vos cahiers, fichiers Excel et messages WhatsApp en un système de gestion simple, construit autour de votre activité. Pour les commerces, PME et associations au Maroc.",
+      "chip_stock": "Stock à jour",
+      "chip_training": "Formation incluse",
+      "screenshot_alt": "Caisse d’un magasin de téléphones gérée avec un système NIDAM",
+      "title": "Votre entreprise, pilotée par vos données."
+    },
+    "numbers": {
+      "label": "NIDAM en chiffres",
+      "systems_value": "5+",
+      "systems_label": "systèmes en production",
+      "custom_value": "100 %",
+      "custom_label": "sur mesure",
+      "diagnostic_value": "0 DH",
+      "diagnostic_label": "pour le premier diagnostic"
+    },
+    "pain": {
+      "eyebrow": "Avant / Après",
+      "title": "Fini le cahier, l’Excel fragile et les messages perdus.",
+      "subtitle": "Vous gardez votre façon de travailler. NIDAM la rend claire, rapide et fiable.",
+      "before_title": "Aujourd’hui",
+      "after_title": "Avec NIDAM",
+      "before_items": [
+        "Ventes et stock notés dans un cahier",
+        "Fichiers Excel qui se cassent ou se perdent",
+        "Commandes éparpillées dans WhatsApp",
+        "Crédits clients oubliés",
+        "Caisse comptée à la main chaque soir"
+      ],
+      "after_items": [
+        "Chaque vente enregistrée en quelques secondes",
+        "Stock à jour en temps réel",
+        "Commandes et livraisons suivies au même endroit",
+        "Chaque crédit client suivi jusqu’au paiement",
+        "Caisse du jour calculée automatiquement"
+      ]
+    },
+    "tiers": {
+      "eyebrow": "Nos solutions",
+      "title": "Quelle solution pour vous ?",
+      "subtitle": "Deux offres, toutes les deux sur mesure. Nous vous aidons à choisir pendant le diagnostic gratuit.",
+      "from": "À partir de",
+      "currency": "DH",
+      "for_label": "Pour qui ?",
+      "included": "Inclus dans chaque projet : diagnostic gratuit, installation, import de vos données et formation de votre équipe.",
+      "essentiel": {
+        "name": "NIDAM Essentiel",
+        "tagline": "Simple et rapide, sur les outils Google",
+        "for": "Petits commerces, activités sur un seul site, associations, budgets serrés.",
+        "features": [
+          "Mis en place rapidement",
+          "Basé sur Google Sheets, que vous connaissez déjà",
+          "Fonctionne sur téléphone",
+          "Coût réduit"
+        ]
+      },
+      "pro": {
+        "name": "NIDAM Pro",
+        "tagline": "Votre propre plateforme web",
+        "for": "Entreprises en croissance, avec plusieurs utilisateurs, rôles ou points de vente.",
+        "features": [
+          "Application web sur mesure",
+          "Plusieurs espaces et rôles, avec accès sécurisés",
+          "Rapide, même avec beaucoup de données",
+          "Évolue avec votre activité"
+        ]
+      }
+    },
+    "projects": {
+      "eyebrow": "Réalisations",
+      "title": "Des systèmes utilisés tous les jours",
+      "subtitle": "Quelques projets en production chez nos clients.",
+      "screenshot_alt": "Capture d’écran de {name}",
+      "features_label": "Fonctionnalités principales",
+      "items": {
+        "electro-zaki": {
+          "name": "Electro Zaki",
+          "sector": "Téléphonie et accessoires",
+          "summary": "Le système de gestion d’un magasin de téléphones : caisse et ventes, stock avec suivi IMEI, crédits clients, réparations et livraisons. Relié au site catalogue de la boutique.",
+          "features": [
+            "Point de vente",
+            "Stock et IMEI",
+            "Caisse du jour",
+            "Crédits clients",
+            "Réparations",
+            "Site catalogue"
+          ]
+        },
+        "lm3allem": {
+          "name": "Lm3allem Clothing",
+          "sector": "Prêt-à-porter et location de costumes",
+          "summary": "Une plateforme en 3 espaces pour une boutique de vêtements : le magasin, la vente et location de costumes, et la gestion pour le propriétaire. En arabe, utilisable sur téléphone.",
+          "features": [
+            "Point de vente",
+            "Locations et cautions",
+            "Stock par taille et couleur",
+            "Caisse et crédits",
+            "3 espaces"
+          ]
+        },
+        "solident": {
+          "name": "Association Solident",
+          "sector": "Association de santé bucco-dentaire",
+          "summary": "Le site public de l’association en 3 langues, avec dons et campagnes, plus un espace de gestion pour l’équipe : bénévoles, événements, tâches et projets.",
+          "features": [
+            "Site FR · AR · EN",
+            "Dons et campagnes",
+            "Bénévoles et inscriptions",
+            "Tâches et projets"
+          ]
+        }
+      }
+    },
+    "process": {
+      "eyebrow": "Notre méthode",
+      "title": "De votre cahier à votre système, en 6 étapes",
+      "subtitle": "Nous vous accompagnons du premier rendez-vous jusqu’après le lancement.",
+      "steps": [
+        {
+          "title": "Diagnostic",
+          "desc": "Nous analysons votre façon de travailler, vos difficultés et vos objectifs. Gratuit."
+        },
+        {
+          "title": "Maquette",
+          "desc": "Vous voyez à quoi ressemblera votre système avant sa construction."
+        },
+        {
+          "title": "Développement",
+          "desc": "Nous construisons le système autour de votre activité réelle."
+        },
+        {
+          "title": "Installation",
+          "desc": "Mise en service, comptes utilisateurs et import de vos données Excel ou papier."
+        },
+        {
+          "title": "Formation",
+          "desc": "Chaque membre de l’équipe apprend à l’utiliser, avec vidéos et guide."
+        },
+        {
+          "title": "Suivi",
+          "desc": "Une séance de suivi après le lancement, puis un support si vous le souhaitez."
+        }
+      ]
+    }
   },
   "cta_section": {
     "title": "Prêt à digitaliser votre activité ?",
@@ -110,24 +173,15 @@
     "whatsapp_cta": "Écrire sur WhatsApp"
   },
   "footer": {
-    "tagline": "Systèmes de gestion pour PMEs et associations marocaines.",
+    "tagline": "Des systèmes de gestion sur mesure pour les commerces, PME et associations au Maroc.",
     "nav_title": "Navigation",
     "services_title": "Services",
     "contact_title": "Contact",
     "legal": "Mentions légales · Politique de confidentialité",
-    "service1": "Gestion de commerce",
-    "service2": "Plateformes associatives",
-    "service3": "Solutions PME",
+    "service1": "NIDAM Essentiel",
+    "service2": "NIDAM Pro",
+    "service3": "Formation et accompagnement",
     "location": "Meknès, Maroc",
     "email_aria": "Nous envoyer un email"
-  },
-  "whatsapp": {
-    "prefill": "Bonjour NIDAM, je souhaite organiser mon activité.",
-    "button_aria": "Nous écrire sur WhatsApp",
-    "label": "WhatsApp"
-  },
-  "meta": {
-    "title": "NIDAM | Votre activité, organisée.",
-    "description": "NIDAM conçoit des systèmes de gestion sur mesure pour les commerces, PME et associations au Maroc : stock, caisse, crédits clients, adhérents. Formation incluse. Basé à Meknès."
   }
 }

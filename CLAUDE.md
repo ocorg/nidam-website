@@ -136,6 +136,12 @@ The results below are hypotheses. **Do not publish any of them until Oussama has
 - **Solution:** operational management system for the association (activities/campaigns, beneficiaries, volunteers, resources).
 - **Proposed results:** organized beneficiary and campaign records; easier reporting to members and partners.
 
+### Decisions (2026-11-04)
+- Featured on the home page: **Electro Zaki**, **Lm3allem Clothing** (spelling as in the app), **Association Solident**. All three are Pro. Client names may be shown.
+- **Screenshots must blur client data** (shop/brand names inside the app, products, prices, amounts, customer and staff names). Blur script pattern: sharp `extract → blur → composite`, output WebP in `/public/projects/<slug>/`.
+- Fresh screenshots are taken from the running systems with a temporary admin that is deleted afterwards: Electro Zaki `scripts/ui-shots.mjs` on the TEST branch; Lm3allem `scripts/create-ghost.ts` (live DB, no logs/alerts) with Telegram off; Solident sign-up + `pnpm db:user approve <email> admin` on the DEV branch. Never leave a test account behind.
+- Key number shown: "5+ systems in production" (no start year).
+
 ### Where the real projects are (source material for case studies)
 - **Pro projects:** in a projects folder inside Oussama's **Documents** folder on Windows (e.g. `C:\Users\OCDesign\Documents\...`). If you can't find it, ask him for the exact path.
 - **Essentiel / Apps Script projects:** grouped in `C:\Users\OCDesign\Scripts` (one subfolder per script).
@@ -285,8 +291,8 @@ public/brand/                           → Logo files
 ## 9. Roadmap
 
 **Phase 0: Audit the existing project.** ✅ Done 2026-11-04. Result: keep the Next.js 14 + next-intl + Tailwind base; fix brand tokens, fonts, logo, RTL classes, contact config; rewrite content to match this brief; build the missing pages.
-**Phase 1: Foundation.** Design tokens, fonts, layout (header, footer, language switcher, WhatsApp button), i18n + RTL working on an empty page.
-**Phase 2: Pages.** Home, then Services, Projects (+ detail template), About.
+**Phase 1: Foundation.** ✅ Done 2026-11-04. Design tokens, fonts, layout (header, footer, language switcher, WhatsApp button), i18n + RTL.
+**Phase 2: Pages.** Home ✅ (2026-11-04), then Services, Projects (+ detail template), About.
 **Phase 3: Lead capture.** Contact form, Server Action, Neon table, notifications, toasts.
 **Phase 4: Polish.** Animations, SEO, legal pages, accessibility and performance pass, Arabic review.
 **Phase 5: Launch.** Next.js upgrade, Vercel production deploy on `nidam-website.vercel.app` (custom domain possible later), analytics **[TO CONFIRM: e.g. Vercel Analytics]**.

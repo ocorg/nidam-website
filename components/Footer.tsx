@@ -31,7 +31,7 @@ export default function Footer() {
           <div>
             <h3 className={heading}>{t('nav_title')}</h3>
             <ul className="flex flex-col gap-2">
-              {(['services', 'projects', 'pricing', 'about'] as const).map((key) => (
+              {(['solutions', 'projects', 'process'] as const).map((key) => (
                 <li key={key}>
                   <a href={`#${key}`} className={link}>{tNav(key)}</a>
                 </li>

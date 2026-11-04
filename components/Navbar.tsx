@@ -8,11 +8,10 @@ import LanguageSwitcher from '@/components/LanguageSwitcher';
 
 // Section anchors on the home page for now. They become real pages in Phase 2.
 const NAV_LINKS = [
-  { key: 'services', href: '#services' },
-  { key: 'projects', href: '#projects' },
-  { key: 'pricing',  href: '#pricing'  },
-  { key: 'about',    href: '#about'    },
-  { key: 'contact',  href: '#contact'  },
+  { key: 'solutions', href: '#solutions' },
+  { key: 'projects',  href: '#projects'  },
+  { key: 'process',   href: '#process'   },
+  { key: 'contact',   href: '#contact'   },
 ] as const;
 
 // Temporary target for "Request a quote" until the contact page exists (Phase 3).
