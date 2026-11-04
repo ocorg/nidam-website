@@ -42,7 +42,7 @@ export default function ServicesPage({ params: { locale: l } }: { params: { loca
       : t(`compare.${tier}.${row}`);
 
   return (
-    <main>
+    <main id="main">
       <PageHeader eyebrow={t('eyebrow')} title={t('title')} subtitle={t('subtitle')} />
 
       {/* What we do */}

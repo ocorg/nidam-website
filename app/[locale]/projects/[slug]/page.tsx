@@ -52,7 +52,7 @@ function ProjectDetail({ project: p }: { project: Project }) {
   ] as const;
 
   return (
-    <main>
+    <main id="main">
       {/* Header */}
       <header className="relative overflow-hidden bg-white pb-12 pt-28 md:pt-36">
         <ZelligePattern id="project-header" opacity={0.05} color="rgb(0 173 60)" />
@@ -61,18 +61,18 @@ function ProjectDetail({ project: p }: { project: Project }) {
             <ArrowLeft size={16} aria-hidden="true" className="rtl:-scale-x-100" />
             {t('back')}
           </Link>
-          <Reveal className="mt-6 max-w-3xl">
+          <div className="mt-6 max-w-3xl">
             <div className="flex flex-wrap items-center gap-2">
               <span className="rounded-full bg-nidam-navy px-2.5 py-0.5 text-xs font-semibold text-white">{t(`tier_${p.tier}`)}</span>
               <span className="text-sm font-medium text-nidam-muted">{t(`${k}.sector`)}</span>
             </div>
             <h1 className="mt-3 text-4xl font-bold leading-tight text-nidam-navy md:text-5xl">{name}</h1>
             <p className="mt-4 text-lg leading-relaxed text-nidam-muted">{t(`${k}.summary`)}</p>
-          </Reveal>
-          <Reveal delay={0.1} className="mt-10">
+          </div>
+          <div className="mt-10">
             <BrowserFrame src={p.image} alt={t('screenshot_alt', { name })} priority sizes="(min-width: 1152px) 1100px, 100vw" />
             <p className="mt-3 text-center text-xs text-nidam-muted">{t('blur_note')}</p>
-          </Reveal>
+          </div>
         </div>
       </header>
 

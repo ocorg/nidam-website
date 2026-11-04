@@ -13,7 +13,8 @@
     "menu_close": "Close menu",
     "lang_label": "Change language",
     "solutions": "Solutions",
-    "about": "About"
+    "about": "About",
+    "skip": "Skip to content"
   },
   "whatsapp": {
     "prefill": "Hello NIDAM, I'd like to organize my business.",
@@ -413,7 +414,7 @@
       "title": "Our story",
       "paragraphs": [
         "In Morocco, many shops and associations still run their business with a notebook, an Excel file or a WhatsApp chat. It works, until a sale is forgotten, a customer credit gets lost or the till doesn’t add up.",
-        "NIDAM was founded by Oussama, a Business Administration student at HECI Business School in Meknès and a self-taught developer. He started with Google Sheets tools for small shops, then built complete web platforms for clients who were growing.",
+        "NIDAM was founded in Meknès by Oussama. We started with Google Sheets tools for small shops, then built complete web platforms for clients who were growing.",
         "Today, more than 5 systems designed by NIDAM are used every day in shops and associations. Always with the same idea: a simple tool, made for your business, and a team trained to use it."
       ]
     },
@@ -528,7 +529,123 @@
         "A free first diagnostic of 30 to 60 minutes.",
         "A clear recommendation and a quote, with no commitment."
       ]
+    },
+    "privacy_link": "Privacy policy"
+  },
+  "legal": {
+    "eyebrow": "Legal information",
+    "updated": "Last updated: {date}",
+    "updated_date": "4 November 2026",
+    "notice": {
+      "meta_title": "Legal notice",
+      "meta_description": "NIDAM website legal notice: publisher, hosting, intellectual property.",
+      "title": "Legal notice",
+      "sections": [
+        {
+          "title": "Publisher",
+          "body": [
+            "This website is published by NIDAM, represented by Oussama, based in Meknès, Morocco.",
+            "Contact: {email} · +212 6 00 63 14 63"
+          ]
+        },
+        {
+          "title": "Publication director",
+          "body": [
+            "Oussama, founder of NIDAM."
+          ]
+        },
+        {
+          "title": "Hosting",
+          "body": [
+            "The website is hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA (vercel.com).",
+            "Quote requests are stored in a database managed by Neon (neon.tech)."
+          ]
+        },
+        {
+          "title": "Intellectual property",
+          "body": [
+            "The NIDAM name, logo, texts and visuals on this website belong to NIDAM. Any reproduction without permission is prohibited.",
+            "Screenshots of client projects are published with their consent. Client data is blurred."
+          ]
+        },
+        {
+          "title": "Prices and information",
+          "body": [
+            "“From” prices are indicative. Every project gets a personalised quote after the diagnostic."
+          ]
+        },
+        {
+          "title": "Personal data",
+          "body": [
+            "How we handle the information sent through the contact form is described in our privacy policy."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "meta_title": "Privacy policy",
+      "meta_description": "How NIDAM collects, uses and protects the information sent through the contact form.",
+      "title": "Privacy policy",
+      "sections": [
+        {
+          "title": "Data controller",
+          "body": [
+            "NIDAM, represented by Oussama, Meknès, Morocco. Contact: {email}."
+          ]
+        },
+        {
+          "title": "Data we collect",
+          "body": [
+            "Through the quote request form: name, organization name, type of organization, phone, email (optional), tools used today, description of your needs and website language.",
+            "To prevent abuse, we also store an encrypted fingerprint of your IP address. The IP address itself is never kept."
+          ]
+        },
+        {
+          "title": "Why we use it",
+          "body": [
+            "Only to answer your request and contact you, by WhatsApp, phone or email. Your data is never sold, rented or used for advertising."
+          ]
+        },
+        {
+          "title": "Legal basis",
+          "body": [
+            "Your consent, given by ticking the box on the form, in accordance with Moroccan Law No. 09-08 on the protection of individuals with regard to the processing of personal data."
+          ]
+        },
+        {
+          "title": "Who can access it",
+          "body": [
+            "Only Oussama, for NIDAM. Our technical providers host or transmit it: Vercel (website hosting), Neon (database) and Telegram (new request notification)."
+          ]
+        },
+        {
+          "title": "How long we keep it",
+          "body": [
+            "12 months after our last exchange if no project starts, then it is deleted."
+          ]
+        },
+        {
+          "title": "Your rights",
+          "body": [
+            "You can ask to access, correct or delete your data, or object to its use, by writing to {email}. We answer within 30 days.",
+            "You can also file a complaint with the CNDP (Moroccan data protection authority, cndp.ma)."
+          ]
+        },
+        {
+          "title": "Cookies",
+          "body": [
+            "The website uses a single technical cookie (NEXT_LOCALE) to remember your language. No advertising or analytics cookies."
+          ]
+        }
+      ]
     }
+  },
+  "notfound": {
+    "eyebrow": "Error 404",
+    "title": "This page doesn’t exist",
+    "subtitle": "The link may be old or mistyped. Here’s where to go next.",
+    "home": "Back to home",
+    "projects": "See our projects"
   },
   "cta_section": {
     "title": "Ready to digitize your business?",
@@ -540,11 +657,12 @@
     "nav_title": "Navigation",
     "services_title": "Services",
     "contact_title": "Contact",
-    "legal": "Legal notice · Privacy policy",
     "service1": "NIDAM Essentiel",
     "service2": "NIDAM Pro",
     "service3": "Training and support",
     "location": "Meknès, Morocco",
-    "email_aria": "Send us an email"
+    "email_aria": "Send us an email",
+    "legal_notice": "Legal notice",
+    "legal_privacy": "Privacy policy"
   }
 }

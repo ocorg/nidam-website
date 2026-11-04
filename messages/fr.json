@@ -13,7 +13,8 @@
     "menu_close": "Fermer le menu",
     "lang_label": "Changer de langue",
     "solutions": "Solutions",
-    "about": "À propos"
+    "about": "À propos",
+    "skip": "Aller au contenu"
   },
   "whatsapp": {
     "prefill": "Bonjour NIDAM, je souhaite organiser mon activité.",
@@ -413,7 +414,7 @@
       "title": "Notre histoire",
       "paragraphs": [
         "Au Maroc, beaucoup de commerces et d’associations gèrent encore leur activité avec un cahier, un fichier Excel ou une conversation WhatsApp. Ça fonctionne, jusqu’au jour où une vente est oubliée, un crédit client se perd ou la caisse ne tombe pas juste.",
-        "NIDAM a été fondé par Oussama, étudiant en administration des affaires à HECI Business School à Meknès et développeur autodidacte. Il a commencé par des outils sur Google Sheets pour de petits commerces, puis a construit des plateformes web complètes pour des clients qui grandissaient.",
+        "NIDAM a été fondé à Meknès par Oussama. Nous avons commencé par des outils sur Google Sheets pour de petits commerces, puis construit des plateformes web complètes pour des clients qui grandissaient.",
         "Aujourd’hui, plus de 5 systèmes conçus par NIDAM sont utilisés chaque jour, dans des magasins et des associations. Toujours avec la même idée : un outil simple, fait pour votre activité, et une équipe formée pour s’en servir."
       ]
     },
@@ -528,7 +529,123 @@
         "Un premier diagnostic gratuit de 30 à 60 minutes.",
         "Une recommandation claire et un devis, sans engagement."
       ]
+    },
+    "privacy_link": "Politique de confidentialité"
+  },
+  "legal": {
+    "eyebrow": "Informations légales",
+    "updated": "Dernière mise à jour : {date}",
+    "updated_date": "4 novembre 2026",
+    "notice": {
+      "meta_title": "Mentions légales",
+      "meta_description": "Mentions légales du site NIDAM : éditeur, hébergement, propriété intellectuelle.",
+      "title": "Mentions légales",
+      "sections": [
+        {
+          "title": "Éditeur du site",
+          "body": [
+            "Ce site est édité par NIDAM, représenté par Oussama, basé à Meknès, Maroc.",
+            "Contact : {email} · +212 6 00 63 14 63"
+          ]
+        },
+        {
+          "title": "Directeur de la publication",
+          "body": [
+            "Oussama, fondateur de NIDAM."
+          ]
+        },
+        {
+          "title": "Hébergement",
+          "body": [
+            "Le site est hébergé par Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA (vercel.com).",
+            "Les demandes de devis sont stockées dans une base de données gérée par Neon (neon.tech)."
+          ]
+        },
+        {
+          "title": "Propriété intellectuelle",
+          "body": [
+            "Le nom NIDAM, le logo, les textes et les visuels de ce site appartiennent à NIDAM. Toute reproduction sans autorisation est interdite.",
+            "Les captures d’écran des projets clients sont publiées avec leur accord. Les données des clients y sont floutées."
+          ]
+        },
+        {
+          "title": "Prix et informations",
+          "body": [
+            "Les prix affichés « à partir de » sont indicatifs. Chaque projet fait l’objet d’un devis personnalisé après le diagnostic."
+          ]
+        },
+        {
+          "title": "Données personnelles",
+          "body": [
+            "Le traitement des informations envoyées par le formulaire de contact est décrit dans notre politique de confidentialité."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "meta_title": "Politique de confidentialité",
+      "meta_description": "Comment NIDAM collecte, utilise et protège les informations envoyées par le formulaire de contact.",
+      "title": "Politique de confidentialité",
+      "sections": [
+        {
+          "title": "Responsable du traitement",
+          "body": [
+            "NIDAM, représenté par Oussama, Meknès, Maroc. Contact : {email}."
+          ]
+        },
+        {
+          "title": "Données collectées",
+          "body": [
+            "Par le formulaire de demande de devis : nom, nom de l’organisation, type d’organisation, téléphone, email (facultatif), outils utilisés aujourd’hui, description du besoin et langue du site.",
+            "Pour limiter les abus, nous enregistrons aussi une empreinte chiffrée de votre adresse IP. L’adresse IP elle-même n’est jamais conservée."
+          ]
+        },
+        {
+          "title": "Pourquoi nous les utilisons",
+          "body": [
+            "Uniquement pour répondre à votre demande et vous recontacter, par WhatsApp, téléphone ou email. Vos données ne sont ni vendues, ni louées, ni utilisées pour de la publicité."
+          ]
+        },
+        {
+          "title": "Base légale",
+          "body": [
+            "Votre consentement, donné en cochant la case du formulaire, conformément à la loi n° 09-08 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel."
+          ]
+        },
+        {
+          "title": "Qui peut y accéder",
+          "body": [
+            "Seul Oussama, pour NIDAM. Nos prestataires techniques les hébergent ou les transmettent : Vercel (hébergement du site), Neon (base de données) et Telegram (notification d’une nouvelle demande)."
+          ]
+        },
+        {
+          "title": "Durée de conservation",
+          "body": [
+            "12 mois après notre dernier échange si aucun projet n’est engagé, puis suppression."
+          ]
+        },
+        {
+          "title": "Vos droits",
+          "body": [
+            "Vous pouvez demander à accéder à vos données, les corriger, les supprimer ou vous opposer à leur traitement en écrivant à {email}. Nous répondons sous 30 jours.",
+            "Vous pouvez aussi adresser une réclamation à la CNDP (Commission nationale de contrôle de la protection des données à caractère personnel, cndp.ma)."
+          ]
+        },
+        {
+          "title": "Cookies",
+          "body": [
+            "Le site utilise un seul cookie technique (NEXT_LOCALE) pour mémoriser votre langue. Aucun cookie publicitaire ni de mesure d’audience."
+          ]
+        }
+      ]
     }
+  },
+  "notfound": {
+    "eyebrow": "Erreur 404",
+    "title": "Cette page n’existe pas",
+    "subtitle": "Le lien est peut-être ancien ou mal écrit. Voici où aller ensuite.",
+    "home": "Retour à l’accueil",
+    "projects": "Voir nos réalisations"
   },
   "cta_section": {
     "title": "Prêt à digitaliser votre activité ?",
@@ -540,11 +657,12 @@
     "nav_title": "Navigation",
     "services_title": "Services",
     "contact_title": "Contact",
-    "legal": "Mentions légales · Politique de confidentialité",
     "service1": "NIDAM Essentiel",
     "service2": "NIDAM Pro",
     "service3": "Formation et accompagnement",
     "location": "Meknès, Maroc",
-    "email_aria": "Nous envoyer un email"
+    "email_aria": "Nous envoyer un email",
+    "legal_notice": "Mentions légales",
+    "legal_privacy": "Politique de confidentialité"
   }
 }

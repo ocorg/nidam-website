@@ -5,7 +5,8 @@ import BrowserFrame from '@/components/ui/BrowserFrame';
 import type { Project } from '@/content/projects';
 
 /** Project card: screenshot, tier, sector, summary, features, link to the detail page. */
-export default function ProjectCard({ project: p }: { project: Project }) {
+export default function ProjectCard({ project: p, headingLevel = 3, priority = false }: { project: Project; headingLevel?: 2 | 3; priority?: boolean }) {
+  const Heading = headingLevel === 2 ? 'h2' : 'h3';
   const t = useTranslations('projects');
   const name = t(`items.${p.slug}.name`);
 
@@ -16,6 +17,7 @@ export default function ProjectCard({ project: p }: { project: Project }) {
           src={p.image}
           alt={t('screenshot_alt', { name })}
           sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+          priority={priority}
           className="rounded-b-none border-b-0 shadow-none"
         />
       </div>
@@ -24,12 +26,12 @@ export default function ProjectCard({ project: p }: { project: Project }) {
           <span className="rounded-full bg-nidam-navy px-2.5 py-0.5 text-xs font-semibold text-white">{t(`tier_${p.tier}`)}</span>
           <span className="text-xs font-medium text-nidam-muted">{t(`items.${p.slug}.sector`)}</span>
         </div>
-        <h3 className="mt-3 text-xl font-bold text-nidam-navy">
+        <Heading className="mt-3 text-xl font-bold text-nidam-navy">
           {/* The whole card is clickable through this link's stretched overlay */}
           <Link href={`/projects/${p.slug}`} className="after:absolute after:inset-0 focus-visible:outline-none focus-visible:after:rounded-[12px] focus-visible:after:ring-2 focus-visible:after:ring-nidam-green">
             {name}
           </Link>
-        </h3>
+        </Heading>
         <p className="mt-2 flex-1 text-sm leading-relaxed text-nidam-muted">{t(`items.${p.slug}.summary`)}</p>
         <ul className="mt-5 flex flex-wrap gap-2" aria-label={t('features_label')}>
           {(t.raw(`items.${p.slug}.features`) as string[]).map((f) => (

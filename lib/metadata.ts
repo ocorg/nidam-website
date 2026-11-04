@@ -17,6 +17,6 @@ export async function pageMetadata(locale: string, namespace: string, path: stri
       canonical: `/${locale}${path}`,
       languages: Object.fromEntries(locales.map((l) => [l, `/${l}${path}`])),
     },
-    openGraph: { title, description, url: `/${locale}${path}`, siteName: 'NIDAM', locale, type: 'website' },
+    openGraph: { title, description, url: `/${locale}${path}`, siteName: 'NIDAM', locale, type: 'website', images: ['/og.png'] },
   };
 }

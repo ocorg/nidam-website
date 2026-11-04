@@ -10,7 +10,7 @@ import CTASection from '@/components/sections/CTASection';
 export default function HomePage({ params: { locale } }: { params: { locale: string } }) {
   setRequestLocale(locale);
   return (
-    <main>
+    <main id="main">
       <Hero />
       <KeyNumbers />
       <PainSolution />

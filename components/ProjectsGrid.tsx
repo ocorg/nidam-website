@@ -41,7 +41,7 @@ export default function ProjectsGrid() {
       <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3" aria-live="polite">
         {shown.map((p, i) => (
           <Reveal as="li" key={p.slug} delay={i * 0.06}>
-            <ProjectCard project={p} />
+            <ProjectCard project={p} headingLevel={2} priority={i === 0} />
           </Reveal>
         ))}
       </ul>

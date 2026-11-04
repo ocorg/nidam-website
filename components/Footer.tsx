@@ -90,7 +90,10 @@ export default function Footer() {
           <p className="text-sm text-nidam-muted">
             © <span className="ltr-numbers">{new Date().getFullYear()}</span> NIDAM
           </p>
-          <p className="text-sm text-nidam-muted">{t('legal')}</p>
+          <nav aria-label={t('nav_title')} className="flex gap-4 text-sm text-nidam-muted">
+            <Link href="/legal/notice" className="transition-colors hover:text-nidam-navy">{t('legal_notice')}</Link>
+            <Link href="/legal/privacy" className="transition-colors hover:text-nidam-navy">{t('legal_privacy')}</Link>
+          </nav>
         </div>
       </div>
     </footer>

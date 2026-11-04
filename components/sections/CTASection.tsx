@@ -1,9 +1,7 @@
-'use client';
-
-import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
 import { MessageCircle, FileText } from 'lucide-react';
 import { Link } from '@/lib/navigation';
+import Reveal from '@/components/ui/Reveal';
 import ZelligePattern from '@/components/ui/ZelligePattern';
 import { whatsappUrl } from '@/content/site';
 
@@ -13,67 +11,36 @@ export default function CTASection() {
   const tNav = useTranslations('nav');
 
   return (
-    <section
-      className="relative overflow-hidden bg-nidam-navy py-24"
-      aria-labelledby="cta-title"
-    >
+    <section className="relative overflow-hidden bg-nidam-navy py-24" aria-labelledby="cta-title">
       <ZelligePattern id="cta" color="white" opacity={0.04} />
 
-      <div className="relative z-10 max-w-2xl mx-auto px-4 sm:px-6 text-center">
-        {/* Title */}
-        <motion.h2
-          id="cta-title"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="text-4xl font-bold text-white leading-tight"
-        >
-          {t('title')}
-        </motion.h2>
+      <Reveal className="relative z-10 mx-auto max-w-2xl px-4 text-center sm:px-6">
+        <h2 id="cta-title" className="text-3xl font-bold leading-tight text-white md:text-4xl">{t('title')}</h2>
+        <p className="mt-4 text-lg leading-relaxed text-white/75">{t('subtitle')}</p>
 
-        {/* Subtitle */}
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.1 }}
-          className="text-lg text-white/70 mt-4 leading-relaxed"
-        >
-          {t('subtitle')}
-        </motion.p>
-
-        {/* Buttons */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-          className="flex flex-wrap gap-4 justify-center mt-10"
-        >
-          {/* WhatsApp */}
+        <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row sm:gap-4">
           <a
             href={whatsappUrl(tWa('prefill'))}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-white text-nidam-navy font-semibold rounded-full px-7 py-3.5 text-sm
-                       hover:bg-nidam-green-soft transition-colors duration-200"
+            className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-nidam-navy
+                       transition-colors duration-200 hover:bg-nidam-green-soft
+                       focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-nidam-navy"
           >
             <MessageCircle size={18} aria-hidden="true" />
             {t('whatsapp_cta')}
           </a>
-
-          {/* Request a quote */}
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 bg-transparent border-2 border-white text-white font-semibold rounded-full px-7 py-3.5 text-sm
-                       hover:bg-white/10 transition-colors duration-200"
+            className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-white px-7 py-3.5 text-sm font-semibold text-white
+                       transition-colors duration-200 hover:bg-white/10
+                       focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-nidam-navy"
           >
             <FileText size={18} aria-hidden="true" />
             {tNav('cta')}
           </Link>
-        </motion.div>
-      </div>
+        </div>
+      </Reveal>
     </section>
   );
 }

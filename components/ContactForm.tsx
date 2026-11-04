@@ -5,6 +5,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { toast } from 'sonner';
 import { Loader2, Send } from 'lucide-react';
 import { submitLead } from '@/app/actions/submit-lead';
+import { Link } from '@/lib/navigation';
 import { leadSchema, fieldErrors, ORG_TYPES, CURRENT_TOOLS, type LeadInput } from '@/lib/validation';
 
 type Values = Omit<LeadInput, 'preferredLang' | 'consent'> & { consent: boolean };
@@ -173,7 +174,10 @@ export default function ContactForm() {
           <label className="flex cursor-pointer items-start gap-3 text-sm text-nidam-navy">
             <input type="checkbox" name="consent" checked={values.consent} onChange={(e) => set('consent', e.target.checked)}
               className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer rounded border-nidam-line accent-nidam-green-dark" {...err('consent')} />
-            <span>{t('fields.consent')}</span>
+            <span>
+              {t('fields.consent')}{' '}
+              <Link href="/legal/privacy" target="_blank" className="font-medium text-nidam-green-dark underline underline-offset-2 hover:text-nidam-green-darker">{t('privacy_link')}</Link>
+            </span>
           </label>
           <ErrorText field="consent" />
         </div>

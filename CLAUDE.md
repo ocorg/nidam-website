@@ -293,9 +293,14 @@ public/brand/                           → Logo files
 **Phase 0: Audit the existing project.** ✅ Done 2026-11-04. Result: keep the Next.js 14 + next-intl + Tailwind base; fix brand tokens, fonts, logo, RTL classes, contact config; rewrite content to match this brief; build the missing pages.
 **Phase 1: Foundation.** ✅ Done 2026-11-04. Design tokens, fonts, layout (header, footer, language switcher, WhatsApp button), i18n + RTL.
 **Phase 2: Pages.** ✅ Done 2026-11-04. Home, Services, Projects (+ detail pages), About. All pages statically rendered (setRequestLocale).
-**Phase 3: Lead capture.** ✅ Built 2026-11-04 (/contact, `app/actions/submit-lead.ts`, `db/schema.sql`, Telegram via `lib/notify.ts`). Server action returns `{status, code}` instead of throwing (production hides thrown messages). Needs `DATABASE_URL`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` in `.env.local` + Vercel, then `npm run db:setup`.
-**Phase 4: Polish.** Animations, SEO, legal pages, accessibility and performance pass, Arabic review.
-**Phase 5: Launch.** Next.js upgrade, Vercel production deploy on `nidam-website.vercel.app` (custom domain possible later), analytics **[TO CONFIRM: e.g. Vercel Analytics]**.
+**Phase 3: Lead capture.** ✅ Built 2026-11-04 (/contact, `app/actions/submit-lead.ts`, `db/schema.sql`, Telegram via `lib/notify.ts`). Server action returns `{status, code}` instead of throwing (production hides thrown messages). Neon project linked with the Neon CLI (`neon.ts`, `neon deploy` pulls `DATABASE_URL` into `.env.local`); table created with `npm run db:setup`; end-to-end save tested. Telegram bot: @NiDamForms_Bot (`TELEGRAM_CHAT_ID` still to fill). Vercel needs the same 3 variables.
+**Phase 4: Polish.** ✅ Done 2026-11-04. Legal notice + privacy policy (law 09-08, CNDP), translated 404, sitemap.xml, robots.txt, Organization/LocalBusiness JSON-LD, OG image (`public/og.png`), skip link, framer-motion removed (CSS reveal), only client-needed messages sent to the browser. Lighthouse (local, mobile): Accessibility 100, Best Practices 100, SEO 92 (canonical points to production; 100 online), Performance 71–93 depending on the run: re-measure on Vercel with PageSpeed Insights.
+**Phase 5: Launch.** Next.js upgrade, Vercel production deploy on `nidam-website.vercel.app` (custom domain possible later). No analytics (decided 2026-11-04).
+
+### Decisions (Phase 4, 2026-11-04)
+- About page: founder shown as "Oussama" only. **Do not publish** his studies (HECI) or "self-taught": the site is for clients, not a personal portfolio.
+- Legal notice: publisher "NIDAM, represented by Oussama", no ICE/RC number yet. No social links yet. No analytics.
+- Training offer (onboarding, Darija/French videos, guide, follow-up 2–4 weeks) confirmed as written.
 
 ### Definition of done (per page)
 - Works in FR, EN and AR (RTL checked), on mobile and desktop.
@@ -307,7 +312,7 @@ public/brand/                           → Logo files
 ## 10. Open questions (ask Oussama when relevant)
 - Final price amounts (grid in section 3 is a research-based proposal).
 - Confirmation of each case-study result, and which clients can be named / shown.
-- Social media links; professional email address.
+- Social media links (none yet); professional email address; ICE / registration number for the legal notice.
 - SVG versions of the logo, and a white/reversed version for dark backgrounds.
 - Lead notification channel: **Telegram** (decided 2026-11-04).
 - Whether a CMS is needed later.

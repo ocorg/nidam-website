@@ -7,6 +7,8 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
 import { Toaster } from 'sonner';
+import SkipLink from '@/components/SkipLink';
+import StructuredData from '@/components/StructuredData';
 import { locales } from '@/lib/navigation';
 import { SITE_URL } from '@/content/site';
 import '../globals.css';
@@ -44,6 +46,7 @@ export async function generateMetadata({
       siteName: 'NIDAM',
       locale,
       type: 'website',
+      images: [{ url: '/og.png', width: 1200, height: 630, alt: 'NIDAM' }],
     },
   };
 }
@@ -58,12 +61,18 @@ export default async function LocaleLayout({
   if (!(locales as readonly string[]).includes(locale)) notFound();
   // Enables static rendering for every page under this layout
   setRequestLocale(locale);
-  const messages = await getMessages();
+  const all = await getMessages();
+  // Client components only need these namespaces; the rest is rendered on the server.
+  const messages = Object.fromEntries(((['nav', 'whatsapp', 'contact', 'projects'] as const)).map((k) => [k, all[k]]));
 
   return (
     <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} className={readex.variable}>
       <body className="font-sans antialiased">
+        {/* Without JavaScript, scroll-reveal content must still be visible */}
+        <noscript><style>{'.reveal{opacity:1!important;transform:none!important}'}</style></noscript>
         <NextIntlClientProvider locale={locale} messages={messages}>
+          <StructuredData locale={locale} />
+          <SkipLink />
           <Navbar />
           {children}
           <Footer />

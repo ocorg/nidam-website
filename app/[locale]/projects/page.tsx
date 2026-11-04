@@ -13,7 +13,7 @@ export default function ProjectsPage({ params: { locale } }: { params: { locale:
   const t = useTranslations('projects');
 
   return (
-    <main>
+    <main id="main">
       <PageHeader eyebrow={t('eyebrow')} title={t('title')} subtitle={t('subtitle')} />
       <section aria-label={t('title')} className="bg-nidam-surface pb-20 pt-4 md:pb-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

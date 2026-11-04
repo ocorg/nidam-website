@@ -10,8 +10,9 @@
     "db:setup": "node scripts/db-setup.mjs"
   },
   "dependencies": {
+    "@neon/config": "^1.10.1",
+    "@neon/env": "^1.6.9",
     "@neondatabase/serverless": "^1.2.0",
-    "framer-motion": "^12.40.0",
     "lucide-react": "^1.17.0",
     "next": "14.2.35",
     "next-intl": "^3.26.5",

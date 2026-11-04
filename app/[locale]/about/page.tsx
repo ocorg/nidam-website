@@ -25,7 +25,7 @@ export default function AboutPage({ params: { locale } }: { params: { locale: st
   const symbols = t.raw('logo.symbols') as { title: string; desc: string }[];
 
   return (
-    <main>
+    <main id="main">
       <PageHeader eyebrow={t('eyebrow')} title={t('title')} subtitle={t('subtitle')} />
 
       {/* Story */}

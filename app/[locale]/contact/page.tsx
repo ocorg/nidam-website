@@ -21,7 +21,7 @@ export default function ContactPage({ params: { locale } }: { params: { locale: 
   const icon = 'flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] bg-nidam-green-soft text-nidam-green-dark';
 
   return (
-    <main>
+    <main id="main">
       <PageHeader eyebrow={t('eyebrow')} title={t('title')} subtitle={t('subtitle')} />
 
       <section aria-label={t('title')} className="bg-nidam-surface pb-20 pt-4 md:pb-28">
