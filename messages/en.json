@@ -467,6 +467,69 @@
       }
     }
   },
+  "contact": {
+    "meta_title": "Request a quote",
+    "meta_description": "Tell us about your business and your needs: NIDAM gets back to you on WhatsApp for a free first diagnostic.",
+    "eyebrow": "Contact",
+    "title": "Let’s talk about your business",
+    "subtitle": "Tell us how you work today. We’ll get back to you on WhatsApp for a free first diagnostic.",
+    "form_title": "Quote request",
+    "optional": "optional",
+    "submit": "Send my request",
+    "sending": "Sending…",
+    "fields": {
+      "fullName": "Full name",
+      "organization": "Business or association name",
+      "orgType": "Type of organization",
+      "orgType_placeholder": "Choose…",
+      "phone": "Phone (WhatsApp)",
+      "email": "Email",
+      "currentTools": "How do you manage your business today?",
+      "message": "What you need",
+      "message_placeholder": "E.g. I keep my sales and stock in a notebook and would also like to track customer credit…",
+      "consent": "I agree that NIDAM may use this information to contact me about my request."
+    },
+    "org_types": {
+      "commerce": "Shop / retail",
+      "sme": "SME / company",
+      "association": "Association",
+      "agency": "Agency",
+      "other": "Other"
+    },
+    "tools": {
+      "paper": "Paper / notebook",
+      "excel": "Excel",
+      "whatsapp": "WhatsApp",
+      "software": "Software",
+      "none": "Nothing yet"
+    },
+    "errors": {
+      "name": "Enter your name (2 to 80 characters).",
+      "organization": "120 characters maximum.",
+      "orgType": "Choose a type of organization.",
+      "phone": "Enter a valid number, e.g. 06 12 34 56 78 or +212 6 12 34 56 78.",
+      "email": "This email address is not valid.",
+      "message": "Describe what you need in 10 to 2000 characters.",
+      "consent": "Tick this box so we can contact you."
+    },
+    "toast": {
+      "success_title": "Request sent!",
+      "success_desc": "Thank you. We’ll get back to you on WhatsApp very soon.",
+      "invalid": "Please check the fields in red.",
+      "rate_limited": "You have already sent several requests. Try again later or message us on WhatsApp.",
+      "server": "Sending failed. Try again in a moment or message us on WhatsApp."
+    },
+    "aside": {
+      "title": "Reach us directly",
+      "whatsapp_hint": "The fastest answer",
+      "promise_title": "What happens next",
+      "promises": [
+        "We read your request and contact you on WhatsApp.",
+        "A free first diagnostic of 30 to 60 minutes.",
+        "A clear recommendation and a quote, with no commitment."
+      ]
+    }
+  },
   "cta_section": {
     "title": "Ready to digitize your business?",
     "subtitle": "Message us on WhatsApp or request a quote. The first 30-minute diagnostic is free.",

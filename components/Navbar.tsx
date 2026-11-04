@@ -7,13 +7,12 @@ import Logo from '@/components/ui/Logo';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import { Link, usePathname } from '@/lib/navigation';
 
-// Pages use the locale-aware Link; "#contact" stays a plain anchor to the footer of the current page
-// until the contact page exists (Phase 3).
+// Hash links ("#…") stay plain anchors; pages use the locale-aware Link.
 const NAV_LINKS = [
   { key: 'solutions', href: '/services' },
   { key: 'projects',  href: '/projects' },
   { key: 'about',     href: '/about'    },
-  { key: 'contact',   href: '#contact'  },
+  { key: 'contact',   href: '/contact'  },
 ] as const;
 
 function NavLink({ href, className, onClick, children }: { href: string; className: string; onClick?: () => void; children: React.ReactNode }) {
@@ -27,8 +26,7 @@ function NavLink({ href, className, onClick, children }: { href: string; classNa
   );
 }
 
-// Temporary target for "Request a quote" until the contact page exists (Phase 3).
-const QUOTE_HREF = '#contact';
+const QUOTE_HREF = '/contact';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -87,14 +85,14 @@ export default function Navbar() {
         {/* Desktop: language + CTA */}
         <div className="hidden items-center gap-5 lg:flex">
           <LanguageSwitcher />
-          <a
+          <Link
             href={QUOTE_HREF}
             className="whitespace-nowrap rounded-full bg-nidam-green-dark px-5 py-2.5 text-sm font-semibold text-white
                        transition-all duration-200 hover:bg-nidam-green-darker active:scale-[0.97]
                        focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green focus-visible:ring-offset-2"
           >
             {t('cta')}
-          </a>
+          </Link>
         </div>
 
         {/* Mobile menu toggle */}
@@ -127,14 +125,14 @@ export default function Navbar() {
             ))}
             <div className="mt-2 flex flex-col gap-4 border-t border-nidam-line pt-4">
               <LanguageSwitcher className="px-1" />
-              <a
+              <Link
                 href={QUOTE_HREF}
                 onClick={() => setMenuOpen(false)}
                 className="block w-full rounded-full bg-nidam-green-dark px-5 py-3 text-center text-sm font-semibold text-white
                            transition-colors hover:bg-nidam-green-darker"
               >
                 {t('cta')}
-              </a>
+              </Link>
             </div>
           </nav>
         </div>

@@ -3,6 +3,7 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
 import { MessageCircle, FileText, PackageCheck, GraduationCap } from 'lucide-react';
+import { Link } from '@/lib/navigation';
 import BrowserFrame from '@/components/ui/BrowserFrame';
 import ZelligePattern from '@/components/ui/ZelligePattern';
 import { whatsappUrl } from '@/content/site';
@@ -43,15 +44,15 @@ export default function Hero() {
           </motion.p>
 
           <motion.div {...fade(0.15)} className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <a
-              href="#contact"
+            <Link
+              href="/contact"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-nidam-green-dark px-6 py-3.5 text-sm font-semibold text-white shadow-sm
                          transition-all duration-200 hover:-translate-y-0.5 hover:bg-nidam-green-darker hover:shadow-md active:translate-y-0
                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green focus-visible:ring-offset-2"
             >
               <FileText size={18} aria-hidden="true" />
               {tNav('cta')}
-            </a>
+            </Link>
             <a
               href={whatsappUrl(tWa('prefill'))}
               target="_blank"

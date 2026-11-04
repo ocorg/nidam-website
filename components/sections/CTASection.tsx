@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
 import { MessageCircle, FileText } from 'lucide-react';
+import { Link } from '@/lib/navigation';
 import ZelligePattern from '@/components/ui/ZelligePattern';
 import { whatsappUrl } from '@/content/site';
 
@@ -63,14 +64,14 @@ export default function CTASection() {
           </a>
 
           {/* Request a quote */}
-          <a
-            href="#contact"
+          <Link
+            href="/contact"
             className="inline-flex items-center gap-2 bg-transparent border-2 border-white text-white font-semibold rounded-full px-7 py-3.5 text-sm
                        hover:bg-white/10 transition-colors duration-200"
           >
             <FileText size={18} aria-hidden="true" />
             {tNav('cta')}
-          </a>
+          </Link>
         </motion.div>
       </div>
     </section>

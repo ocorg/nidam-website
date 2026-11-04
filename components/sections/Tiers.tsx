@@ -1,5 +1,6 @@
 import { useLocale, useTranslations } from 'next-intl';
 import { Check, Sheet, Globe, ArrowRight } from 'lucide-react';
+import { Link } from '@/lib/navigation';
 import Reveal from '@/components/ui/Reveal';
 import SectionHeading from '@/components/ui/SectionHeading';
 import { PRICING, formatPrice, type Tier } from '@/content/pricing';
@@ -59,8 +60,8 @@ export default function Tiers() {
                   ))}
                 </ul>
 
-                <a
-                  href="#contact"
+                <Link
+                  href="/contact"
                   className={`mt-8 inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition-all duration-200 active:scale-[0.98]
                     focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green focus-visible:ring-offset-2 ${
                     pro ? 'bg-white text-nidam-navy hover:bg-nidam-green-soft' : 'bg-nidam-green-dark text-white hover:bg-nidam-green-darker'
@@ -68,7 +69,7 @@ export default function Tiers() {
                 >
                   {tNav('cta')}
                   <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" aria-hidden="true" />
-                </a>
+                </Link>
               </Reveal>
             );
           })}

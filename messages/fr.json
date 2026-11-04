@@ -467,6 +467,69 @@
       }
     }
   },
+  "contact": {
+    "meta_title": "Demander un devis",
+    "meta_description": "Décrivez votre activité et votre besoin : NIDAM vous recontacte sur WhatsApp pour un premier diagnostic gratuit.",
+    "eyebrow": "Contact",
+    "title": "Parlons de votre activité",
+    "subtitle": "Décrivez-nous comment vous travaillez aujourd’hui. Nous vous recontactons sur WhatsApp pour un premier diagnostic gratuit.",
+    "form_title": "Demande de devis",
+    "optional": "facultatif",
+    "submit": "Envoyer ma demande",
+    "sending": "Envoi en cours…",
+    "fields": {
+      "fullName": "Nom complet",
+      "organization": "Nom de votre entreprise ou association",
+      "orgType": "Type d’organisation",
+      "orgType_placeholder": "Choisissez…",
+      "phone": "Téléphone (WhatsApp)",
+      "email": "Email",
+      "currentTools": "Comment gérez-vous votre activité aujourd’hui ?",
+      "message": "Votre besoin",
+      "message_placeholder": "Ex. : je tiens mes ventes et mon stock dans un cahier, je voudrais suivre aussi les crédits clients…",
+      "consent": "J’accepte que NIDAM utilise ces informations pour me recontacter au sujet de ma demande."
+    },
+    "org_types": {
+      "commerce": "Commerce / boutique",
+      "sme": "PME / entreprise",
+      "association": "Association",
+      "agency": "Agence",
+      "other": "Autre"
+    },
+    "tools": {
+      "paper": "Papier / cahier",
+      "excel": "Excel",
+      "whatsapp": "WhatsApp",
+      "software": "Un logiciel",
+      "none": "Rien pour l’instant"
+    },
+    "errors": {
+      "name": "Entrez votre nom (2 à 80 caractères).",
+      "organization": "120 caractères maximum.",
+      "orgType": "Choisissez un type d’organisation.",
+      "phone": "Entrez un numéro valide, ex. 06 12 34 56 78 ou +212 6 12 34 56 78.",
+      "email": "Cette adresse email n’est pas valide.",
+      "message": "Décrivez votre besoin en 10 à 2000 caractères.",
+      "consent": "Cochez cette case pour que nous puissions vous recontacter."
+    },
+    "toast": {
+      "success_title": "Demande envoyée !",
+      "success_desc": "Merci. Nous vous recontactons très vite sur WhatsApp.",
+      "invalid": "Vérifiez les champs en rouge.",
+      "rate_limited": "Vous avez déjà envoyé plusieurs demandes. Réessayez plus tard ou écrivez-nous sur WhatsApp.",
+      "server": "L’envoi a échoué. Réessayez dans un instant ou écrivez-nous sur WhatsApp."
+    },
+    "aside": {
+      "title": "Nous joindre directement",
+      "whatsapp_hint": "La réponse la plus rapide",
+      "promise_title": "Ce qui se passe ensuite",
+      "promises": [
+        "Nous lisons votre demande et vous recontactons sur WhatsApp.",
+        "Un premier diagnostic gratuit de 30 à 60 minutes.",
+        "Une recommandation claire et un devis, sans engagement."
+      ]
+    }
+  },
   "cta_section": {
     "title": "Prêt à digitaliser votre activité ?",
     "subtitle": "Écrivez-nous sur WhatsApp ou demandez un devis. Le premier diagnostic de 30 minutes est gratuit.",

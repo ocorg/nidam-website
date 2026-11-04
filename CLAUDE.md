@@ -293,7 +293,7 @@ public/brand/                           → Logo files
 **Phase 0: Audit the existing project.** ✅ Done 2026-11-04. Result: keep the Next.js 14 + next-intl + Tailwind base; fix brand tokens, fonts, logo, RTL classes, contact config; rewrite content to match this brief; build the missing pages.
 **Phase 1: Foundation.** ✅ Done 2026-11-04. Design tokens, fonts, layout (header, footer, language switcher, WhatsApp button), i18n + RTL.
 **Phase 2: Pages.** ✅ Done 2026-11-04. Home, Services, Projects (+ detail pages), About. All pages statically rendered (setRequestLocale).
-**Phase 3: Lead capture.** Contact form, Server Action, Neon table, notifications, toasts.
+**Phase 3: Lead capture.** ✅ Built 2026-11-04 (/contact, `app/actions/submit-lead.ts`, `db/schema.sql`, Telegram via `lib/notify.ts`). Server action returns `{status, code}` instead of throwing (production hides thrown messages). Needs `DATABASE_URL`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` in `.env.local` + Vercel, then `npm run db:setup`.
 **Phase 4: Polish.** Animations, SEO, legal pages, accessibility and performance pass, Arabic review.
 **Phase 5: Launch.** Next.js upgrade, Vercel production deploy on `nidam-website.vercel.app` (custom domain possible later), analytics **[TO CONFIRM: e.g. Vercel Analytics]**.
 
@@ -309,5 +309,5 @@ public/brand/                           → Logo files
 - Confirmation of each case-study result, and which clients can be named / shown.
 - Social media links; professional email address.
 - SVG versions of the logo, and a white/reversed version for dark backgrounds.
-- Lead notification channel (email, Google Sheet, both).
+- Lead notification channel: **Telegram** (decided 2026-11-04).
 - Whether a CMS is needed later.

@@ -6,6 +6,7 @@ import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
+import { Toaster } from 'sonner';
 import { locales } from '@/lib/navigation';
 import { SITE_URL } from '@/content/site';
 import '../globals.css';
@@ -67,6 +68,7 @@ export default async function LocaleLayout({
           {children}
           <Footer />
           <WhatsAppButton />
+          <Toaster position="top-center" richColors closeButton dir={locale === 'ar' ? 'rtl' : 'ltr'} toastOptions={{ style: { fontFamily: 'var(--font-readex)' } }} />
         </NextIntlClientProvider>
       </body>
     </html>
