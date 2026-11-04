@@ -2,18 +2,30 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Smooth locale transitions */
 html {
   scroll-behavior: smooth;
 }
 
-/* RTL-safe spacing reset for Arabic */
+body {
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+html[lang="ar"] body {
+  font-family: var(--font-cairo), Arial, sans-serif;
+}
+
 [dir="rtl"] * {
   letter-spacing: 0;
 }
 
-/* Ensure numbers render LTR even inside RTL layouts */
 [dir="rtl"] .ltr-numbers {
   direction: ltr;
   unicode-bidi: isolate;
+}
+
+.zellige-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
 }

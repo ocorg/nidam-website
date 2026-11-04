@@ -9,10 +9,17 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        // Used for FR and EN: <body className="font-sans">
-        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
-        // Used for AR: <body className="font-arabic">
+        sans:   ['var(--font-inter)', 'system-ui', 'sans-serif'],
         arabic: ['var(--font-cairo)', 'Arial', 'sans-serif'],
+      },
+      colors: {
+        'brand-green':   '#09B43A',
+        'brand-navy':    '#1B2D4F',
+        'brand-surface': '#F0FBF3',
+      },
+      gridTemplateColumns: {
+        hero:  '55% 45%',
+        about: '60% 40%',
       },
     },
   },
