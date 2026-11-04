@@ -25,7 +25,8 @@ export async function submitLead(input: unknown): Promise<SubmitLeadResult> {
   // Honeypot filled → a bot. Answer "success" so it learns nothing, store nothing.
   if (lead.website) return { status: 'success', data: { id: 0 } };
 
-  const ip = headers().get('x-forwarded-for')?.split(',')[0]?.trim() || headers().get('x-real-ip') || 'unknown';
+  const h = await headers();
+  const ip = h.get('x-forwarded-for')?.split(',')[0]?.trim() || h.get('x-real-ip') || 'unknown';
   const ipHash = createHash('sha256').update(ip).digest('hex'); // never store the raw IP
 
   try {

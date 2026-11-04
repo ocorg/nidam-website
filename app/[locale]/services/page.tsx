@@ -1,3 +1,4 @@
+import { use } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import { Search, PencilRuler, Rocket, GraduationCap, LifeBuoy, Users, PlayCircle, FileText, CalendarCheck, ChevronDown } from 'lucide-react';
@@ -10,8 +11,8 @@ import CTASection from '@/components/sections/CTASection';
 import { PRICING, formatPrice } from '@/content/pricing';
 import { pageMetadata } from '@/lib/metadata';
 
-export const generateMetadata = ({ params: { locale } }: { params: { locale: string } }) =>
-  pageMetadata(locale, 'services', '/services');
+export const generateMetadata = async ({ params }: { params: Promise<{ locale: string }> }) =>
+  pageMetadata((await params).locale, 'services', '/services');
 
 const SERVICES = [
   { key: 'diagnostic', Icon: Search },
@@ -30,7 +31,8 @@ const TRAINING = [
 
 const COMPARE_ROWS = ['for', 'tools', 'users', 'phone', 'price', 'training', 'hosting'] as const;
 
-export default function ServicesPage({ params: { locale: l } }: { params: { locale: string } }) {
+export default function ServicesPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale: l } = use(params);
   setRequestLocale(l);
   const t = useTranslations('services');
   const locale = useLocale();

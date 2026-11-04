@@ -1,3 +1,4 @@
+import { use } from 'react';
 import { notFound } from 'next/navigation';
 import { useTranslations } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
@@ -9,13 +10,14 @@ import ZelligePattern from '@/components/ui/ZelligePattern';
 import CTASection from '@/components/sections/CTASection';
 import { PROJECTS, getProject, type Project } from '@/content/projects';
 
-type Params = { params: { locale: string; slug: string } };
+type Params = { params: Promise<{ locale: string; slug: string }> };
 
 export function generateStaticParams() {
   return locales.flatMap((locale) => PROJECTS.map((p) => ({ locale, slug: p.slug })));
 }
 
-export async function generateMetadata({ params: { locale, slug } }: Params) {
+export async function generateMetadata({ params }: Params) {
+  const { locale, slug } = await params;
   const p = getProject(slug);
   if (!p) return {};
   const t = await getTranslations({ locale, namespace: 'projects' });
@@ -32,7 +34,8 @@ export async function generateMetadata({ params: { locale, slug } }: Params) {
   };
 }
 
-export default function ProjectPage({ params: { locale, slug } }: Params) {
+export default function ProjectPage({ params }: Params) {
+  const { locale, slug } = use(params);
   setRequestLocale(locale);
   const project = getProject(slug);
   if (!project) notFound();

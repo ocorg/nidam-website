@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 
 interface RevealProps {
   children: React.ReactNode;
@@ -11,21 +11,23 @@ interface RevealProps {
 
 /**
  * Fades content up when it scrolls into view, with plain CSS (see .reveal in globals.css).
- * No animation library: lighter page, faster first paint. Reduced-motion visitors and visitors
- * without JavaScript see the content immediately.
+ * The class is toggled on the element directly: no re-render, no animation library.
+ * Reduced-motion visitors and visitors without JavaScript see the content immediately.
  */
 export default function Reveal({ children, delay = 0, className = '', as = 'div' }: RevealProps) {
   const ref = useRef<HTMLElement | null>(null);
-  const [visible, setVisible] = useState(false);
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    if (!('IntersectionObserver' in window)) return setVisible(true);
+    if (!('IntersectionObserver' in window)) {
+      el.classList.add('is-visible');
+      return;
+    }
     const io = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          setVisible(true);
+          el.classList.add('is-visible');
           io.disconnect();
         }
       },
@@ -36,7 +38,7 @@ export default function Reveal({ children, delay = 0, className = '', as = 'div'
   }, []);
 
   const props = {
-    className: `reveal ${visible ? 'is-visible' : ''} ${className}`,
+    className: `reveal ${className}`,
     style: delay ? ({ '--reveal-delay': `${delay}s` } as React.CSSProperties) : undefined,
   };
   return as === 'li'

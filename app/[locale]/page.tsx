@@ -1,3 +1,4 @@
+import { use } from 'react';
 import Hero from '@/components/sections/Hero';
 import { setRequestLocale } from 'next-intl/server';
 import KeyNumbers from '@/components/sections/KeyNumbers';
@@ -7,7 +8,8 @@ import FeaturedProjects from '@/components/sections/FeaturedProjects';
 import Process from '@/components/sections/Process';
 import CTASection from '@/components/sections/CTASection';
 
-export default function HomePage({ params: { locale } }: { params: { locale: string } }) {
+export default function HomePage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
   setRequestLocale(locale);
   return (
     <main id="main">

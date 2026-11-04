@@ -30,7 +30,7 @@ export default function ContactForm() {
 
   const set = <K extends keyof Values>(key: K, value: Values[K]) => {
     setValues((v) => ({ ...v, [key]: value }));
-    if (errors[key as string]) setErrors(({ [key as string]: _, ...rest }) => rest);
+    if (errors[key as string]) setErrors((prev) => { const next = { ...prev }; delete next[key as string]; return next; });
   };
 
   const toggleTool = (tool: (typeof CURRENT_TOOLS)[number]) => {
@@ -84,9 +84,9 @@ export default function ContactForm() {
 
   const err = (field: string) =>
     errors[field] ? { 'aria-invalid': true as const, 'aria-describedby': `${field}-error` } : {};
-  const ErrorText = ({ field }: { field: string }) =>
+  const errorText = (field: string) =>
     errors[field] ? <p id={`${field}-error`} className="mt-1.5 text-sm text-red-600">{t(`errors.${errors[field]}`)}</p> : null;
-  const Label = ({ htmlFor, children, optional }: { htmlFor: string; children: React.ReactNode; optional?: boolean }) => (
+  const label = (htmlFor: string, children: React.ReactNode, optional = false) => (
     <label htmlFor={htmlFor} className="mb-1.5 block text-sm font-semibold text-nidam-navy">
       {children}
       {optional ? <span className="ms-1 font-normal text-nidam-muted">({t('optional')})</span> : <span className="ms-0.5 text-red-600" aria-hidden="true">*</span>}
@@ -98,42 +98,42 @@ export default function ContactForm() {
       <fieldset disabled={pending} className="space-y-5">
         <div className="grid gap-5 sm:grid-cols-2">
           <div>
-            <Label htmlFor="fullName">{t('fields.fullName')}</Label>
+            {label('fullName', t('fields.fullName'))}
             <input id="fullName" name="fullName" autoComplete="name" required maxLength={80} value={values.fullName}
               onChange={(e) => set('fullName', e.target.value)} className={input} {...err('fullName')} />
-            <ErrorText field="fullName" />
+            {errorText('fullName')}
           </div>
           <div>
-            <Label htmlFor="organization" optional>{t('fields.organization')}</Label>
+            {label('organization', t('fields.organization'), true)}
             <input id="organization" name="organization" autoComplete="organization" maxLength={120} value={values.organization}
               onChange={(e) => set('organization', e.target.value)} className={input} {...err('organization')} />
-            <ErrorText field="organization" />
+            {errorText('organization')}
           </div>
         </div>
 
         <div className="grid gap-5 sm:grid-cols-2">
           <div>
-            <Label htmlFor="orgType">{t('fields.orgType')}</Label>
+            {label('orgType', t('fields.orgType'))}
             <select id="orgType" name="orgType" required value={values.orgType}
               onChange={(e) => set('orgType', e.target.value as Values['orgType'])} className={input} {...err('orgType')}>
               <option value="" disabled>{t('fields.orgType_placeholder')}</option>
               {ORG_TYPES.map((o) => <option key={o} value={o}>{t(`org_types.${o}`)}</option>)}
             </select>
-            <ErrorText field="orgType" />
+            {errorText('orgType')}
           </div>
           <div>
-            <Label htmlFor="phone">{t('fields.phone')}</Label>
+            {label('phone', t('fields.phone'))}
             <input id="phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" required dir="ltr" placeholder="06 12 34 56 78"
               value={values.phone} onChange={(e) => set('phone', e.target.value)} className={`${input} rtl:text-end`} {...err('phone')} />
-            <ErrorText field="phone" />
+            {errorText('phone')}
           </div>
         </div>
 
         <div>
-          <Label htmlFor="email" optional>{t('fields.email')}</Label>
+          {label('email', t('fields.email'), true)}
           <input id="email" name="email" type="email" inputMode="email" autoComplete="email" dir="ltr"
             value={values.email} onChange={(e) => set('email', e.target.value)} className={`${input} rtl:text-end`} {...err('email')} />
-          <ErrorText field="email" />
+          {errorText('email')}
         </div>
 
         <fieldset>
@@ -155,17 +155,17 @@ export default function ContactForm() {
         </fieldset>
 
         <div>
-          <Label htmlFor="message">{t('fields.message')}</Label>
+          {label('message', t('fields.message'))}
           <textarea id="message" name="message" required rows={5} maxLength={2000} placeholder={t('fields.message_placeholder')}
             value={values.message} onChange={(e) => set('message', e.target.value)} className={`${input} resize-y`} {...err('message')} />
           <div className="flex justify-between gap-4">
-            <ErrorText field="message" />
+            {errorText('message')}
             <p className="ms-auto mt-1.5 text-xs text-nidam-muted ltr-numbers">{values.message.length}/2000</p>
           </div>
         </div>
 
         {/* Honeypot: invisible to people and screen readers */}
-        <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
+        <div aria-hidden="true" className="pointer-events-none absolute start-0 top-0 h-0 w-0 overflow-hidden opacity-0">
           <label htmlFor="website">Website</label>
           <input id="website" name="website" tabIndex={-1} autoComplete="off" value={values.website} onChange={(e) => set('website', e.target.value)} />
         </div>
@@ -179,7 +179,7 @@ export default function ContactForm() {
               <Link href="/legal/privacy" target="_blank" className="font-medium text-nidam-green-dark underline underline-offset-2 hover:text-nidam-green-darker">{t('privacy_link')}</Link>
             </span>
           </label>
-          <ErrorText field="consent" />
+          {errorText('consent')}
         </div>
 
         <button type="submit"

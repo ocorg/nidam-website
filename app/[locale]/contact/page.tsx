@@ -1,3 +1,4 @@
+import { use } from 'react';
 import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import { MessageCircle, Phone, Mail, MapPin, BadgeCheck } from 'lucide-react';
@@ -7,10 +8,11 @@ import ContactForm from '@/components/ContactForm';
 import { EMAIL, PHONE_DISPLAY, PHONE_E164, whatsappUrl } from '@/content/site';
 import { pageMetadata } from '@/lib/metadata';
 
-export const generateMetadata = ({ params: { locale } }: { params: { locale: string } }) =>
-  pageMetadata(locale, 'contact', '/contact');
+export const generateMetadata = async ({ params }: { params: Promise<{ locale: string }> }) =>
+  pageMetadata((await params).locale, 'contact', '/contact');
 
-export default function ContactPage({ params: { locale } }: { params: { locale: string } }) {
+export default function ContactPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
   setRequestLocale(locale);
   const t = useTranslations('contact');
   const tWa = useTranslations('whatsapp');

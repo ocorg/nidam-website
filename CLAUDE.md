@@ -255,8 +255,8 @@ Avoid generic default blue/gray UI. Green is the accent (not the dominant color)
 ## 8. Technical architecture
 
 ### Stack
-- **Next.js 14.2** (App Router) + **TypeScript**, **next-intl 3**, **Tailwind CSS 3**, Framer Motion, lucide-react (verified 2026-11-04).
-- **Upgrade Next.js before launch** (Phase 5) to clear `npm audit` security warnings on v14. Stay on 14 while building (confirmed 2026-11-04).
+- **Next.js 16.4** (App Router, Turbopack, `proxy.ts`) + **React 19** + **TypeScript**, **next-intl 4** (`lib/navigation.ts` = routing), **Tailwind CSS 3**, lucide-react, zod 4, sonner, Neon serverless driver. Upgraded 2026-11-04. Read `node_modules/next/dist/docs/` before framework-level changes (params are async, `next lint` removed → `npm run lint` = ESLint flat config).
+- Next.js upgraded to 16 (2026-11-04): no Next.js audit warning left; remaining moderate warnings are dev-only (ESLint deps).
 - **Hosting:** Vercel. **Database (leads):** Neon PostgreSQL. **Media storage:** Cloudflare (R2) for heavy assets, or `/public` for small ones.
 - **Validation:** zod (shared client/server schema). **Toasts:** a lightweight library (e.g. sonner) **[ask before installing]**.
 - **Content:** projects, services and FAQ stored as typed local data files (JSON or MDX) per locale. **No CMS in v1** **[TO CONFIRM: does Oussama want to edit content without code later?]**.

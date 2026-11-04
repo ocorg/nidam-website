@@ -1,3 +1,4 @@
+import { use } from 'react';
 import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import { Sparkles, Ruler, MapPin, KeyRound } from 'lucide-react';
@@ -8,8 +9,8 @@ import Logo from '@/components/ui/Logo';
 import CTASection from '@/components/sections/CTASection';
 import { pageMetadata } from '@/lib/metadata';
 
-export const generateMetadata = ({ params: { locale } }: { params: { locale: string } }) =>
-  pageMetadata(locale, 'about', '/about');
+export const generateMetadata = async ({ params }: { params: Promise<{ locale: string }> }) =>
+  pageMetadata((await params).locale, 'about', '/about');
 
 const VALUES = [
   { key: 'simple', Icon: Sparkles },
@@ -18,7 +19,8 @@ const VALUES = [
   { key: 'autonomy', Icon: KeyRound },
 ] as const;
 
-export default function AboutPage({ params: { locale } }: { params: { locale: string } }) {
+export default function AboutPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
   setRequestLocale(locale);
   const t = useTranslations('about');
   const story = t.raw('story.paragraphs') as string[];

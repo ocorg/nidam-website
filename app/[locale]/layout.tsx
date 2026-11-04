@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Readex_Pro } from 'next/font/google';
-import { NextIntlClientProvider } from 'next-intl';
+import { NextIntlClientProvider, hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import Navbar from '@/components/Navbar';
@@ -24,11 +24,8 @@ export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
 
-export async function generateMetadata({
-  params: { locale },
-}: {
-  params: { locale: string };
-}): Promise<Metadata> {
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'meta' });
 
   return {
@@ -53,12 +50,13 @@ export async function generateMetadata({
 
 export default async function LocaleLayout({
   children,
-  params: { locale },
+  params,
 }: {
   children: React.ReactNode;
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }) {
-  if (!(locales as readonly string[]).includes(locale)) notFound();
+  const { locale } = await params;
+  if (!hasLocale(locales, locale)) notFound();
   // Enables static rendering for every page under this layout
   setRequestLocale(locale);
   const all = await getMessages();
@@ -66,7 +64,7 @@ export default async function LocaleLayout({
   const messages = Object.fromEntries(((['nav', 'whatsapp', 'contact', 'projects'] as const)).map((k) => [k, all[k]]));
 
   return (
-    <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} className={readex.variable}>
+    <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} className={readex.variable} data-scroll-behavior="smooth">
       <body className="font-sans antialiased">
         {/* Without JavaScript, scroll-reveal content must still be visible */}
         <noscript><style>{'.reveal{opacity:1!important;transform:none!important}'}</style></noscript>

@@ -1,3 +1,4 @@
+import { use } from 'react';
 import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import PageHeader from '@/components/ui/PageHeader';
@@ -5,10 +6,11 @@ import ProjectsGrid from '@/components/ProjectsGrid';
 import CTASection from '@/components/sections/CTASection';
 import { pageMetadata } from '@/lib/metadata';
 
-export const generateMetadata = ({ params: { locale } }: { params: { locale: string } }) =>
-  pageMetadata(locale, 'projects', '/projects');
+export const generateMetadata = async ({ params }: { params: Promise<{ locale: string }> }) =>
+  pageMetadata((await params).locale, 'projects', '/projects');
 
-export default function ProjectsPage({ params: { locale } }: { params: { locale: string } }) {
+export default function ProjectsPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
   setRequestLocale(locale);
   const t = useTranslations('projects');
 

@@ -1,10 +1,12 @@
+import { fileURLToPath } from 'node:url';
 import createNextIntlPlugin from 'next-intl/plugin';
 
 const withNextIntl = createNextIntlPlugin('./i18n.ts');
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Add any other Next.js config options here
+  // This folder is the project root (a stray package-lock.json sits in the user folder above it)
+  turbopack: { root: fileURLToPath(new URL('.', import.meta.url)) },
 };
 
 export default withNextIntl(nextConfig);
