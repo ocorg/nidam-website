@@ -63,7 +63,7 @@
     },
     "tiers": {
       "title": "Which solution fits you?",
-      "subtitle": "Two offers, both custom-built. We help you choose during the free diagnostic.",
+      "subtitle": "Three offers, all custom-built. We help you choose during the free diagnostic.",
       "from": "From",
       "currency": "DH",
       "for_label": "Who is it for?",
@@ -89,6 +89,18 @@
           "Fast, even with lots of data",
           "Grows with your business"
         ]
+      },
+      "local": {
+        "name": "NIDAM Local",
+        "tagline": "Software installed on your own computer",
+        "for": "A warehouse, workshop or counter where everything happens on a single computer.",
+        "features": [
+          "Works without an internet connection",
+          "Your data stays on your computer",
+          "No hosting to pay for",
+          "Several roles, each with their own access"
+        ],
+        "limit": "Good to know: it runs on that computer only, not on a phone."
       }
     },
     "projects": {
@@ -129,7 +141,7 @@
   },
   "services": {
     "meta_title": "Services and solutions",
-    "meta_description": "Free diagnostic, custom system (Essentiel or Pro), setup, training included and support. For shops, SMEs and associations in Morocco.",
+    "meta_description": "Free diagnostic, custom system (Essentiel, Local or Pro), setup, training included and support. For shops, SMEs and associations in Morocco.",
     "title": "Everything to organize your business",
     "subtitle": "From the first diagnostic to follow-up after launch, we handle it all. You stay in control.",
     "list_title": "Our services",
@@ -156,7 +168,7 @@
       }
     },
     "compare": {
-      "title": "Essentiel or Pro: side by side",
+      "title": "Essentiel, Local or Pro: side by side",
       "criteria": "Criteria",
       "price_value": "From {price} DH",
       "rows": {
@@ -164,6 +176,8 @@
         "tools": "Tools",
         "users": "Users",
         "phone": "On a phone",
+        "internet": "Internet",
+        "updates": "Updates",
         "price": "Price",
         "training": "Training",
         "hosting": "Hosting"
@@ -173,6 +187,8 @@
         "tools": "Google Sheets, Apps Script, AppSheet",
         "users": "A small team",
         "phone": "Yes",
+        "internet": "Required",
+        "updates": "Done remotely",
         "training": "Included",
         "hosting": "On your Google account"
       },
@@ -181,8 +197,20 @@
         "tools": "Custom web application",
         "users": "Several roles and areas",
         "phone": "Yes, installable like an app",
+        "internet": "Required",
+        "updates": "Online, nothing to install",
         "training": "Included",
         "hosting": "Billed at actual cost"
+      },
+      "local": {
+        "for": "One place, one computer",
+        "tools": "Custom Windows software",
+        "users": "One computer, several roles",
+        "phone": "No",
+        "internet": "Not required",
+        "updates": "To install, by appointment",
+        "training": "Included",
+        "hosting": "None, everything stays with you"
       }
     },
     "training": {
@@ -224,11 +252,15 @@
         },
         {
           "q": "Is my data safe?",
-          "a": "Each user has their own access, based on their role. Backups are part of the support plan."
+          "a": "Each user has their own access, based on their role. Backups are part of the support plan. With NIDAM Local, your data stays on your computer, with automatic backups."
         },
         {
           "q": "Are there monthly fees?",
-          "a": "Monthly support is optional. For NIDAM Pro, hosting is billed at actual cost. Everything is clearly stated in the quote."
+          "a": "Monthly support is optional. For NIDAM Pro, hosting is billed at actual cost. With NIDAM Local, there is no hosting. Everything is clearly stated in the quote."
+        },
+        {
+          "q": "How do updates work with NIDAM Local?",
+          "a": "We agree on a time together, then the new version is installed on your computer. Your data stays in place."
         },
         {
           "q": "Do you have a rate for associations?",
@@ -243,16 +275,17 @@
   },
   "projects": {
     "meta_title": "Projects",
-    "meta_description": "Management systems used every day by shops and associations in Morocco: point of sale, stock, cash register, rentals, donations.",
+    "meta_description": "Management systems used by shops and associations in Morocco and France: point of sale, stock, cash register, rentals, donations.",
     "title": "Systems used every day",
     "subtitle": "Every project is built around how the client works. Here are some systems in production.",
     "screenshot_alt": "Screenshot of {name}, client data blurred",
     "see_project": "See the project",
     "tier_essentiel": "NIDAM Essentiel",
+    "tier_local": "NIDAM Local",
     "tier_pro": "NIDAM Pro",
     "filter_label": "Filter by sector",
     "filter_all": "All",
-    "filter_commerce": "Retail",
+    "filter_commerce": "Commerce",
     "filter_association": "Association",
     "back": "All projects",
     "blur_note": "Client data is blurred.",
@@ -373,10 +406,52 @@
             "desc": "Admin, treasurer, HR, media and member each have their own access."
           }
         ]
+      },
+      "rabie-herbes": {
+        "name": "Rabie Herbes",
+        "sector": "Fresh herb distribution, near Lyon",
+        "summary": "Software installed on the warehouse computer to track deliveries, orders and fresh herb stock. No subscription, and no need for the internet.",
+        "context": "Rabie Herbes distributes fresh herbs (mint, coriander, dill, spinach) from its warehouse in Saint-Priest, near Lyon, France. Suppliers deliver to the warehouse, and customers come to collect their orders.",
+        "problem": "Everything went through phone calls, WhatsApp and a notebook. The client first had an Excel file in mind. We recommended a real management system, better suited to fresh products that come in and go out every day.",
+        "solution": "Windows software installed on the warehouse computer, with all its data on site. Planned deliveries enter stock at their time, and orders leave it at pickup. Each new version installs like any ordinary software update.",
+        "highlights": [
+          {
+            "title": "Stock by batch",
+            "desc": "Stock is tracked in crates and bunches, batch by batch. The oldest leave first."
+          },
+          {
+            "title": "Deliveries and orders",
+            "desc": "The ones that repeat every week create themselves. Something different on arrival? It is corrected in a moment."
+          },
+          {
+            "title": "Calendar",
+            "desc": "What comes in and what goes out, day by day, with times and quantities."
+          },
+          {
+            "title": "Alerts",
+            "desc": "Not enough stock for the coming days, batches to sell quickly, orders to prepare."
+          },
+          {
+            "title": "Losses and stocktakes",
+            "desc": "Every loss has a reason, and a quick stocktake brings quantities up to date."
+          },
+          {
+            "title": "Monthly statements",
+            "desc": "One statement per customer and per supplier, to print or save as a PDF."
+          },
+          {
+            "title": "Backups",
+            "desc": "They run automatically, with an optional copy on a USB stick."
+          },
+          {
+            "title": "Two roles",
+            "desc": "The owner and the manager each have their own access."
+          }
+        ]
       }
     },
     "screenshot_alt_demo": "Screen of the {name} system, with invented data",
-    "demo_note": "Real screens of the system. The names, products and amounts shown are invented."
+    "demo_note": "Real screens of the system. The names and figures shown are invented."
   },
   "about": {
     "meta_title": "About",
@@ -625,8 +700,9 @@
     "services_title": "Services",
     "contact_title": "Contact",
     "service1": "NIDAM Essentiel",
-    "service2": "NIDAM Pro",
-    "service3": "Training and support",
+    "service2": "NIDAM Local",
+    "service3": "NIDAM Pro",
+    "service4": "Training and support",
     "location": "Meknès, Morocco",
     "email_aria": "Send us an email",
     "legal_notice": "Legal notice",

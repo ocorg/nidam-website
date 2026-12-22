@@ -43,9 +43,9 @@
 
 ---
 
-## 2. Positioning: two solution tiers
+## 2. Positioning: three solution tiers
 
-NIDAM works in two technical segments. The website must present them as **two offers** the client can understand without technical knowledge. Names are **confirmed**.
+NIDAM works in three technical segments. The website must present them as **three offers** the client can understand without technical knowledge. Names are **confirmed**.
 
 | | **NIDAM Essentiel** (light) | **NIDAM Pro** (cloud platform) |
 |---|---|---|
@@ -53,6 +53,8 @@ NIDAM works in two technical segments. The website must present them as **two of
 | Stack | Google Sheets as database, Google Apps Script, AppSheet | Next.js on Vercel, Neon (PostgreSQL), Cloudflare (storage) |
 | Strengths | Fast to deploy, low cost, familiar Google tools, works on phone | Custom web app, multi-portal, scalable, fast, secure roles and permissions |
 | Example | 7anout Hassan | Electro Zaki Terminal, Lm3ellem |
+
+**NIDAM Local** (third offer, decided 2026-12-22): Windows software installed on the client's one computer (Electron, Next.js, embedded PostgreSQL). Works without internet, data stays on site, no hosting. Limits stated plainly on the site: one computer only, not from a phone, each update must be installed by appointment. It takes NIDAM more installation and support work than Pro. Example: Rabie Herbes.
 
 On the site, show a simple **"Which solution fits me?"** comparison (cards or a toggle), never a wall of tech jargon.
 
@@ -92,6 +94,7 @@ On the site, show a simple **"Which solution fits me?"** comparison (cards or a 
 | Detailed written audit | 500 DH | Deducted from the project if signed |
 | **NIDAM Essentiel** | **from 3,000 DH** (typically 3,000–8,000) | 1 module ≈ 3,000–4,500 · 2–4 modules ≈ 5,000–8,000 |
 | **NIDAM Pro** | **from 15,000 DH** (typically 15,000–40,000) | Depends on portals, roles, modules. Hosting/database costs billed to the client at cost |
+| **NIDAM Local** | **from 18,000 DH** | Confirmed 2026-12-22 (Pro stays from 15,000), installation included, no hosting |
 | Training | **Included** in every project | Onboarding + videos + quick guide + follow-up session |
 | Extra training session | 400–600 DH / 2h session | |
 | Group workshop (associations, small businesses) | 1,500–2,500 DH / half-day | Optional future offer |
@@ -135,6 +138,10 @@ The results below are hypotheses. **Do not publish any of them until Oussama has
 - **Context:** Solident Terminal, currently on Supabase, with a planned migration off it. Check the project folder for the current state.
 - **Solution:** operational management system for the association (activities/campaigns, beneficiaries, volunteers, resources).
 - **Proposed results:** organized beneficiary and campaign records; easier reporting to members and partners.
+
+### Rabie Herbes (Local): fresh herb distributor, Saint-Priest near Lyon (added 2026-12-22)
+- Client name may be shown (Oussama's OK). Before: phone, WhatsApp and a paper notebook; the client expected an Excel file. Phase 1 handles quantities only, no prices. No results published.
+- Pictures: made from a separate copy of the packaged app with its own database, all names and quantities invented. No phone picture, since the app runs on one PC.
 
 ### Decisions (2026-11-04)
 - Featured on the home page: **Electro Zaki**, **Lm3allem Clothing** (spelling as in the app), **Association Solident**. All three are Pro. Client names may be shown.
@@ -301,7 +308,7 @@ public/brand/                           → Logo files
 - **Look (chosen by Oussama):** dark navy opening, then the page turns light once and stays light. Inner pages open the same way (`PageHeader`). Projects appear in the client's own colours (`content/projects.ts` → `theme`).
 - **Animation:** GSAP (approved). One client component per page, `components/motion/ScrollMotion.tsx`, drives markers (`data-scrub`, `data-parallax`, `data-stack`, `.spot`) and CSS variables in `app/globals.css`; sections stay server components. Every scene must stay complete without JavaScript and with reduced motion. Never `window.addEventListener('scroll')`.
 - **Rules:** no small label above titles, no long dashes in texts, no 01/02 numbering, buttons = `ActionLink` (pill), blocks = 12px corners. The logo is never redrawn: `EmblemAssembly` and `EmblemAnatomy` only cut the official PNG.
-- **Pictures:** `demo: true` = real screen with invented names, products and prices (all three projects since 2026-12-22). `demo: false` = real screen, client data blurred. Each picture needs Oussama's OK before going online. Lm3allem only has a live database: do not create accounts there without his explicit OK.
+- **Pictures:** `demo: true` = real screen with invented names, products and prices (all four projects since 2026-12-22). `demo: false` = real screen, client data blurred. Each picture needs Oussama's OK before going online. Lm3allem only has a live database: do not create accounts there without his explicit OK.
 
 ### Decisions (Phase 4, 2026-11-04)
 - About page: founder shown as "Oussama" only. **Do not publish** his studies (HECI) or "self-taught": the site is for clients, not a personal portfolio.

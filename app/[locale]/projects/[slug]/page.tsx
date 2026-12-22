@@ -65,7 +65,8 @@ function ProjectDetail({ project: p }: { project: Project }) {
             {t('back')}
           </Link>
           <h1 className="mt-6 text-balance text-[2.75rem] font-semibold leading-[1.03] tracking-[-0.04em] sm:text-[4.5rem] lg:text-[6rem] rtl:leading-[1.25]">
-            <SplitTitle text={name} />
+            {/* dir=auto: a Latin name keeps its word order on the Arabic page */}
+            <span dir="auto" className="inline-block"><SplitTitle text={name} /></span>
           </h1>
           <p className="mt-4 text-lg font-medium" style={{ color: p.theme.accent }}>{t(`${k}.sector`)}</p>
           <p className="mt-5 max-w-[60ch] text-lg leading-relaxed text-white/80">{t(`${k}.summary`)}</p>

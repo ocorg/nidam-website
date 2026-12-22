@@ -3,6 +3,7 @@
 export const PRICING = {
   essentiel: { from: 3000 },
   pro:       { from: 15000 },
+  local:     { from: 18000 }, // confirmed by Oussama (2026-12-22)
 } as const;
 
 export type Tier = keyof typeof PRICING;

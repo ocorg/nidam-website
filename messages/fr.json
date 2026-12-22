@@ -63,7 +63,7 @@
     },
     "tiers": {
       "title": "Quelle solution pour vous ?",
-      "subtitle": "Deux offres, toutes les deux sur mesure. Nous vous aidons à choisir pendant le diagnostic gratuit.",
+      "subtitle": "Trois offres, toutes sur mesure. Nous vous aidons à choisir pendant le diagnostic gratuit.",
       "from": "À partir de",
       "currency": "DH",
       "for_label": "Pour qui ?",
@@ -89,6 +89,18 @@
           "Rapide, même avec beaucoup de données",
           "Évolue avec votre activité"
         ]
+      },
+      "local": {
+        "name": "NIDAM Local",
+        "tagline": "Un logiciel installé sur votre ordinateur",
+        "for": "Un dépôt, un atelier ou un comptoir où tout se passe sur un seul ordinateur.",
+        "features": [
+          "Fonctionne sans connexion internet",
+          "Vos données restent sur votre ordinateur",
+          "Aucun hébergement à payer",
+          "Plusieurs rôles, chacun avec son accès"
+        ],
+        "limit": "À savoir : il s’utilise sur cet ordinateur seulement, pas depuis un téléphone."
       }
     },
     "projects": {
@@ -129,7 +141,7 @@
   },
   "services": {
     "meta_title": "Services et solutions",
-    "meta_description": "Diagnostic gratuit, système sur mesure (Essentiel ou Pro), mise en service, formation incluse et support. Pour les commerces, PME et associations au Maroc.",
+    "meta_description": "Diagnostic gratuit, système sur mesure (Essentiel, Local ou Pro), mise en service, formation incluse et support. Pour les commerces, PME et associations au Maroc.",
     "title": "Tout pour organiser votre activité",
     "subtitle": "Du premier diagnostic au suivi après le lancement, nous nous occupons de tout. Vous gardez le contrôle.",
     "list_title": "Nos services",
@@ -156,7 +168,7 @@
       }
     },
     "compare": {
-      "title": "Essentiel ou Pro : la comparaison",
+      "title": "Essentiel, Local ou Pro : la comparaison",
       "criteria": "Critère",
       "price_value": "À partir de {price} DH",
       "rows": {
@@ -164,6 +176,8 @@
         "tools": "Outils",
         "users": "Utilisateurs",
         "phone": "Sur téléphone",
+        "internet": "Internet",
+        "updates": "Mises à jour",
         "price": "Prix",
         "training": "Formation",
         "hosting": "Hébergement"
@@ -173,6 +187,8 @@
         "tools": "Google Sheets, Apps Script, AppSheet",
         "users": "Une petite équipe",
         "phone": "Oui",
+        "internet": "Nécessaire",
+        "updates": "Faites à distance",
         "training": "Incluse",
         "hosting": "Sur votre compte Google"
       },
@@ -181,8 +197,20 @@
         "tools": "Application web sur mesure",
         "users": "Plusieurs rôles et espaces",
         "phone": "Oui, installable comme une application",
+        "internet": "Nécessaire",
+        "updates": "En ligne, rien à installer",
         "training": "Incluse",
         "hosting": "Facturé au coût réel"
+      },
+      "local": {
+        "for": "Un seul lieu, un seul ordinateur",
+        "tools": "Logiciel Windows sur mesure",
+        "users": "Un ordinateur, plusieurs rôles",
+        "phone": "Non",
+        "internet": "Pas nécessaire",
+        "updates": "À installer, sur rendez-vous",
+        "training": "Incluse",
+        "hosting": "Aucun, tout reste chez vous"
       }
     },
     "training": {
@@ -224,11 +252,15 @@
         },
         {
           "q": "Mes données sont-elles en sécurité ?",
-          "a": "Chaque utilisateur a ses propres accès, selon son rôle. Les sauvegardes font partie du plan de support."
+          "a": "Chaque utilisateur a ses propres accès, selon son rôle. Les sauvegardes font partie du plan de support. Avec NIDAM Local, vos données restent sur votre ordinateur, avec des sauvegardes automatiques."
         },
         {
           "q": "Y a-t-il des frais chaque mois ?",
-          "a": "Le support mensuel est optionnel. Pour NIDAM Pro, l’hébergement est facturé au coût réel. Tout est indiqué clairement dans le devis."
+          "a": "Le support mensuel est optionnel. Pour NIDAM Pro, l’hébergement est facturé au coût réel. Avec NIDAM Local, il n’y a pas d’hébergement. Tout est indiqué clairement dans le devis."
+        },
+        {
+          "q": "Comment se passent les mises à jour de NIDAM Local ?",
+          "a": "Nous fixons un moment ensemble, puis la nouvelle version s’installe sur votre ordinateur. Vos données restent en place."
         },
         {
           "q": "Avez-vous un tarif pour les associations ?",
@@ -243,12 +275,13 @@
   },
   "projects": {
     "meta_title": "Réalisations",
-    "meta_description": "Des systèmes de gestion utilisés chaque jour par des commerces et des associations au Maroc : point de vente, stock, caisse, locations, dons.",
+    "meta_description": "Des systèmes de gestion utilisés par des commerces et des associations, au Maroc et en France : point de vente, stock, caisse, locations, dons.",
     "title": "Des systèmes utilisés tous les jours",
     "subtitle": "Chaque projet est construit autour de la façon de travailler du client. Voici quelques systèmes en production.",
     "screenshot_alt": "Capture d’écran de {name}, données client floutées",
     "see_project": "Voir le projet",
     "tier_essentiel": "NIDAM Essentiel",
+    "tier_local": "NIDAM Local",
     "tier_pro": "NIDAM Pro",
     "filter_label": "Filtrer par secteur",
     "filter_all": "Tous",
@@ -373,10 +406,52 @@
             "desc": "Administrateur, trésorier, RH, média et membre ont chacun leurs accès."
           }
         ]
+      },
+      "rabie-herbes": {
+        "name": "Rabie Herbes",
+        "sector": "Distribution d’herbes fraîches, près de Lyon",
+        "summary": "Un logiciel installé sur l’ordinateur du dépôt, pour suivre les arrivages, les commandes et le stock d’herbes fraîches. Sans abonnement, et sans dépendre d’internet.",
+        "context": "Rabie Herbes distribue des herbes fraîches (menthe, coriandre, aneth, épinard) depuis son dépôt de Saint-Priest, près de Lyon. Les fournisseurs livrent au dépôt, et les clients viennent y retirer leurs commandes.",
+        "problem": "Tout passait par le téléphone, WhatsApp et un cahier. Le client pensait d’abord à un fichier Excel. Nous lui avons conseillé un vrai système de gestion, mieux adapté à des produits frais qui entrent et sortent chaque jour.",
+        "solution": "Un logiciel Windows installé sur l’ordinateur du dépôt, avec toutes ses données sur place. Les arrivages prévus entrent en stock à leur heure, et les commandes en sortent au moment du retrait. Chaque nouvelle version s’installe comme la mise à jour d’un logiciel classique.",
+        "highlights": [
+          {
+            "title": "Stock par lot",
+            "desc": "Le stock est suivi en caisses et en bottes, lot par lot. Les plus anciens partent en premier."
+          },
+          {
+            "title": "Arrivages et commandes",
+            "desc": "Ceux qui reviennent chaque semaine se créent tout seuls. Une différence à l’arrivée ? Elle se corrige en un instant."
+          },
+          {
+            "title": "Agenda",
+            "desc": "Ce qui entre et ce qui sort, jour par jour, avec l’heure et les quantités."
+          },
+          {
+            "title": "Alertes",
+            "desc": "Stock insuffisant pour les prochains jours, lots à écouler vite, commandes à préparer."
+          },
+          {
+            "title": "Pertes et inventaires",
+            "desc": "Chaque perte a son motif, et un inventaire rapide remet les quantités à jour."
+          },
+          {
+            "title": "Relevés du mois",
+            "desc": "Un relevé par client et par fournisseur, à imprimer ou à enregistrer en PDF."
+          },
+          {
+            "title": "Sauvegardes",
+            "desc": "Elles sont automatiques, avec une copie possible sur clé USB."
+          },
+          {
+            "title": "Deux rôles",
+            "desc": "Le propriétaire et le gérant ont chacun leur accès."
+          }
+        ]
       }
     },
     "screenshot_alt_demo": "Écran du système {name}, avec des données inventées",
-    "demo_note": "Écrans réels du système. Les noms, produits et montants affichés sont inventés."
+    "demo_note": "Écrans réels du système. Les noms et les chiffres affichés sont inventés."
   },
   "about": {
     "meta_title": "À propos",
@@ -625,8 +700,9 @@
     "services_title": "Services",
     "contact_title": "Contact",
     "service1": "NIDAM Essentiel",
-    "service2": "NIDAM Pro",
-    "service3": "Formation et accompagnement",
+    "service2": "NIDAM Local",
+    "service3": "NIDAM Pro",
+    "service4": "Formation et accompagnement",
     "location": "Meknès, Maroc",
     "email_aria": "Nous envoyer un email",
     "legal_notice": "Mentions légales",

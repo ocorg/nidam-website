@@ -7,7 +7,7 @@ import type { Tier } from './pricing';
 export type Sector = 'commerce' | 'association';
 
 export interface Project {
-  slug: 'electro-zaki' | 'lm3allem' | 'solident';
+  slug: 'electro-zaki' | 'lm3allem' | 'solident' | 'rabie-herbes';
   tier: Tier;
   sector: Sector;
   demo: boolean;
@@ -52,6 +52,16 @@ export const PROJECTS: Project[] = [
     },
     theme: { bg: '#143a4d', glow: '#2b6f8c', accent: '#f2b632' },
     stack: ['Next.js', 'PostgreSQL (Neon)', 'Better Auth', 'Cloudflare R2', 'Pusher'],
+  },
+  {
+    // Installed on one PC: no phone picture, it would promise something the client does not have
+    slug: 'rabie-herbes', tier: 'local', sector: 'commerce', featured: true, demo: true,
+    shots: {
+      desktop: '/projects/rabie-herbes/agenda.webp',
+      extra: '/projects/rabie-herbes/stock.webp',
+    },
+    theme: { bg: '#123326', glow: '#235f41', accent: '#a3dcb9' },
+    stack: ['Electron', 'Next.js', 'PostgreSQL', 'Prisma', 'Better Auth'],
   },
 ];
 
