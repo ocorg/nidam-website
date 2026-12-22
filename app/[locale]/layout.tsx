@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Readex_Pro } from 'next/font/google';
+import { Aref_Ruqaa, Caveat, Readex_Pro } from 'next/font/google';
 import { NextIntlClientProvider, hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
@@ -19,6 +19,10 @@ const readex = Readex_Pro({
   variable: '--font-readex',
   display: 'swap',
 });
+
+// Handwriting, only for the notebook scenes. Not preloaded: it must never slow the page down.
+const hand = Caveat({ subsets: ['latin'], variable: '--font-hand', display: 'swap', preload: false });
+const handAr = Aref_Ruqaa({ subsets: ['arabic'], weight: '400', variable: '--font-hand-ar', display: 'swap', preload: false });
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -64,10 +68,10 @@ export default async function LocaleLayout({
   const messages = Object.fromEntries(((['nav', 'whatsapp', 'contact', 'projects'] as const)).map((k) => [k, all[k]]));
 
   return (
-    <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} className={readex.variable} data-scroll-behavior="smooth">
+    <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} className={`${readex.variable} ${hand.variable} ${handAr.variable}`} data-scroll-behavior="smooth">
       <body className="font-sans antialiased">
         {/* Without JavaScript, scroll-reveal content must still be visible */}
-        <noscript><style>{'.reveal{opacity:1!important;transform:none!important}'}</style></noscript>
+        <noscript><style>{'.reveal{opacity:1!important;transform:none!important}.split-word>span{transform:none!important}'}</style></noscript>
         <NextIntlClientProvider locale={locale} messages={messages}>
           <StructuredData locale={locale} />
           <SkipLink />

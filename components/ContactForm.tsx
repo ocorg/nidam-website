@@ -16,8 +16,8 @@ const EMPTY: Values = {
 };
 
 const input =
-  'w-full rounded-[10px] border border-nidam-line bg-white px-4 py-3 text-nidam-navy placeholder:text-nidam-muted/60 transition-colors ' +
-  'hover:border-nidam-navy/30 focus:border-nidam-green focus:outline-none focus:ring-2 focus:ring-nidam-green/25 ' +
+  'w-full scroll-mt-44 rounded-[8px] border border-nidam-navy/50 bg-white px-4 py-3 text-nidam-navy placeholder:text-nidam-muted transition-colors ' +
+  'hover:border-nidam-navy focus:border-nidam-green-dark focus:outline-none focus:ring-4 focus:ring-nidam-green/20 ' +
   'aria-[invalid=true]:border-red-500 aria-[invalid=true]:ring-red-500/20 disabled:opacity-60';
 
 export default function ContactForm() {
@@ -86,24 +86,27 @@ export default function ContactForm() {
     errors[field] ? { 'aria-invalid': true as const, 'aria-describedby': `${field}-error` } : {};
   const errorText = (field: string) =>
     errors[field] ? <p id={`${field}-error`} className="mt-1.5 text-sm text-red-600">{t(`errors.${errors[field]}`)}</p> : null;
+  // Side by side fields share three rows (label, input, error), so inputs line up even when one label wraps.
+  const pair = 'grid gap-x-5 gap-y-7 sm:grid-cols-2 sm:gap-y-0';
+  const cell = 'min-w-0 sm:row-span-3 sm:grid sm:grid-rows-subgrid';
   const label = (htmlFor: string, children: React.ReactNode, optional = false) => (
-    <label htmlFor={htmlFor} className="mb-1.5 block text-sm font-semibold text-nidam-navy">
+    <label htmlFor={htmlFor} className="mb-2 block self-end font-medium text-nidam-navy">
       {children}
       {optional ? <span className="ms-1 font-normal text-nidam-muted">({t('optional')})</span> : <span className="ms-0.5 text-red-600" aria-hidden="true">*</span>}
     </label>
   );
 
   return (
-    <form ref={formRef} onSubmit={onSubmit} noValidate className="space-y-5" aria-busy={pending}>
-      <fieldset disabled={pending} className="space-y-5">
-        <div className="grid gap-5 sm:grid-cols-2">
-          <div>
+    <form ref={formRef} onSubmit={onSubmit} noValidate aria-busy={pending}>
+      <fieldset disabled={pending} className="space-y-7">
+        <div className={pair}>
+          <div className={cell}>
             {label('fullName', t('fields.fullName'))}
             <input id="fullName" name="fullName" autoComplete="name" required maxLength={80} value={values.fullName}
               onChange={(e) => set('fullName', e.target.value)} className={input} {...err('fullName')} />
             {errorText('fullName')}
           </div>
-          <div>
+          <div className={cell}>
             {label('organization', t('fields.organization'), true)}
             <input id="organization" name="organization" autoComplete="organization" maxLength={120} value={values.organization}
               onChange={(e) => set('organization', e.target.value)} className={input} {...err('organization')} />
@@ -111,8 +114,8 @@ export default function ContactForm() {
           </div>
         </div>
 
-        <div className="grid gap-5 sm:grid-cols-2">
-          <div>
+        <div className={pair}>
+          <div className={cell}>
             {label('orgType', t('fields.orgType'))}
             <select id="orgType" name="orgType" required value={values.orgType}
               onChange={(e) => set('orgType', e.target.value as Values['orgType'])} className={input} {...err('orgType')}>
@@ -121,7 +124,7 @@ export default function ContactForm() {
             </select>
             {errorText('orgType')}
           </div>
-          <div>
+          <div className={cell}>
             {label('phone', t('fields.phone'))}
             <input id="phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" required dir="ltr" placeholder="06 12 34 56 78"
               value={values.phone} onChange={(e) => set('phone', e.target.value)} className={`${input} rtl:text-end`} {...err('phone')} />
@@ -137,15 +140,15 @@ export default function ContactForm() {
         </div>
 
         <fieldset>
-          <legend className="mb-2 text-sm font-semibold text-nidam-navy">
+          <legend className="mb-3 font-medium text-nidam-navy">
             {t('fields.currentTools')} <span className="font-normal text-nidam-muted">({t('optional')})</span>
           </legend>
           <div className="flex flex-wrap gap-2">
             {CURRENT_TOOLS.map((tool) => {
               const checked = values.currentTools?.includes(tool) ?? false;
               return (
-                <label key={tool} className={`cursor-pointer select-none rounded-full border px-4 py-2 text-sm font-medium transition-all duration-150 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-nidam-green ${
-                  checked ? 'border-nidam-navy bg-nidam-navy text-white' : 'border-nidam-line bg-white text-nidam-navy hover:border-nidam-navy/40'}`}>
+                <label key={tool} className={`cursor-pointer select-none rounded-full border px-4 py-2.5 text-[0.95rem] font-medium transition-all duration-150 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-nidam-green ${
+                  checked ? 'border-nidam-navy bg-nidam-navy text-white' : 'border-nidam-navy/30 bg-white text-nidam-navy hover:border-nidam-navy'}`}>
                   <input type="checkbox" name="currentTools" value={tool} checked={checked} onChange={() => toggleTool(tool)} className="sr-only" />
                   {t(`tools.${tool}`)}
                 </label>
@@ -171,7 +174,7 @@ export default function ContactForm() {
         </div>
 
         <div>
-          <label className="flex cursor-pointer items-start gap-3 text-sm text-nidam-navy">
+          <label className="flex cursor-pointer items-start gap-3 text-[0.95rem] leading-relaxed text-nidam-navy">
             <input type="checkbox" name="consent" checked={values.consent} onChange={(e) => set('consent', e.target.checked)}
               className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer rounded border-nidam-line accent-nidam-green-dark" {...err('consent')} />
             <span>
@@ -183,8 +186,8 @@ export default function ContactForm() {
         </div>
 
         <button type="submit"
-          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-nidam-green-dark px-6 py-3.5 font-semibold text-white shadow-sm
-                     transition-all duration-200 hover:bg-nidam-green-darker hover:shadow-md active:scale-[0.99] disabled:cursor-wait disabled:opacity-70
+          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-nidam-green-dark min-h-12 px-8 py-3.5 font-medium text-white
+                     transition-all duration-200 hover:bg-nidam-green-darker active:scale-[0.97] disabled:cursor-wait disabled:opacity-70
                      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green focus-visible:ring-offset-2 sm:w-auto">
           {pending ? <Loader2 size={18} className="animate-spin" aria-hidden="true" /> : <Send size={18} className="rtl:-scale-x-100" aria-hidden="true" />}
           {pending ? t('sending') : t('submit')}

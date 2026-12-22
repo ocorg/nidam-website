@@ -11,19 +11,14 @@ export default function LegalPage({ doc }: { doc: 'notice' | 'privacy' }) {
 
   return (
     <main id="main">
-      <PageHeader eyebrow={t('eyebrow')} title={t(`${doc}.title`)} subtitle={t('updated', { date: t('updated_date') })} />
-      <section className="bg-nidam-surface pb-20 pt-4 md:pb-28">
-        <div className="mx-auto max-w-3xl space-y-5 px-4 sm:px-6 lg:px-8">
-          {sections.map((s, i) => (
-            <article key={s.title} className="rounded-[12px] border border-nidam-line bg-white p-6 md:p-8">
-              <h2 className="text-lg font-bold text-nidam-navy">
-                <span className="me-2 text-nidam-green-dark ltr-numbers">{i + 1}.</span>
-                {s.title}
-              </h2>
-              <div className="mt-3 space-y-3 text-sm leading-relaxed text-nidam-muted">
-                {s.body.map((p) => (
-                  <p key={p}>{p.replace('{email}', EMAIL)}</p>
-                ))}
+      <PageHeader title={t(`${doc}.title`)} subtitle={t('updated', { date: t('updated_date') })} />
+      <section className="bg-nidam-surface py-16 md:py-24">
+        <div className="mx-auto max-w-7xl space-y-12 px-5 sm:px-6 md:space-y-16 lg:px-8">
+          {sections.map((s) => (
+            <article key={s.title} className="grid gap-x-10 gap-y-3 md:grid-cols-[1fr_2fr]">
+              <h2 className="text-balance text-xl font-semibold tracking-[-0.015em] text-nidam-navy">{s.title}</h2>
+              <div className="max-w-[68ch] space-y-4 leading-relaxed text-nidam-muted">
+                {s.body.map((p) => <p key={p}>{p.replace('{email}', EMAIL)}</p>)}
               </div>
             </article>
           ))}

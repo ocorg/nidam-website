@@ -23,12 +23,14 @@
   },
   "home": {
     "hero": {
-      "badge": "5+ systems in production",
       "subtitle": "NIDAM turns your notebooks, Excel files and WhatsApp messages into a simple management system built around your business. For shops, SMEs and associations in Morocco.",
-      "chip_stock": "Stock up to date",
-      "chip_training": "Training included",
-      "screenshot_alt": "Point of sale of a phone shop running on a NIDAM system",
-      "title": "Your business, driven by your data."
+      "title": "Your business, driven by your data.",
+      "reveal": "And everything becomes clear.",
+      "scraps": {
+        "credit": "Credit: 350 DH or 530?",
+        "message": "Salam, has my order arrived?",
+        "till": "Cash: 1,240? 1,420?"
+      }
     },
     "numbers": {
       "label": "NIDAM in numbers",
@@ -40,7 +42,6 @@
       "diagnostic_label": "for the first diagnostic"
     },
     "pain": {
-      "eyebrow": "Before / After",
       "title": "No more notebooks, fragile Excel files and lost messages.",
       "subtitle": "You keep your way of working. NIDAM makes it clear, fast and reliable.",
       "before_title": "Today",
@@ -61,7 +62,6 @@
       ]
     },
     "tiers": {
-      "eyebrow": "Our solutions",
       "title": "Which solution fits you?",
       "subtitle": "Two offers, both custom-built. We help you choose during the free diagnostic.",
       "from": "From",
@@ -92,13 +92,11 @@
       }
     },
     "projects": {
-      "eyebrow": "Projects",
       "title": "Systems used every day",
       "subtitle": "A few projects in production with our clients.",
       "see_all": "See all projects"
     },
     "process": {
-      "eyebrow": "How we work",
       "title": "From notebook to system, in 6 steps",
       "subtitle": "We’re with you from the first meeting until after launch.",
       "steps": [
@@ -132,7 +130,6 @@
   "services": {
     "meta_title": "Services and solutions",
     "meta_description": "Free diagnostic, custom system (Essentiel or Pro), setup, training included and support. For shops, SMEs and associations in Morocco.",
-    "eyebrow": "Services",
     "title": "Everything to organize your business",
     "subtitle": "From the first diagnostic to follow-up after launch, we handle it all. You stay in control.",
     "list_title": "Our services",
@@ -189,7 +186,6 @@
       }
     },
     "training": {
-      "eyebrow": "Training",
       "title": "An independent team from day one",
       "subtitle": "Training is included in every project. The goal: your team uses the system every day without depending on us.",
       "items": {
@@ -212,7 +208,6 @@
       }
     },
     "faq": {
-      "eyebrow": "FAQ",
       "title": "Your questions, answered",
       "items": [
         {
@@ -249,11 +244,9 @@
   "projects": {
     "meta_title": "Projects",
     "meta_description": "Management systems used every day by shops and associations in Morocco: point of sale, stock, cash register, rentals, donations.",
-    "eyebrow": "Projects",
     "title": "Systems used every day",
     "subtitle": "Every project is built around how the client works. Here are some systems in production.",
     "screenshot_alt": "Screenshot of {name}, client data blurred",
-    "features_label": "Main features",
     "see_project": "See the project",
     "tier_essentiel": "NIDAM Essentiel",
     "tier_pro": "NIDAM Pro",
@@ -275,14 +268,6 @@
         "name": "Electro Zaki",
         "sector": "Phones and accessories",
         "summary": "The management system of a phone shop: point of sale, stock with IMEI tracking, customer credit, repairs and deliveries. Connected to the shop’s online catalogue.",
-        "features": [
-          "Point of sale",
-          "Stock and IMEI",
-          "Daily cash register",
-          "Customer credit",
-          "Repairs",
-          "Online catalogue"
-        ],
         "context": "Electro Zaki is a phone and accessories shop. It sells new and second-hand phones and accessories, and repairs devices.",
         "problem": "Stock, cash, customer credit, repairs and deliveries were tracked by hand or in separate tools. It was hard to know which phone was sold, to whom, and how much cash was left in the till.",
         "solution": "A custom management terminal used every day in the shop: point of sale, stock with IMEI numbers, daily cash register, customer credit, repairs, deliveries and suppliers. The stock also feeds the shop’s online catalogue.",
@@ -325,13 +310,6 @@
         "name": "Lm3allem Clothing",
         "sector": "Clothing and suit rental",
         "summary": "A 3-area platform for a clothing store: the shop, suit sales and rentals, and the owner’s back office. In Arabic, usable on a phone.",
-        "features": [
-          "Point of sale",
-          "Rentals and deposits",
-          "Stock by size and colour",
-          "Cash and credit",
-          "3 areas"
-        ],
         "context": "Lm3allem Clothing is a clothing store selling ready-to-wear, with suit sales and rentals.",
         "problem": "Rentals, returns, deposits and sales were hard to follow on paper, and the owner had no overall view.",
         "solution": "A 3-area platform, in Arabic and usable on a phone: the shop, suits (sales and rentals) and the owner’s back office. Each employee only sees the areas that concern them.",
@@ -366,12 +344,6 @@
         "name": "Association Solident",
         "sector": "Oral health association",
         "summary": "The association’s public website in 3 languages, with donations and campaigns, plus a management area for the team: volunteers, events, tasks and projects.",
-        "features": [
-          "Site FR · AR · EN",
-          "Donations and campaigns",
-          "Volunteers and sign-ups",
-          "Tasks and projects"
-        ],
         "context": "Solident is an association of young dentists from northern Morocco that runs dental caravans and prevention campaigns.",
         "problem": "The association needed a credible online presence for partners and donors, and a shared tool to organise its volunteers’ work.",
         "solution": "A public website in French, Arabic and English, with donations and campaigns, connected to an admin area and a members area: one tool, one login.",
@@ -402,12 +374,13 @@
           }
         ]
       }
-    }
+    },
+    "screenshot_alt_demo": "Screen of the {name} system, with invented data",
+    "demo_note": "Real screens of the system. The names, products and amounts shown are invented."
   },
   "about": {
     "meta_title": "About",
     "meta_description": "NIDAM means “system” in Arabic. Based in Meknès, we build custom management systems for shops, SMEs and associations in Morocco.",
-    "eyebrow": "About",
     "title": "NIDAM means “system” in Arabic",
     "subtitle": "We help shops, SMEs and associations in Morocco replace disorder with a clear system their team actually uses.",
     "story": {
@@ -419,11 +392,9 @@
       ]
     },
     "name": {
-      "eyebrow": "The name",
       "meaning": "Nidam (نظام) means “system”, “order”, “organization”. That is exactly what we bring to our clients."
     },
     "logo": {
-      "eyebrow": "The logo",
       "title": "An emblem inspired by zellige",
       "subtitle": "Our emblem follows the geometry of Moroccan patterns. Each part has a meaning.",
       "symbols": [
@@ -446,7 +417,6 @@
       ]
     },
     "values": {
-      "eyebrow": "Our values",
       "title": "What guides our work",
       "items": {
         "simple": {
@@ -471,7 +441,6 @@
   "contact": {
     "meta_title": "Request a quote",
     "meta_description": "Tell us about your business and your needs: NIDAM gets back to you on WhatsApp for a free first diagnostic.",
-    "eyebrow": "Contact",
     "title": "Let’s talk about your business",
     "subtitle": "Tell us how you work today. We’ll get back to you on WhatsApp for a free first diagnostic.",
     "form_title": "Quote request",
@@ -533,7 +502,6 @@
     "privacy_link": "Privacy policy"
   },
   "legal": {
-    "eyebrow": "Legal information",
     "updated": "Last updated: {date}",
     "updated_date": "4 November 2026",
     "notice": {
@@ -565,7 +533,7 @@
           "title": "Intellectual property",
           "body": [
             "The NIDAM name, logo, texts and visuals on this website belong to NIDAM. Any reproduction without permission is prohibited.",
-            "Screenshots of client projects are published with their consent. Client data is blurred."
+            "Screenshots of client projects are published with their consent. The names, products and amounts shown are invented."
           ]
         },
         {
@@ -641,7 +609,6 @@
     }
   },
   "notfound": {
-    "eyebrow": "Error 404",
     "title": "This page doesn’t exist",
     "subtitle": "The link may be old or mistyped. Here’s where to go next.",
     "home": "Back to home",

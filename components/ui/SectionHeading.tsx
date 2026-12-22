@@ -1,28 +1,21 @@
 import Reveal from './Reveal';
+import SplitTitle from './SplitTitle';
 
 interface SectionHeadingProps {
   id: string;
-  eyebrow: string;
   title: string;
   subtitle?: string;
-  /** Use on dark backgrounds */
-  inverted?: boolean;
+  className?: string;
 }
 
-/** Eyebrow + title + subtitle, centered. The title gets `id` for aria-labelledby. */
-export default function SectionHeading({ id, eyebrow, title, subtitle, inverted }: SectionHeadingProps) {
+/** Section title + one supporting line, aligned to the start. The title gets `id` for aria-labelledby. */
+export default function SectionHeading({ id, title, subtitle, className = 'mb-12 md:mb-16' }: SectionHeadingProps) {
   return (
-    <Reveal className="mx-auto mb-12 max-w-2xl text-center md:mb-16">
-      <p className={`mb-3 inline-flex items-center gap-2 text-sm font-semibold ${inverted ? 'text-nidam-green' : 'text-nidam-green-dark'}`}>
-        <span aria-hidden="true" className="h-2 w-2 rotate-45 bg-nidam-green" />
-        {eyebrow}
-      </p>
-      <h2 id={id} className={`text-3xl font-bold leading-tight md:text-4xl ${inverted ? 'text-white' : 'text-nidam-navy'}`}>
-        {title}
+    <Reveal className={`reveal-group max-w-3xl ${className}`}>
+      <h2 id={id} className="text-balance text-[2rem] font-semibold leading-[1.12] tracking-[-0.025em] text-nidam-navy sm:text-[2.25rem] lg:text-[3.25rem]">
+        <SplitTitle text={title} />
       </h2>
-      {subtitle && (
-        <p className={`mt-4 text-lg leading-relaxed ${inverted ? 'text-white/75' : 'text-nidam-muted'}`}>{subtitle}</p>
-      )}
+      {subtitle && <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-nidam-muted">{subtitle}</p>}
     </Reveal>
   );
 }

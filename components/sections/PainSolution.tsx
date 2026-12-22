@@ -1,55 +1,54 @@
 import { useTranslations } from 'next-intl';
-import { X, Check, NotebookPen, LayoutDashboard } from 'lucide-react';
-import Reveal from '@/components/ui/Reveal';
-import SectionHeading from '@/components/ui/SectionHeading';
+import { Check } from 'lucide-react';
 
+/**
+ * Before / after on one sheet: scrolling sweeps a green line across a notebook page and leaves
+ * the same five lines clean and reliable. Without motion, both sheets are shown.
+ */
 export default function PainSolution() {
   const t = useTranslations('home.pain');
   const before = t.raw('before_items') as string[];
   const after = t.raw('after_items') as string[];
+  const sheet = 'sheet flex flex-col rounded-[12px] p-5 sm:p-9 lg:px-12';
+  const row = 'flex min-h-16 items-center gap-4';
+  const TILT = ['-rotate-1', 'rotate-[0.7deg]', '-rotate-[0.6deg]', 'rotate-1', '-rotate-[0.8deg]'];
 
   return (
-    <section id="why" aria-labelledby="pain-title" className="bg-nidam-surface py-20 md:py-28">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading id="pain-title" eyebrow={t('eyebrow')} title={t('title')} subtitle={t('subtitle')} />
+    <section id="why" aria-labelledby="pain-title" data-scrub data-start="top top" data-end="bottom bottom" className="scene-wipe bg-nidam-surface">
+      <div className="stage py-16">
+        <div className="mx-auto grid w-full max-w-7xl items-center gap-8 px-5 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16 lg:px-8">
+          <div>
+            <h2 id="pain-title" className="text-balance text-[1.8rem] font-semibold leading-[1.12] tracking-[-0.025em] text-nidam-navy sm:text-[2.25rem] lg:text-[3.25rem]">{t('title')}</h2>
+            <p className="mt-4 max-w-[46ch] text-base leading-relaxed text-nidam-muted sm:text-lg lg:mt-6">{t('subtitle')}</p>
+          </div>
 
-        <div className="grid gap-6 md:grid-cols-2">
-          {/* Before */}
-          <Reveal className="rounded-[12px] border border-nidam-line bg-white p-7 md:p-8">
-            <div className="mb-6 flex items-center gap-3">
-              <span className="flex h-10 w-10 items-center justify-center rounded-[10px] bg-nidam-surface text-nidam-muted">
-                <NotebookPen size={20} aria-hidden="true" />
-              </span>
-              <h3 className="text-lg font-semibold text-nidam-muted">{t('before_title')}</h3>
+          <div className="wipe relative">
+            <div className={`${sheet} paper shadow-[0_30px_70px_-35px_rgb(7_22_38/0.45)]`}>
+              <h3 className="ps-9 font-hand text-2xl text-[#b03a3a] sm:text-3xl">{t('before_title')}</h3>
+              <ul className="mt-2 ps-9">
+                {before.map((item, i) => (
+                  <li key={item} className={`${row} ${TILT[i]} font-hand text-[1.45rem] leading-7 text-[#24406b] sm:text-[1.75rem]`}>{item}</li>
+                ))}
+              </ul>
             </div>
-            <ul className="space-y-4">
-              {before.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-nidam-muted">
-                  <X size={18} className="mt-0.5 shrink-0 text-red-500/70" aria-hidden="true" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </Reveal>
-
-          {/* After */}
-          <Reveal delay={0.1} className="relative overflow-hidden rounded-[12px] border border-nidam-green/30 bg-white p-7 shadow-lg shadow-nidam-green/10 md:p-8">
-            <span className="absolute inset-x-0 top-0 h-1 bg-nidam-green" aria-hidden="true" />
-            <div className="mb-6 flex items-center gap-3">
-              <span className="flex h-10 w-10 items-center justify-center rounded-[10px] bg-nidam-green-soft text-nidam-green-dark">
-                <LayoutDashboard size={20} aria-hidden="true" />
-              </span>
-              <h3 className="text-lg font-semibold text-nidam-navy">{t('after_title')}</h3>
+            <div className={`${sheet} sheet-after bg-nidam-navy text-white`}>
+              <h3 className="text-xl font-semibold sm:text-2xl">{t('after_title')}</h3>
+              <ul className="mt-2">
+                {after.map((item) => (
+                  <li key={item} className={`${row} text-[0.95rem] leading-snug sm:text-lg`}>
+                    <span className="relative flex h-6 w-6 shrink-0 items-center justify-center">
+                      <span aria-hidden="true" className="absolute inset-0.5 rotate-45 rounded-[3px] bg-nidam-green" />
+                      <Check size={14} strokeWidth={3} aria-hidden="true" className="relative text-nidam-navy-ink" />
+                    </span>
+                    {item}
+                  </li>
+                ))}
+              </ul>
             </div>
-            <ul className="space-y-4">
-              {after.map((item) => (
-                <li key={item} className="flex items-start gap-3 font-medium text-nidam-navy">
-                  <Check size={18} className="mt-0.5 shrink-0 text-nidam-green-dark" aria-hidden="true" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </Reveal>
+            <span aria-hidden="true" className="wipe-line absolute -inset-y-4 w-px bg-nidam-green">
+              <span className="absolute -start-[7px] top-1/2 h-[15px] w-[15px] rotate-45 bg-nidam-green" />
+            </span>
+          </div>
         </div>
       </div>
     </section>

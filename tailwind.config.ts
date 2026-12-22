@@ -15,6 +15,8 @@ const config: Config = {
     extend: {
       fontFamily: {
         sans: ['var(--font-readex)', 'system-ui', 'sans-serif'],
+        // Handwriting for the notebook scenes only (Latin / Arabic)
+        hand: ['var(--font-hand)', 'var(--font-hand-ar)', 'cursive'],
       },
       colors: {
         nidam: {
@@ -24,6 +26,7 @@ const config: Config = {
           'green-soft':   brand('green-soft'),
           navy:           brand('nidam-navy'),
           'navy-deep':    brand('navy-deep'),
+          'navy-ink':     brand('navy-ink'),
           surface:        brand('surface'),
           muted:          brand('ink-muted'),
           line:           brand('line'),

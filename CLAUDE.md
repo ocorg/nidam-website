@@ -297,6 +297,12 @@ public/brand/                           → Logo files
 **Phase 4: Polish.** ✅ Done 2026-11-04. Legal notice + privacy policy (law 09-08, CNDP), translated 404, sitemap.xml, robots.txt, Organization/LocalBusiness JSON-LD, OG image (`public/og.png`), skip link, framer-motion removed (CSS reveal), only client-needed messages sent to the browser. Lighthouse (local, mobile): Accessibility 100, Best Practices 100, SEO 92 (canonical points to production; 100 online), Performance 71–93 depending on the run: re-measure on Vercel with PageSpeed Insights.
 **Phase 5: Launch.** Next.js upgrade, Vercel production deploy on `nidam-website.vercel.app` (custom domain possible later). No analytics (decided 2026-11-04).
 
+### Redesign (2026-12-22): "from chaos to order"
+- **Look (chosen by Oussama):** dark navy opening, then the page turns light once and stays light. Inner pages open the same way (`PageHeader`). Projects appear in the client's own colours (`content/projects.ts` → `theme`).
+- **Animation:** GSAP (approved). One client component per page, `components/motion/ScrollMotion.tsx`, drives markers (`data-scrub`, `data-parallax`, `data-stack`, `.spot`) and CSS variables in `app/globals.css`; sections stay server components. Every scene must stay complete without JavaScript and with reduced motion. Never `window.addEventListener('scroll')`.
+- **Rules:** no small label above titles, no long dashes in texts, no 01/02 numbering, buttons = `ActionLink` (pill), blocks = 12px corners. The logo is never redrawn: `EmblemAssembly` and `EmblemAnatomy` only cut the official PNG.
+- **Pictures:** `demo: true` = real screen with invented names, products and prices (all three projects since 2026-12-22). `demo: false` = real screen, client data blurred. Each picture needs Oussama's OK before going online. Lm3allem only has a live database: do not create accounts there without his explicit OK.
+
 ### Decisions (Phase 4, 2026-11-04)
 - About page: founder shown as "Oussama" only. **Do not publish** his studies (HECI) or "self-taught": the site is for clients, not a personal portfolio.
 - Legal notice: publisher "NIDAM, represented by Oussama", no ICE/RC number yet. No social links yet. No analytics.

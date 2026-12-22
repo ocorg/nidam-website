@@ -1,9 +1,8 @@
 import { use } from 'react';
 import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
-import { MessageCircle, Phone, Mail, MapPin, BadgeCheck } from 'lucide-react';
+import { MessageCircle, Phone, Mail, MapPin } from 'lucide-react';
 import PageHeader from '@/components/ui/PageHeader';
-import Reveal from '@/components/ui/Reveal';
 import ContactForm from '@/components/ContactForm';
 import { EMAIL, PHONE_DISPLAY, PHONE_E164, whatsappUrl } from '@/content/site';
 import { pageMetadata } from '@/lib/metadata';
@@ -19,53 +18,46 @@ export default function ContactPage({ params }: { params: Promise<{ locale: stri
   const tFooter = useTranslations('footer');
   const promises = t.raw('aside.promises') as string[];
 
-  const row = 'flex items-center gap-3 rounded-[10px] p-3 text-nidam-navy transition-colors hover:bg-nidam-surface';
-  const icon = 'flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] bg-nidam-green-soft text-nidam-green-dark';
+  const row = 'flex items-center gap-4 py-2.5 text-lg text-nidam-navy';
+  const link = `${row} rounded-lg underline-offset-4 transition-colors hover:text-nidam-green-dark hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green`;
+  const icon = 'shrink-0 text-nidam-green-dark';
 
   return (
     <main id="main">
-      <PageHeader eyebrow={t('eyebrow')} title={t('title')} subtitle={t('subtitle')} />
+      <PageHeader title={t('title')} subtitle={t('subtitle')} overlap />
 
-      <section aria-label={t('title')} className="bg-nidam-surface pb-20 pt-4 md:pb-28">
-        <div className="mx-auto grid max-w-6xl items-start gap-6 px-4 sm:px-6 lg:grid-cols-[1.5fr_1fr] lg:px-8">
-          <Reveal className="rounded-[12px] border border-nidam-line bg-white p-6 shadow-sm md:p-8">
-            <h2 className="mb-6 text-xl font-bold text-nidam-navy">{t('form_title')}</h2>
+      <section aria-label={t('title')} className="bg-nidam-surface pb-20 md:pb-32">
+        <div className="relative z-10 mx-auto grid max-w-7xl items-start gap-12 px-3 sm:px-6 lg:grid-cols-[1.6fr_1fr] lg:gap-16 lg:px-8">
+          <div className="-mt-28 rounded-[12px] bg-white p-5 shadow-[0_40px_90px_-40px_rgb(7_22_38/0.45)] sm:p-10 md:-mt-36">
+            <h2 className="mb-8 text-2xl font-semibold tracking-[-0.02em] text-nidam-navy sm:text-3xl">{t('form_title')}</h2>
             <ContactForm />
-          </Reveal>
+          </div>
 
-          <Reveal delay={0.1} className="space-y-6">
-            <div className="rounded-[12px] border border-nidam-line bg-white p-4 shadow-sm">
-              <h2 className="px-3 pb-2 pt-2 text-sm font-semibold uppercase tracking-widest text-nidam-muted">{t('aside.title')}</h2>
-              <a href={whatsappUrl(tWa('prefill'))} target="_blank" rel="noopener noreferrer" className={row}>
-                <span className={icon}><MessageCircle size={20} aria-hidden="true" /></span>
-                <span><span className="block font-semibold">{tWa('label')}</span><span className="text-sm text-nidam-muted">{t('aside.whatsapp_hint')}</span></span>
-              </a>
-              <a href={`tel:${PHONE_E164}`} className={row}>
-                <span className={icon}><Phone size={20} aria-hidden="true" /></span>
-                <span dir="ltr" className="font-semibold">{PHONE_DISPLAY}</span>
-              </a>
-              <a href={`mailto:${EMAIL}`} className={row}>
-                <span className={icon}><Mail size={20} aria-hidden="true" /></span>
-                <span dir="ltr" className="break-all font-semibold">{EMAIL}</span>
-              </a>
-              <div className={row}>
-                <span className={icon}><MapPin size={20} aria-hidden="true" /></span>
-                <span className="font-semibold">{tFooter('location')}</span>
-              </div>
-            </div>
-
-            <div className="rounded-[12px] bg-nidam-navy p-6 text-white">
-              <h2 className="font-bold">{t('aside.promise_title')}</h2>
-              <ul className="mt-4 space-y-3">
+          <div className="space-y-14 px-2 sm:px-0 lg:pt-14">
+            <div>
+              <h2 className="mb-5 text-2xl font-semibold tracking-[-0.02em] text-nidam-navy">{t('aside.promise_title')}</h2>
+              <ol className="space-y-7 ps-10">
                 {promises.map((p) => (
-                  <li key={p} className="flex items-start gap-2.5 text-sm text-white/85">
-                    <BadgeCheck size={18} className="mt-0.5 shrink-0 text-nidam-green" aria-hidden="true" />
+                  <li key={p} className="group relative max-w-[38ch] text-lg leading-relaxed text-nidam-navy">
+                    <span aria-hidden="true" className="absolute -bottom-10 -start-[31px] top-4 w-0.5 bg-nidam-green group-last:hidden" />
+                    <span aria-hidden="true" className="absolute -start-[37px] top-[9px] h-3.5 w-3.5 rotate-45 bg-nidam-green ring-4 ring-nidam-surface" />
                     {p}
                   </li>
                 ))}
-              </ul>
+              </ol>
             </div>
-          </Reveal>
+
+            <div>
+              <h2 className="mb-3 text-2xl font-semibold tracking-[-0.02em] text-nidam-navy">{t('aside.title')}</h2>
+              <a href={whatsappUrl(tWa('prefill'))} target="_blank" rel="noopener noreferrer" className={link}>
+                <MessageCircle size={22} aria-hidden="true" className={icon} />
+                <span>{tWa('label')} <span className="block text-base text-nidam-muted">{t('aside.whatsapp_hint')}</span></span>
+              </a>
+              <a href={`tel:${PHONE_E164}`} className={link}><Phone size={22} aria-hidden="true" className={icon} /><span dir="ltr">{PHONE_DISPLAY}</span></a>
+              <a href={`mailto:${EMAIL}`} className={link}><Mail size={22} aria-hidden="true" className={icon} /><span dir="ltr" className="break-all">{EMAIL}</span></a>
+              <p className={row}><MapPin size={22} aria-hidden="true" className={icon} />{tFooter('location')}</p>
+            </div>
+          </div>
         </div>
       </section>
     </main>

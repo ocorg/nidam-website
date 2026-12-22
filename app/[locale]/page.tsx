@@ -1,10 +1,11 @@
 import { use } from 'react';
-import Hero from '@/components/sections/Hero';
 import { setRequestLocale } from 'next-intl/server';
+import ScrollMotion from '@/components/motion/ScrollMotion';
+import Hero from '@/components/sections/Hero';
 import KeyNumbers from '@/components/sections/KeyNumbers';
 import PainSolution from '@/components/sections/PainSolution';
-import Tiers from '@/components/sections/Tiers';
 import FeaturedProjects from '@/components/sections/FeaturedProjects';
+import Tiers from '@/components/sections/Tiers';
 import Process from '@/components/sections/Process';
 import CTASection from '@/components/sections/CTASection';
 
@@ -16,10 +17,11 @@ export default function HomePage({ params }: { params: Promise<{ locale: string 
       <Hero />
       <KeyNumbers />
       <PainSolution />
-      <Tiers />
       <FeaturedProjects />
+      <Tiers />
       <Process />
       <CTASection />
+      <ScrollMotion />
     </main>
   );
 }

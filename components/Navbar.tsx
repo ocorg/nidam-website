@@ -1,13 +1,12 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Menu, X } from 'lucide-react';
 import Logo from '@/components/ui/Logo';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import { Link, usePathname } from '@/lib/navigation';
 
-// Hash links ("#…") stay plain anchors; pages use the locale-aware Link.
 const NAV_LINKS = [
   { key: 'solutions', href: '/services' },
   { key: 'projects',  href: '/projects' },
@@ -15,126 +14,89 @@ const NAV_LINKS = [
   { key: 'contact',   href: '/contact'  },
 ] as const;
 
-function NavLink({ href, className, onClick, children }: { href: string; className: string; onClick?: () => void; children: React.ReactNode }) {
-  const pathname = usePathname();
-  if (href.startsWith('#')) return <a href={href} className={className} onClick={onClick}>{children}</a>;
-  const current = pathname === href || pathname.startsWith(`${href}/`);
-  return (
-    <Link href={href} className={className} onClick={onClick} aria-current={current ? 'page' : undefined}>
-      {children}
-    </Link>
-  );
-}
-
-const QUOTE_HREF = '/contact';
-
+/** Floating white bar: the official logo needs a light background, on dark and light pages alike. */
 export default function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
+  const [open, setOpen] = useState(false);
+  const pathname = usePathname();
   const t = useTranslations('nav');
 
+  // Escape closes the phone menu; the page behind does not scroll while it is open
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
-
-  // Close the mobile menu with the Escape key
-  useEffect(() => {
-    if (!menuOpen) return;
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setMenuOpen(false);
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [menuOpen]);
+    document.body.style.overflow = 'hidden';
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      document.body.style.overflow = '';
+    };
+  }, [open]);
 
-  const glass = scrolled || menuOpen;
+  const isCurrent = (href: string) => (pathname === href || pathname.startsWith(`${href}/`) ? 'page' : undefined);
+  const focus = 'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green';
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-50 border-b transition-all duration-200 ${
-        glass
-          ? 'border-nidam-line/70 bg-white/75 shadow-sm shadow-nidam-navy/5 backdrop-blur-md'
-          : 'border-transparent bg-transparent'
-      }`}
-    >
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 md:h-20 lg:px-8">
-        {/* Logo */}
-        <Link
-          href="/"
-          aria-label={t('home_aria')}
-          className="shrink-0 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green"
-        >
-          <Logo className="h-8 md:h-9" priority />
+    <header className="fixed inset-x-3 top-3 z-50 mx-auto max-w-7xl rounded-[12px] border border-white/60 bg-white/90 shadow-[0_12px_40px_-18px_rgb(7_22_38/0.45)] backdrop-blur-xl sm:inset-x-5">
+      <div className="flex h-14 items-center justify-between gap-4 px-4 md:h-16 md:px-5">
+        <Link href="/" aria-label={t('home_aria')} onClick={() => setOpen(false)} className={`shrink-0 rounded-md ${focus}`}>
+          <Logo className="h-7 md:h-8" priority />
         </Link>
 
-        {/* Desktop links */}
-        <nav aria-label={t('main_label')} className="hidden items-center gap-7 lg:flex">
+        <nav aria-label={t('main_label')} className="hidden items-center gap-1 lg:flex">
           {NAV_LINKS.map(({ key, href }) => (
-            <NavLink
+            <Link
               key={key}
               href={href}
-              className="group relative text-sm font-medium text-nidam-muted transition-colors duration-200 hover:text-nidam-navy aria-[current=page]:text-nidam-navy"
+              aria-current={isCurrent(href)}
+              className={`group relative rounded-full px-4 py-2 text-[0.95rem] font-medium text-nidam-navy/75 transition-colors duration-200 hover:text-nidam-navy aria-[current=page]:text-nidam-navy ${focus}`}
             >
               {t(key)}
-              <span className="absolute -bottom-1 start-0 h-0.5 w-0 rounded-full bg-nidam-green transition-all duration-200 group-hover:w-full group-aria-[current=page]:w-full" />
-            </NavLink>
+              <span aria-hidden="true" className="absolute -bottom-0.5 start-1/2 h-1.5 w-1.5 -translate-x-1/2 rotate-45 scale-0 bg-nidam-green transition-transform duration-300 group-hover:scale-100 group-aria-[current=page]:scale-100 rtl:translate-x-1/2" />
+            </Link>
           ))}
         </nav>
 
-        {/* Desktop: language + CTA */}
-        <div className="hidden items-center gap-5 lg:flex">
+        <div className="hidden items-center gap-4 lg:flex">
           <LanguageSwitcher />
-          <Link
-            href={QUOTE_HREF}
-            className="whitespace-nowrap rounded-full bg-nidam-green-dark px-5 py-2.5 text-sm font-semibold text-white
-                       transition-all duration-200 hover:bg-nidam-green-darker active:scale-[0.97]
-                       focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green focus-visible:ring-offset-2"
-          >
+          <Link href="/contact" className={`whitespace-nowrap rounded-full bg-nidam-green-dark px-5 py-2.5 text-[0.95rem] font-medium text-white transition-[background-color,transform] duration-200 hover:bg-nidam-green-darker active:scale-[0.97] focus-visible:ring-offset-2 ${focus}`}>
             {t('cta')}
           </Link>
         </div>
 
-        {/* Mobile menu toggle */}
         <button
           type="button"
-          onClick={() => setMenuOpen((o) => !o)}
-          aria-label={menuOpen ? t('menu_close') : t('menu_open')}
-          aria-expanded={menuOpen}
+          onClick={() => setOpen((o) => !o)}
+          aria-label={open ? t('menu_close') : t('menu_open')}
+          aria-expanded={open}
           aria-controls="mobile-menu"
-          className="rounded-lg p-2 text-nidam-navy transition-colors hover:bg-nidam-green-soft lg:hidden
-                     focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-nidam-green"
+          className={`-me-2 flex h-11 w-11 items-center justify-center rounded-lg text-nidam-navy lg:hidden ${focus}`}
         >
-          {menuOpen ? <X size={22} /> : <Menu size={22} />}
+          {open ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
 
-      {/* Mobile drawer */}
-      {menuOpen && (
-        <div id="mobile-menu" className="border-t border-nidam-line/70 lg:hidden">
-          <nav aria-label={t('main_label')} className="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-4 sm:px-6">
-            {NAV_LINKS.map(({ key, href }) => (
-              <NavLink
+      {open && (
+        <div id="mobile-menu" className="flex max-h-[calc(100dvh-6rem)] flex-col overflow-y-auto border-t border-nidam-line px-4 pb-5 pt-3 lg:hidden">
+          <nav aria-label={t('main_label')}>
+            {NAV_LINKS.map(({ key, href }, i) => (
+              <Link
                 key={key}
                 href={href}
-                onClick={() => setMenuOpen(false)}
-                className="rounded-lg px-2 py-3 text-base font-medium text-nidam-navy transition-colors hover:bg-nidam-green-soft aria-[current=page]:bg-nidam-green-soft"
+                onClick={() => setOpen(false)}
+                aria-current={isCurrent(href)}
+                style={{ '--fade-delay': `${i * 0.05}s` } as React.CSSProperties}
+                className={`animate-fade-up block rounded-lg py-3 text-3xl font-semibold tracking-[-0.02em] text-nidam-navy aria-[current=page]:text-nidam-green-dark ${focus}`}
               >
                 {t(key)}
-              </NavLink>
-            ))}
-            <div className="mt-2 flex flex-col gap-4 border-t border-nidam-line pt-4">
-              <LanguageSwitcher className="px-1" />
-              <Link
-                href={QUOTE_HREF}
-                onClick={() => setMenuOpen(false)}
-                className="block w-full rounded-full bg-nidam-green-dark px-5 py-3 text-center text-sm font-semibold text-white
-                           transition-colors hover:bg-nidam-green-darker"
-              >
-                {t('cta')}
               </Link>
-            </div>
+            ))}
           </nav>
+          <div className="animate-fade-up mt-5 flex items-center justify-between gap-4" style={{ '--fade-delay': '0.22s' } as React.CSSProperties}>
+            <LanguageSwitcher />
+            <Link href="/contact" onClick={() => setOpen(false)} className="rounded-full bg-nidam-green-dark px-5 py-3 text-[0.95rem] font-medium text-white">
+              {t('cta')}
+            </Link>
+          </div>
         </div>
       )}
     </header>
