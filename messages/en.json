@@ -1,16 +1,635 @@
 {
-  "nav": {
-    "services": "Services",
-    "projects": "Projects",
-    "pricing": "Pricing",
-    "about": "About",
-    "contact": "Contact",
-    "cta": "Get Started"
+  "meta": {
+    "title": "NIDAM | Your business, organized.",
+    "description": "NIDAM builds custom management systems for shops, SMEs and associations in Morocco: stock, cash register, customer credit, members. Training included. Based in Meknès."
   },
-  "hero": {
-    "title": "Digitalize Your Organization",
-    "subtitle": "Custom tools for Moroccan associations and small businesses.",
-    "cta_primary": "Start Now",
-    "cta_secondary": "View Projects"
+  "nav": {
+    "projects": "Projects",
+    "contact": "Contact",
+    "cta": "Request a quote",
+    "home_aria": "NIDAM, back to home",
+    "main_label": "Main navigation",
+    "menu_open": "Open menu",
+    "menu_close": "Close menu",
+    "lang_label": "Change language",
+    "solutions": "Solutions",
+    "about": "About",
+    "skip": "Skip to content"
+  },
+  "whatsapp": {
+    "prefill": "Hello NIDAM, I'd like to organize my business.",
+    "button_aria": "Message us on WhatsApp",
+    "label": "WhatsApp"
+  },
+  "home": {
+    "hero": {
+      "subtitle": "NIDAM turns your notebooks, Excel files and WhatsApp messages into a simple management system built around your business. For shops, SMEs and associations in Morocco.",
+      "title": "Your business, driven by your data.",
+      "reveal": "And everything becomes clear.",
+      "scraps": {
+        "credit": "Credit: 350 DH or 530?",
+        "message": "Salam, has my order arrived?",
+        "till": "Cash: 1,240? 1,420?"
+      }
+    },
+    "numbers": {
+      "label": "NIDAM in numbers",
+      "systems_value": "5+",
+      "systems_label": "systems in production",
+      "custom_value": "100%",
+      "custom_label": "custom-built",
+      "diagnostic_value": "0 DH",
+      "diagnostic_label": "for the first diagnostic"
+    },
+    "pain": {
+      "title": "No more notebooks, fragile Excel files and lost messages.",
+      "subtitle": "You keep your way of working. NIDAM makes it clear, fast and reliable.",
+      "before_title": "Today",
+      "after_title": "With NIDAM",
+      "before_items": [
+        "Sales and stock written in a notebook",
+        "Excel files that break or get lost",
+        "Orders scattered across WhatsApp",
+        "Forgotten customer credit",
+        "Cash counted by hand every evening"
+      ],
+      "after_items": [
+        "Every sale recorded in seconds",
+        "Stock updated in real time",
+        "Orders and deliveries in one place",
+        "Every customer credit tracked until paid",
+        "Daily cash calculated automatically"
+      ]
+    },
+    "tiers": {
+      "title": "Which solution fits you?",
+      "subtitle": "Two offers, both custom-built. We help you choose during the free diagnostic.",
+      "from": "From",
+      "currency": "DH",
+      "for_label": "Who is it for?",
+      "included": "Included in every project: free diagnostic, setup, import of your data and training for your team.",
+      "essentiel": {
+        "name": "NIDAM Essentiel",
+        "tagline": "Simple and fast, on Google tools",
+        "for": "Small shops, single-site businesses, associations, tight budgets.",
+        "features": [
+          "Quick to set up",
+          "Built on Google Sheets, which you already know",
+          "Works on your phone",
+          "Low cost"
+        ]
+      },
+      "pro": {
+        "name": "NIDAM Pro",
+        "tagline": "Your own web platform",
+        "for": "Growing businesses with several users, roles or locations.",
+        "features": [
+          "Custom web application",
+          "Several areas and roles, with secure access",
+          "Fast, even with lots of data",
+          "Grows with your business"
+        ]
+      }
+    },
+    "projects": {
+      "title": "Systems used every day",
+      "subtitle": "A few projects in production with our clients.",
+      "see_all": "See all projects"
+    },
+    "process": {
+      "title": "From notebook to system, in 6 steps",
+      "subtitle": "We’re with you from the first meeting until after launch.",
+      "steps": [
+        {
+          "title": "Diagnostic",
+          "desc": "We look at how you work today, your pain points and your goals. Free."
+        },
+        {
+          "title": "Mockup",
+          "desc": "You see what your system will look like before we build it."
+        },
+        {
+          "title": "Build",
+          "desc": "We build the system around how your business really works."
+        },
+        {
+          "title": "Setup",
+          "desc": "Go-live, user accounts and import of your Excel or paper data."
+        },
+        {
+          "title": "Training",
+          "desc": "Each team member learns to use it, with videos and a quick guide."
+        },
+        {
+          "title": "Follow-up",
+          "desc": "A follow-up session after launch, then ongoing support if you want it."
+        }
+      ]
+    }
+  },
+  "services": {
+    "meta_title": "Services and solutions",
+    "meta_description": "Free diagnostic, custom system (Essentiel or Pro), setup, training included and support. For shops, SMEs and associations in Morocco.",
+    "title": "Everything to organize your business",
+    "subtitle": "From the first diagnostic to follow-up after launch, we handle it all. You stay in control.",
+    "list_title": "Our services",
+    "list": {
+      "diagnostic": {
+        "title": "Diagnostic",
+        "desc": "A free first meeting to understand how you work today (paper, Excel, WhatsApp), what gets in the way and what you want. You leave with a recommendation and a quote."
+      },
+      "build": {
+        "title": "Design and build",
+        "desc": "Your system is built around how your business really works: sales, stock, cash, credit, deliveries, members, rentals…"
+      },
+      "setup": {
+        "title": "Setup",
+        "desc": "Import of your existing data (Excel or paper), user accounts and roles, installation on your devices."
+      },
+      "training": {
+        "title": "Training",
+        "desc": "Your team learns to use the system, role by role, with videos and a guide. Included in every project."
+      },
+      "support": {
+        "title": "Support and evolution",
+        "desc": "Optional: fixes, small changes, backups and new features, with a monthly plan."
+      }
+    },
+    "compare": {
+      "title": "Essentiel or Pro: side by side",
+      "criteria": "Criteria",
+      "price_value": "From {price} DH",
+      "rows": {
+        "for": "Best for",
+        "tools": "Tools",
+        "users": "Users",
+        "phone": "On a phone",
+        "price": "Price",
+        "training": "Training",
+        "hosting": "Hosting"
+      },
+      "essentiel": {
+        "for": "Small shops, associations, one location",
+        "tools": "Google Sheets, Apps Script, AppSheet",
+        "users": "A small team",
+        "phone": "Yes",
+        "training": "Included",
+        "hosting": "On your Google account"
+      },
+      "pro": {
+        "for": "Growing businesses, several locations",
+        "tools": "Custom web application",
+        "users": "Several roles and areas",
+        "phone": "Yes, installable like an app",
+        "training": "Included",
+        "hosting": "Billed at actual cost"
+      }
+    },
+    "training": {
+      "title": "An independent team from day one",
+      "subtitle": "Training is included in every project. The goal: your team uses the system every day without depending on us.",
+      "items": {
+        "onboarding": {
+          "title": "Onboarding session",
+          "desc": "On site or remote, adapted to each role: owner, manager, staff."
+        },
+        "videos": {
+          "title": "Short videos",
+          "desc": "In Darija or French, one video per key action: recording a sale, closing the till…"
+        },
+        "guide": {
+          "title": "Quick guide",
+          "desc": "A one or two-page guide that stays with the team."
+        },
+        "followup": {
+          "title": "Follow-up session",
+          "desc": "2 to 4 weeks after launch, to fix habits and answer questions."
+        }
+      }
+    },
+    "faq": {
+      "title": "Your questions, answered",
+      "items": [
+        {
+          "q": "How long does a project take?",
+          "a": "It depends on the number of modules and the solution you choose. After the diagnostic, you get a clear schedule with the quote."
+        },
+        {
+          "q": "I’m not comfortable with computers. Is that a problem?",
+          "a": "No. The screens are designed to be simple, and training is included: each team member learns what they need, with videos and a guide."
+        },
+        {
+          "q": "What happens to my Excel or paper data?",
+          "a": "We import it into your new system during setup. You don’t start from scratch."
+        },
+        {
+          "q": "Is my data safe?",
+          "a": "Each user has their own access, based on their role. Backups are part of the support plan."
+        },
+        {
+          "q": "Are there monthly fees?",
+          "a": "Monthly support is optional. For NIDAM Pro, hosting is billed at actual cost. Everything is clearly stated in the quote."
+        },
+        {
+          "q": "Do you have a rate for associations?",
+          "a": "Yes, associations get a reduced rate. Let’s talk about it during the diagnostic."
+        },
+        {
+          "q": "Can my system grow later?",
+          "a": "Yes. We can add modules or features as your business grows."
+        }
+      ]
+    }
+  },
+  "projects": {
+    "meta_title": "Projects",
+    "meta_description": "Management systems used every day by shops and associations in Morocco: point of sale, stock, cash register, rentals, donations.",
+    "title": "Systems used every day",
+    "subtitle": "Every project is built around how the client works. Here are some systems in production.",
+    "screenshot_alt": "Screenshot of {name}, client data blurred",
+    "see_project": "See the project",
+    "tier_essentiel": "NIDAM Essentiel",
+    "tier_pro": "NIDAM Pro",
+    "filter_label": "Filter by sector",
+    "filter_all": "All",
+    "filter_commerce": "Retail",
+    "filter_association": "Association",
+    "back": "All projects",
+    "blur_note": "Client data is blurred.",
+    "story_label": "The project",
+    "section_context": "Context",
+    "section_problem": "The problem",
+    "section_solution": "The solution",
+    "section_features": "Key features",
+    "section_stack": "How it’s built",
+    "stack_intro": "A {tier} solution, built with:",
+    "items": {
+      "electro-zaki": {
+        "name": "Electro Zaki",
+        "sector": "Phones and accessories",
+        "summary": "The management system of a phone shop: point of sale, stock with IMEI tracking, customer credit, repairs and deliveries. Connected to the shop’s online catalogue.",
+        "context": "Electro Zaki is a phone and accessories shop. It sells new and second-hand phones and accessories, and repairs devices.",
+        "problem": "Stock, cash, customer credit, repairs and deliveries were tracked by hand or in separate tools. It was hard to know which phone was sold, to whom, and how much cash was left in the till.",
+        "solution": "A custom management terminal used every day in the shop: point of sale, stock with IMEI numbers, daily cash register, customer credit, repairs, deliveries and suppliers. The stock also feeds the shop’s online catalogue.",
+        "highlights": [
+          {
+            "title": "Point of sale",
+            "desc": "Sale, trade-in, return or order, paid in cash, by transfer or in instalments."
+          },
+          {
+            "title": "IMEI tracking",
+            "desc": "Every phone has its IMEI: you know if it is in stock, sold, reserved or under repair."
+          },
+          {
+            "title": "Daily cash register",
+            "desc": "Open and close the till, with the expected amount calculated automatically."
+          },
+          {
+            "title": "Customer credit",
+            "desc": "Every customer paying in instalments is tracked until the last payment."
+          },
+          {
+            "title": "Repairs and deliveries",
+            "desc": "Repairs and orders to deliver are followed step by step."
+          },
+          {
+            "title": "Connected catalogue site",
+            "desc": "Products in stock appear on the shop’s website, with no double entry."
+          },
+          {
+            "title": "Telegram reports",
+            "desc": "The owner gets key figures and alerts on their phone."
+          },
+          {
+            "title": "Role-based access",
+            "desc": "Owner, manager and staff each have their own access."
+          }
+        ]
+      },
+      "lm3allem": {
+        "name": "Lm3allem Clothing",
+        "sector": "Clothing and suit rental",
+        "summary": "A 3-area platform for a clothing store: the shop, suit sales and rentals, and the owner’s back office. In Arabic, usable on a phone.",
+        "context": "Lm3allem Clothing is a clothing store selling ready-to-wear, with suit sales and rentals.",
+        "problem": "Rentals, returns, deposits and sales were hard to follow on paper, and the owner had no overall view.",
+        "solution": "A 3-area platform, in Arabic and usable on a phone: the shop, suits (sales and rentals) and the owner’s back office. Each employee only sees the areas that concern them.",
+        "highlights": [
+          {
+            "title": "Point of sale",
+            "desc": "Fast sales with sizes and colours, even during an internet outage."
+          },
+          {
+            "title": "Suit rentals",
+            "desc": "Each rental follows its steps, from booking to return, with deposit and payments."
+          },
+          {
+            "title": "Returns",
+            "desc": "Returns are recorded properly; stock and cash update on their own."
+          },
+          {
+            "title": "Cash and credit",
+            "desc": "One till per area, and tracking of customers who pay later."
+          },
+          {
+            "title": "Dashboard",
+            "desc": "The owner sees revenue, expenses and activity at a glance."
+          },
+          {
+            "title": "Permissions",
+            "desc": "The owner decides who can access what, area by area."
+          }
+        ]
+      },
+      "solident": {
+        "name": "Association Solident",
+        "sector": "Oral health association",
+        "summary": "The association’s public website in 3 languages, with donations and campaigns, plus a management area for the team: volunteers, events, tasks and projects.",
+        "context": "Solident is an association of young dentists from northern Morocco that runs dental caravans and prevention campaigns.",
+        "problem": "The association needed a credible online presence for partners and donors, and a shared tool to organise its volunteers’ work.",
+        "solution": "A public website in French, Arabic and English, with donations and campaigns, connected to an admin area and a members area: one tool, one login.",
+        "highlights": [
+          {
+            "title": "Site in 3 languages",
+            "desc": "About, programmes, actions, events and partners, in FR, AR and EN."
+          },
+          {
+            "title": "Donations and campaigns",
+            "desc": "Campaigns and donations tracked, checked by the team."
+          },
+          {
+            "title": "Events and sign-ups",
+            "desc": "Events published with online registration."
+          },
+          {
+            "title": "Volunteers",
+            "desc": "Volunteer applications collected and followed up in one place."
+          },
+          {
+            "title": "Members area",
+            "desc": "Tasks, projects, teams, calendar and inventory for the whole team."
+          },
+          {
+            "title": "Role-based access",
+            "desc": "Admin, treasurer, HR, media and member each have their own access."
+          }
+        ]
+      }
+    },
+    "screenshot_alt_demo": "Screen of the {name} system, with invented data",
+    "demo_note": "Real screens of the system. The names, products and amounts shown are invented."
+  },
+  "about": {
+    "meta_title": "About",
+    "meta_description": "NIDAM means “system” in Arabic. Based in Meknès, we build custom management systems for shops, SMEs and associations in Morocco.",
+    "title": "NIDAM means “system” in Arabic",
+    "subtitle": "We help shops, SMEs and associations in Morocco replace disorder with a clear system their team actually uses.",
+    "story": {
+      "title": "Our story",
+      "paragraphs": [
+        "In Morocco, many shops and associations still run their business with a notebook, an Excel file or a WhatsApp chat. It works, until a sale is forgotten, a customer credit gets lost or the till doesn’t add up.",
+        "NIDAM was founded in Meknès by Oussama. We started with Google Sheets tools for small shops, then built complete web platforms for clients who were growing.",
+        "Today, more than 5 systems designed by NIDAM are used every day in shops and associations. Always with the same idea: a simple tool, made for your business, and a team trained to use it."
+      ]
+    },
+    "name": {
+      "meaning": "Nidam (نظام) means “system”, “order”, “organization”. That is exactly what we bring to our clients."
+    },
+    "logo": {
+      "title": "An emblem inspired by zellige",
+      "subtitle": "Our emblem follows the geometry of Moroccan patterns. Each part has a meaning.",
+      "symbols": [
+        {
+          "title": "The grid",
+          "desc": "At the centre, a structured grid: your business data, finally in order."
+        },
+        {
+          "title": "The diamonds",
+          "desc": "Top and bottom, two zellige-inspired diamonds: NIDAM’s Moroccan roots."
+        },
+        {
+          "title": "The arch and shield",
+          "desc": "A protective shape: a reliable system that holds everything together."
+        },
+        {
+          "title": "Green and navy",
+          "desc": "Green for growth, navy for trust and structure."
+        }
+      ]
+    },
+    "values": {
+      "title": "What guides our work",
+      "items": {
+        "simple": {
+          "title": "Simplicity",
+          "desc": "Clear screens the whole team understands, even without being comfortable with computers."
+        },
+        "custom": {
+          "title": "Custom-built",
+          "desc": "The system adapts to the way you work, not the other way around."
+        },
+        "local": {
+          "title": "Close to you",
+          "desc": "Based in Meknès, we speak Darija, Arabic, French and English, on site or remotely."
+        },
+        "autonomy": {
+          "title": "Independence",
+          "desc": "Training included: your team becomes independent in using the system."
+        }
+      }
+    }
+  },
+  "contact": {
+    "meta_title": "Request a quote",
+    "meta_description": "Tell us about your business and your needs: NIDAM gets back to you on WhatsApp for a free first diagnostic.",
+    "title": "Let’s talk about your business",
+    "subtitle": "Tell us how you work today. We’ll get back to you on WhatsApp for a free first diagnostic.",
+    "form_title": "Quote request",
+    "optional": "optional",
+    "submit": "Send my request",
+    "sending": "Sending…",
+    "fields": {
+      "fullName": "Full name",
+      "organization": "Business or association name",
+      "orgType": "Type of organization",
+      "orgType_placeholder": "Choose…",
+      "phone": "Phone (WhatsApp)",
+      "email": "Email",
+      "currentTools": "How do you manage your business today?",
+      "message": "What you need",
+      "message_placeholder": "E.g. I keep my sales and stock in a notebook and would also like to track customer credit…",
+      "consent": "I agree that NIDAM may use this information to contact me about my request."
+    },
+    "org_types": {
+      "commerce": "Shop / retail",
+      "sme": "SME / company",
+      "association": "Association",
+      "agency": "Agency",
+      "other": "Other"
+    },
+    "tools": {
+      "paper": "Paper / notebook",
+      "excel": "Excel",
+      "whatsapp": "WhatsApp",
+      "software": "Software",
+      "none": "Nothing yet"
+    },
+    "errors": {
+      "name": "Enter your name (2 to 80 characters).",
+      "organization": "120 characters maximum.",
+      "orgType": "Choose a type of organization.",
+      "phone": "Enter a valid number, e.g. 06 12 34 56 78 or +212 6 12 34 56 78.",
+      "email": "This email address is not valid.",
+      "message": "Describe what you need in 10 to 2000 characters.",
+      "consent": "Tick this box so we can contact you."
+    },
+    "toast": {
+      "success_title": "Request sent!",
+      "success_desc": "Thank you. We’ll get back to you on WhatsApp very soon.",
+      "invalid": "Please check the fields in red.",
+      "rate_limited": "You have already sent several requests. Try again later or message us on WhatsApp.",
+      "server": "Sending failed. Try again in a moment or message us on WhatsApp."
+    },
+    "aside": {
+      "title": "Reach us directly",
+      "whatsapp_hint": "The fastest answer",
+      "promise_title": "What happens next",
+      "promises": [
+        "We read your request and contact you on WhatsApp.",
+        "A free first diagnostic of 30 to 60 minutes.",
+        "A clear recommendation and a quote, with no commitment."
+      ]
+    },
+    "privacy_link": "Privacy policy"
+  },
+  "legal": {
+    "updated": "Last updated: {date}",
+    "updated_date": "4 November 2026",
+    "notice": {
+      "meta_title": "Legal notice",
+      "meta_description": "NIDAM website legal notice: publisher, hosting, intellectual property.",
+      "title": "Legal notice",
+      "sections": [
+        {
+          "title": "Publisher",
+          "body": [
+            "This website is published by NIDAM, represented by Oussama, based in Meknès, Morocco.",
+            "Contact: {email} · +212 6 00 63 14 63"
+          ]
+        },
+        {
+          "title": "Publication director",
+          "body": [
+            "Oussama, founder of NIDAM."
+          ]
+        },
+        {
+          "title": "Hosting",
+          "body": [
+            "The website is hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA (vercel.com).",
+            "Quote requests are stored in a database managed by Neon (neon.tech)."
+          ]
+        },
+        {
+          "title": "Intellectual property",
+          "body": [
+            "The NIDAM name, logo, texts and visuals on this website belong to NIDAM. Any reproduction without permission is prohibited.",
+            "Screenshots of client projects are published with their consent. The names, products and amounts shown are invented."
+          ]
+        },
+        {
+          "title": "Prices and information",
+          "body": [
+            "“From” prices are indicative. Every project gets a personalised quote after the diagnostic."
+          ]
+        },
+        {
+          "title": "Personal data",
+          "body": [
+            "How we handle the information sent through the contact form is described in our privacy policy."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "meta_title": "Privacy policy",
+      "meta_description": "How NIDAM collects, uses and protects the information sent through the contact form.",
+      "title": "Privacy policy",
+      "sections": [
+        {
+          "title": "Data controller",
+          "body": [
+            "NIDAM, represented by Oussama, Meknès, Morocco. Contact: {email}."
+          ]
+        },
+        {
+          "title": "Data we collect",
+          "body": [
+            "Through the quote request form: name, organization name, type of organization, phone, email (optional), tools used today, description of your needs and website language.",
+            "To prevent abuse, we also store an encrypted fingerprint of your IP address. The IP address itself is never kept."
+          ]
+        },
+        {
+          "title": "Why we use it",
+          "body": [
+            "Only to answer your request and contact you, by WhatsApp, phone or email. Your data is never sold, rented or used for advertising."
+          ]
+        },
+        {
+          "title": "Legal basis",
+          "body": [
+            "Your consent, given by ticking the box on the form, in accordance with Moroccan Law No. 09-08 on the protection of individuals with regard to the processing of personal data."
+          ]
+        },
+        {
+          "title": "Who can access it",
+          "body": [
+            "Only Oussama, for NIDAM. Our technical providers host or transmit it: Vercel (website hosting), Neon (database) and Telegram (new request notification)."
+          ]
+        },
+        {
+          "title": "How long we keep it",
+          "body": [
+            "12 months after our last exchange if no project starts, then it is deleted."
+          ]
+        },
+        {
+          "title": "Your rights",
+          "body": [
+            "You can ask to access, correct or delete your data, or object to its use, by writing to {email}. We answer within 30 days.",
+            "You can also file a complaint with the CNDP (Moroccan data protection authority, cndp.ma)."
+          ]
+        },
+        {
+          "title": "Cookies",
+          "body": [
+            "The website uses a single technical cookie (NEXT_LOCALE) to remember your language. No advertising or analytics cookies."
+          ]
+        }
+      ]
+    }
+  },
+  "notfound": {
+    "title": "This page doesn’t exist",
+    "subtitle": "The link may be old or mistyped. Here’s where to go next.",
+    "home": "Back to home",
+    "projects": "See our projects"
+  },
+  "cta_section": {
+    "title": "Ready to digitize your business?",
+    "subtitle": "Message us on WhatsApp or request a quote. The first 30-minute diagnostic is free.",
+    "whatsapp_cta": "Write on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Custom management systems for shops, SMEs and associations in Morocco.",
+    "nav_title": "Navigation",
+    "services_title": "Services",
+    "contact_title": "Contact",
+    "service1": "NIDAM Essentiel",
+    "service2": "NIDAM Pro",
+    "service3": "Training and support",
+    "location": "Meknès, Morocco",
+    "email_aria": "Send us an email",
+    "legal_notice": "Legal notice",
+    "legal_privacy": "Privacy policy"
   }
 }

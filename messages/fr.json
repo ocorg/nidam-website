@@ -1,16 +1,635 @@
 {
-  "nav": {
-    "services": "Services",
-    "projects": "Projets",
-    "pricing": "Tarifs",
-    "about": "À propos",
-    "contact": "Contact",
-    "cta": "Démarrer"
+  "meta": {
+    "title": "NIDAM | Votre activité, organisée.",
+    "description": "NIDAM conçoit des systèmes de gestion sur mesure pour les commerces, PME et associations au Maroc : stock, caisse, crédits clients, adhérents. Formation incluse. Basé à Meknès."
   },
-  "hero": {
-    "title": "Digitalisez votre organisation",
-    "subtitle": "Des outils sur-mesure pour associations et TPE marocaines.",
-    "cta_primary": "Commencer maintenant",
-    "cta_secondary": "Voir les projets"
+  "nav": {
+    "projects": "Réalisations",
+    "contact": "Contact",
+    "cta": "Demander un devis",
+    "home_aria": "NIDAM, retour à l’accueil",
+    "main_label": "Navigation principale",
+    "menu_open": "Ouvrir le menu",
+    "menu_close": "Fermer le menu",
+    "lang_label": "Changer de langue",
+    "solutions": "Solutions",
+    "about": "À propos",
+    "skip": "Aller au contenu"
+  },
+  "whatsapp": {
+    "prefill": "Bonjour NIDAM, je souhaite organiser mon activité.",
+    "button_aria": "Nous écrire sur WhatsApp",
+    "label": "WhatsApp"
+  },
+  "home": {
+    "hero": {
+      "subtitle": "NIDAM transforme vos cahiers, fichiers Excel et messages WhatsApp en un système de gestion simple, construit autour de votre activité. Pour les commerces, PME et associations au Maroc.",
+      "title": "Votre entreprise, pilotée par vos données.",
+      "reveal": "Et tout devient clair.",
+      "scraps": {
+        "credit": "Crédit : 350 DH ou 530 ?",
+        "message": "Salam, ma commande est arrivée ?",
+        "till": "Caisse : 1 240 ? 1 420 ?"
+      }
+    },
+    "numbers": {
+      "label": "NIDAM en chiffres",
+      "systems_value": "5+",
+      "systems_label": "systèmes en production",
+      "custom_value": "100 %",
+      "custom_label": "sur mesure",
+      "diagnostic_value": "0 DH",
+      "diagnostic_label": "pour le premier diagnostic"
+    },
+    "pain": {
+      "title": "Fini le cahier, l’Excel fragile et les messages perdus.",
+      "subtitle": "Vous gardez votre façon de travailler. NIDAM la rend claire, rapide et fiable.",
+      "before_title": "Aujourd’hui",
+      "after_title": "Avec NIDAM",
+      "before_items": [
+        "Ventes et stock notés dans un cahier",
+        "Fichiers Excel qui se cassent ou se perdent",
+        "Commandes éparpillées dans WhatsApp",
+        "Crédits clients oubliés",
+        "Caisse comptée à la main chaque soir"
+      ],
+      "after_items": [
+        "Chaque vente enregistrée en quelques secondes",
+        "Stock à jour en temps réel",
+        "Commandes et livraisons suivies au même endroit",
+        "Chaque crédit client suivi jusqu’au paiement",
+        "Caisse du jour calculée automatiquement"
+      ]
+    },
+    "tiers": {
+      "title": "Quelle solution pour vous ?",
+      "subtitle": "Deux offres, toutes les deux sur mesure. Nous vous aidons à choisir pendant le diagnostic gratuit.",
+      "from": "À partir de",
+      "currency": "DH",
+      "for_label": "Pour qui ?",
+      "included": "Inclus dans chaque projet : diagnostic gratuit, installation, import de vos données et formation de votre équipe.",
+      "essentiel": {
+        "name": "NIDAM Essentiel",
+        "tagline": "Simple et rapide, sur les outils Google",
+        "for": "Petits commerces, activités sur un seul site, associations, budgets serrés.",
+        "features": [
+          "Mis en place rapidement",
+          "Basé sur Google Sheets, que vous connaissez déjà",
+          "Fonctionne sur téléphone",
+          "Coût réduit"
+        ]
+      },
+      "pro": {
+        "name": "NIDAM Pro",
+        "tagline": "Votre propre plateforme web",
+        "for": "Entreprises en croissance, avec plusieurs utilisateurs, rôles ou points de vente.",
+        "features": [
+          "Application web sur mesure",
+          "Plusieurs espaces et rôles, avec accès sécurisés",
+          "Rapide, même avec beaucoup de données",
+          "Évolue avec votre activité"
+        ]
+      }
+    },
+    "projects": {
+      "title": "Des systèmes utilisés tous les jours",
+      "subtitle": "Quelques projets en production chez nos clients.",
+      "see_all": "Voir toutes les réalisations"
+    },
+    "process": {
+      "title": "De votre cahier à votre système, en 6 étapes",
+      "subtitle": "Nous vous accompagnons du premier rendez-vous jusqu’après le lancement.",
+      "steps": [
+        {
+          "title": "Diagnostic",
+          "desc": "Nous analysons votre façon de travailler, vos difficultés et vos objectifs. Gratuit."
+        },
+        {
+          "title": "Maquette",
+          "desc": "Vous voyez à quoi ressemblera votre système avant sa construction."
+        },
+        {
+          "title": "Développement",
+          "desc": "Nous construisons le système autour de votre activité réelle."
+        },
+        {
+          "title": "Installation",
+          "desc": "Mise en service, comptes utilisateurs et import de vos données Excel ou papier."
+        },
+        {
+          "title": "Formation",
+          "desc": "Chaque membre de l’équipe apprend à l’utiliser, avec vidéos et guide."
+        },
+        {
+          "title": "Suivi",
+          "desc": "Une séance de suivi après le lancement, puis un support si vous le souhaitez."
+        }
+      ]
+    }
+  },
+  "services": {
+    "meta_title": "Services et solutions",
+    "meta_description": "Diagnostic gratuit, système sur mesure (Essentiel ou Pro), mise en service, formation incluse et support. Pour les commerces, PME et associations au Maroc.",
+    "title": "Tout pour organiser votre activité",
+    "subtitle": "Du premier diagnostic au suivi après le lancement, nous nous occupons de tout. Vous gardez le contrôle.",
+    "list_title": "Nos services",
+    "list": {
+      "diagnostic": {
+        "title": "Diagnostic",
+        "desc": "Un premier rendez-vous gratuit pour comprendre comment vous travaillez (papier, Excel, WhatsApp), ce qui bloque et ce que vous voulez. Vous repartez avec une recommandation et un devis."
+      },
+      "build": {
+        "title": "Conception et développement",
+        "desc": "Votre système est construit autour de votre activité réelle : ventes, stock, caisse, crédits, livraisons, adhérents, locations…"
+      },
+      "setup": {
+        "title": "Mise en service",
+        "desc": "Import de vos données existantes (Excel ou papier), création des comptes et des rôles, installation sur vos appareils."
+      },
+      "training": {
+        "title": "Formation",
+        "desc": "Votre équipe apprend à utiliser le système, rôle par rôle, avec des vidéos et un guide. Incluse dans chaque projet."
+      },
+      "support": {
+        "title": "Support et évolution",
+        "desc": "En option : corrections, petites modifications, sauvegardes et nouvelles fonctionnalités, avec un plan mensuel."
+      }
+    },
+    "compare": {
+      "title": "Essentiel ou Pro : la comparaison",
+      "criteria": "Critère",
+      "price_value": "À partir de {price} DH",
+      "rows": {
+        "for": "Idéal pour",
+        "tools": "Outils",
+        "users": "Utilisateurs",
+        "phone": "Sur téléphone",
+        "price": "Prix",
+        "training": "Formation",
+        "hosting": "Hébergement"
+      },
+      "essentiel": {
+        "for": "Petits commerces, associations, un seul site",
+        "tools": "Google Sheets, Apps Script, AppSheet",
+        "users": "Une petite équipe",
+        "phone": "Oui",
+        "training": "Incluse",
+        "hosting": "Sur votre compte Google"
+      },
+      "pro": {
+        "for": "Entreprises en croissance, plusieurs points de vente",
+        "tools": "Application web sur mesure",
+        "users": "Plusieurs rôles et espaces",
+        "phone": "Oui, installable comme une application",
+        "training": "Incluse",
+        "hosting": "Facturé au coût réel"
+      }
+    },
+    "training": {
+      "title": "Une équipe autonome dès le premier jour",
+      "subtitle": "La formation est incluse dans chaque projet. Le but : que votre équipe utilise le système au quotidien sans dépendre de nous.",
+      "items": {
+        "onboarding": {
+          "title": "Séance de prise en main",
+          "desc": "Sur place ou à distance, adaptée à chaque rôle : propriétaire, gérant, employé."
+        },
+        "videos": {
+          "title": "Vidéos courtes",
+          "desc": "En darija ou en français, une vidéo par action clé : enregistrer une vente, clôturer la caisse…"
+        },
+        "guide": {
+          "title": "Guide pratique",
+          "desc": "Un guide d’une ou deux pages qui reste avec l’équipe."
+        },
+        "followup": {
+          "title": "Séance de suivi",
+          "desc": "2 à 4 semaines après le lancement, pour corriger les habitudes et répondre aux questions."
+        }
+      }
+    },
+    "faq": {
+      "title": "Vos questions, nos réponses",
+      "items": [
+        {
+          "q": "Combien de temps prend un projet ?",
+          "a": "Cela dépend du nombre de modules et de la solution choisie. Après le diagnostic, vous recevez un planning précis avec le devis."
+        },
+        {
+          "q": "Je ne suis pas à l’aise avec l’informatique. Est-ce un problème ?",
+          "a": "Non. Les écrans sont pensés pour être simples, et la formation est incluse : chaque membre de l’équipe apprend ce dont il a besoin, avec des vidéos et un guide."
+        },
+        {
+          "q": "Que deviennent mes données Excel ou papier ?",
+          "a": "Nous les importons dans votre nouveau système lors de la mise en service. Vous ne repartez pas de zéro."
+        },
+        {
+          "q": "Mes données sont-elles en sécurité ?",
+          "a": "Chaque utilisateur a ses propres accès, selon son rôle. Les sauvegardes font partie du plan de support."
+        },
+        {
+          "q": "Y a-t-il des frais chaque mois ?",
+          "a": "Le support mensuel est optionnel. Pour NIDAM Pro, l’hébergement est facturé au coût réel. Tout est indiqué clairement dans le devis."
+        },
+        {
+          "q": "Avez-vous un tarif pour les associations ?",
+          "a": "Oui, les associations bénéficient d’un tarif réduit. Parlons-en pendant le diagnostic."
+        },
+        {
+          "q": "Mon système pourra-t-il évoluer ?",
+          "a": "Oui. Nous pouvons ajouter des modules ou des fonctionnalités au fur et à mesure que votre activité grandit."
+        }
+      ]
+    }
+  },
+  "projects": {
+    "meta_title": "Réalisations",
+    "meta_description": "Des systèmes de gestion utilisés chaque jour par des commerces et des associations au Maroc : point de vente, stock, caisse, locations, dons.",
+    "title": "Des systèmes utilisés tous les jours",
+    "subtitle": "Chaque projet est construit autour de la façon de travailler du client. Voici quelques systèmes en production.",
+    "screenshot_alt": "Capture d’écran de {name}, données client floutées",
+    "see_project": "Voir le projet",
+    "tier_essentiel": "NIDAM Essentiel",
+    "tier_pro": "NIDAM Pro",
+    "filter_label": "Filtrer par secteur",
+    "filter_all": "Tous",
+    "filter_commerce": "Commerce",
+    "filter_association": "Association",
+    "back": "Toutes les réalisations",
+    "blur_note": "Les données du client sont floutées.",
+    "story_label": "Le projet",
+    "section_context": "Le contexte",
+    "section_problem": "Le problème",
+    "section_solution": "La solution",
+    "section_features": "Fonctionnalités clés",
+    "section_stack": "Comment c’est construit",
+    "stack_intro": "Une solution {tier}, construite avec :",
+    "items": {
+      "electro-zaki": {
+        "name": "Electro Zaki",
+        "sector": "Téléphonie et accessoires",
+        "summary": "Le système de gestion d’un magasin de téléphones : caisse et ventes, stock avec suivi IMEI, crédits clients, réparations et livraisons. Relié au site catalogue de la boutique.",
+        "context": "Electro Zaki est un magasin de téléphones et d’accessoires. Il vend des téléphones neufs et d’occasion, des accessoires, et répare des appareils.",
+        "problem": "Le stock, la caisse, les crédits clients, les réparations et les livraisons étaient suivis à la main ou dans des outils séparés. Difficile de savoir quel téléphone était vendu, à qui, et ce qu’il restait en caisse.",
+        "solution": "Un terminal de gestion sur mesure, utilisé chaque jour au magasin : point de vente, stock avec numéro IMEI, caisse du jour, crédits clients, réparations, livraisons et fournisseurs. Le stock alimente aussi le site catalogue de la boutique.",
+        "highlights": [
+          {
+            "title": "Point de vente",
+            "desc": "Vente, échange, retour ou commande, en espèces, par virement ou en plusieurs fois."
+          },
+          {
+            "title": "Suivi IMEI",
+            "desc": "Chaque téléphone a son numéro IMEI : on sait s’il est en stock, vendu, réservé ou en réparation."
+          },
+          {
+            "title": "Caisse du jour",
+            "desc": "Ouverture et clôture de caisse, avec le montant attendu calculé automatiquement."
+          },
+          {
+            "title": "Crédits clients",
+            "desc": "Chaque client qui paie en plusieurs fois est suivi jusqu’au dernier paiement."
+          },
+          {
+            "title": "Réparations et livraisons",
+            "desc": "Les réparations et les commandes à livrer sont suivies étape par étape."
+          },
+          {
+            "title": "Site catalogue relié",
+            "desc": "Les produits en stock apparaissent sur le site de la boutique, sans double saisie."
+          },
+          {
+            "title": "Rapports sur Telegram",
+            "desc": "Le propriétaire reçoit les chiffres clés et les alertes sur son téléphone."
+          },
+          {
+            "title": "Accès par rôle",
+            "desc": "Propriétaire, gérant et employé ont chacun leurs propres accès."
+          }
+        ]
+      },
+      "lm3allem": {
+        "name": "Lm3allem Clothing",
+        "sector": "Prêt-à-porter et location de costumes",
+        "summary": "Une plateforme en 3 espaces pour une boutique de vêtements : le magasin, la vente et location de costumes, et la gestion pour le propriétaire. En arabe, utilisable sur téléphone.",
+        "context": "Lm3allem Clothing est une boutique de vêtements qui vend du prêt-à-porter et propose la vente et la location de costumes.",
+        "problem": "Les locations, les retours, les cautions et les ventes étaient difficiles à suivre sur papier, et le propriétaire n’avait pas de vue d’ensemble.",
+        "solution": "Une plateforme en 3 espaces, en arabe et utilisable sur téléphone : le magasin, les costumes (vente et location) et la gestion pour le propriétaire. Chaque employé n’accède qu’aux espaces qui le concernent.",
+        "highlights": [
+          {
+            "title": "Point de vente",
+            "desc": "Ventes rapides avec tailles et couleurs, même pendant une coupure internet."
+          },
+          {
+            "title": "Location de costumes",
+            "desc": "Chaque location suit ses étapes, de la réservation au retour, avec caution et paiements."
+          },
+          {
+            "title": "Retours",
+            "desc": "Les retours sont enregistrés proprement ; le stock et la caisse se mettent à jour."
+          },
+          {
+            "title": "Caisse et crédits",
+            "desc": "Une caisse par espace, et le suivi des clients qui paient plus tard."
+          },
+          {
+            "title": "Tableau de bord",
+            "desc": "Le propriétaire voit les revenus, les dépenses et l’activité en un coup d’œil."
+          },
+          {
+            "title": "Permissions",
+            "desc": "Le propriétaire choisit qui accède à quoi, espace par espace."
+          }
+        ]
+      },
+      "solident": {
+        "name": "Association Solident",
+        "sector": "Association de santé bucco-dentaire",
+        "summary": "Le site public de l’association en 3 langues, avec dons et campagnes, plus un espace de gestion pour l’équipe : bénévoles, événements, tâches et projets.",
+        "context": "Solident est une association de jeunes chirurgiens-dentistes du nord du Maroc qui organise des caravanes dentaires et des actions de prévention.",
+        "problem": "L’association avait besoin d’une présence en ligne crédible pour ses partenaires et donateurs, et d’un outil commun pour organiser le travail de ses bénévoles.",
+        "solution": "Un site public en français, arabe et anglais, avec dons et campagnes, relié à un espace d’administration et à un espace membres : un seul outil, une seule connexion.",
+        "highlights": [
+          {
+            "title": "Site en 3 langues",
+            "desc": "Présentation, programmes, actions, événements et partenaires, en FR, AR et EN."
+          },
+          {
+            "title": "Dons et campagnes",
+            "desc": "Suivi des campagnes et des dons, vérifiés par l’équipe."
+          },
+          {
+            "title": "Événements et inscriptions",
+            "desc": "Publication des événements et inscriptions en ligne."
+          },
+          {
+            "title": "Bénévoles",
+            "desc": "Les candidatures de bénévoles sont centralisées et suivies."
+          },
+          {
+            "title": "Espace membres",
+            "desc": "Tâches, projets, cellules, agenda et inventaire pour toute l’équipe."
+          },
+          {
+            "title": "Accès par rôle",
+            "desc": "Administrateur, trésorier, RH, média et membre ont chacun leurs accès."
+          }
+        ]
+      }
+    },
+    "screenshot_alt_demo": "Écran du système {name}, avec des données inventées",
+    "demo_note": "Écrans réels du système. Les noms, produits et montants affichés sont inventés."
+  },
+  "about": {
+    "meta_title": "À propos",
+    "meta_description": "NIDAM veut dire « système » en arabe. Basés à Meknès, nous construisons des systèmes de gestion sur mesure pour les commerces, PME et associations au Maroc.",
+    "title": "NIDAM, c’est « système » en arabe",
+    "subtitle": "Nous aidons les commerces, PME et associations du Maroc à remplacer le désordre par un système clair, que leur équipe utilise vraiment.",
+    "story": {
+      "title": "Notre histoire",
+      "paragraphs": [
+        "Au Maroc, beaucoup de commerces et d’associations gèrent encore leur activité avec un cahier, un fichier Excel ou une conversation WhatsApp. Ça fonctionne, jusqu’au jour où une vente est oubliée, un crédit client se perd ou la caisse ne tombe pas juste.",
+        "NIDAM a été fondé à Meknès par Oussama. Nous avons commencé par des outils sur Google Sheets pour de petits commerces, puis construit des plateformes web complètes pour des clients qui grandissaient.",
+        "Aujourd’hui, plus de 5 systèmes conçus par NIDAM sont utilisés chaque jour, dans des magasins et des associations. Toujours avec la même idée : un outil simple, fait pour votre activité, et une équipe formée pour s’en servir."
+      ]
+    },
+    "name": {
+      "meaning": "Nidam (نظام) veut dire « système », « ordre », « organisation ». C’est exactement ce que nous apportons à nos clients."
+    },
+    "logo": {
+      "title": "Un emblème inspiré du zellige",
+      "subtitle": "Notre emblème reprend la géométrie des motifs marocains. Chaque élément a un sens.",
+      "symbols": [
+        {
+          "title": "La grille",
+          "desc": "Au centre, une grille structurée : les données de votre activité, enfin rangées."
+        },
+        {
+          "title": "Les losanges",
+          "desc": "En haut et en bas, deux losanges inspirés du zellige : l’ancrage marocain de NIDAM."
+        },
+        {
+          "title": "L’arche et le bouclier",
+          "desc": "Une silhouette qui protège : un système fiable qui tient tout ensemble."
+        },
+        {
+          "title": "Le vert et le bleu",
+          "desc": "Le vert pour la croissance, le bleu marine pour la confiance et la structure."
+        }
+      ]
+    },
+    "values": {
+      "title": "Ce qui guide notre travail",
+      "items": {
+        "simple": {
+          "title": "Simplicité",
+          "desc": "Des écrans clairs que toute l’équipe comprend, même sans être à l’aise avec l’informatique."
+        },
+        "custom": {
+          "title": "Sur mesure",
+          "desc": "Le système s’adapte à votre façon de travailler, pas l’inverse."
+        },
+        "local": {
+          "title": "Proximité",
+          "desc": "Basés à Meknès, nous parlons darija, arabe, français et anglais, sur place ou à distance."
+        },
+        "autonomy": {
+          "title": "Autonomie",
+          "desc": "Formation incluse : votre équipe devient indépendante dans l’utilisation du système."
+        }
+      }
+    }
+  },
+  "contact": {
+    "meta_title": "Demander un devis",
+    "meta_description": "Décrivez votre activité et votre besoin : NIDAM vous recontacte sur WhatsApp pour un premier diagnostic gratuit.",
+    "title": "Parlons de votre activité",
+    "subtitle": "Décrivez-nous comment vous travaillez aujourd’hui. Nous vous recontactons sur WhatsApp pour un premier diagnostic gratuit.",
+    "form_title": "Demande de devis",
+    "optional": "facultatif",
+    "submit": "Envoyer ma demande",
+    "sending": "Envoi en cours…",
+    "fields": {
+      "fullName": "Nom complet",
+      "organization": "Nom de votre entreprise ou association",
+      "orgType": "Type d’organisation",
+      "orgType_placeholder": "Choisissez…",
+      "phone": "Téléphone (WhatsApp)",
+      "email": "Email",
+      "currentTools": "Comment gérez-vous votre activité aujourd’hui ?",
+      "message": "Votre besoin",
+      "message_placeholder": "Ex. : je tiens mes ventes et mon stock dans un cahier, je voudrais suivre aussi les crédits clients…",
+      "consent": "J’accepte que NIDAM utilise ces informations pour me recontacter au sujet de ma demande."
+    },
+    "org_types": {
+      "commerce": "Commerce / boutique",
+      "sme": "PME / entreprise",
+      "association": "Association",
+      "agency": "Agence",
+      "other": "Autre"
+    },
+    "tools": {
+      "paper": "Papier / cahier",
+      "excel": "Excel",
+      "whatsapp": "WhatsApp",
+      "software": "Un logiciel",
+      "none": "Rien pour l’instant"
+    },
+    "errors": {
+      "name": "Entrez votre nom (2 à 80 caractères).",
+      "organization": "120 caractères maximum.",
+      "orgType": "Choisissez un type d’organisation.",
+      "phone": "Entrez un numéro valide, ex. 06 12 34 56 78 ou +212 6 12 34 56 78.",
+      "email": "Cette adresse email n’est pas valide.",
+      "message": "Décrivez votre besoin en 10 à 2000 caractères.",
+      "consent": "Cochez cette case pour que nous puissions vous recontacter."
+    },
+    "toast": {
+      "success_title": "Demande envoyée !",
+      "success_desc": "Merci. Nous vous recontactons très vite sur WhatsApp.",
+      "invalid": "Vérifiez les champs en rouge.",
+      "rate_limited": "Vous avez déjà envoyé plusieurs demandes. Réessayez plus tard ou écrivez-nous sur WhatsApp.",
+      "server": "L’envoi a échoué. Réessayez dans un instant ou écrivez-nous sur WhatsApp."
+    },
+    "aside": {
+      "title": "Nous joindre directement",
+      "whatsapp_hint": "La réponse la plus rapide",
+      "promise_title": "Ce qui se passe ensuite",
+      "promises": [
+        "Nous lisons votre demande et vous recontactons sur WhatsApp.",
+        "Un premier diagnostic gratuit de 30 à 60 minutes.",
+        "Une recommandation claire et un devis, sans engagement."
+      ]
+    },
+    "privacy_link": "Politique de confidentialité"
+  },
+  "legal": {
+    "updated": "Dernière mise à jour : {date}",
+    "updated_date": "4 novembre 2026",
+    "notice": {
+      "meta_title": "Mentions légales",
+      "meta_description": "Mentions légales du site NIDAM : éditeur, hébergement, propriété intellectuelle.",
+      "title": "Mentions légales",
+      "sections": [
+        {
+          "title": "Éditeur du site",
+          "body": [
+            "Ce site est édité par NIDAM, représenté par Oussama, basé à Meknès, Maroc.",
+            "Contact : {email} · +212 6 00 63 14 63"
+          ]
+        },
+        {
+          "title": "Directeur de la publication",
+          "body": [
+            "Oussama, fondateur de NIDAM."
+          ]
+        },
+        {
+          "title": "Hébergement",
+          "body": [
+            "Le site est hébergé par Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA (vercel.com).",
+            "Les demandes de devis sont stockées dans une base de données gérée par Neon (neon.tech)."
+          ]
+        },
+        {
+          "title": "Propriété intellectuelle",
+          "body": [
+            "Le nom NIDAM, le logo, les textes et les visuels de ce site appartiennent à NIDAM. Toute reproduction sans autorisation est interdite.",
+            "Les captures d’écran des projets clients sont publiées avec leur accord. Les noms, produits et montants affichés y sont inventés."
+          ]
+        },
+        {
+          "title": "Prix et informations",
+          "body": [
+            "Les prix affichés « à partir de » sont indicatifs. Chaque projet fait l’objet d’un devis personnalisé après le diagnostic."
+          ]
+        },
+        {
+          "title": "Données personnelles",
+          "body": [
+            "Le traitement des informations envoyées par le formulaire de contact est décrit dans notre politique de confidentialité."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "meta_title": "Politique de confidentialité",
+      "meta_description": "Comment NIDAM collecte, utilise et protège les informations envoyées par le formulaire de contact.",
+      "title": "Politique de confidentialité",
+      "sections": [
+        {
+          "title": "Responsable du traitement",
+          "body": [
+            "NIDAM, représenté par Oussama, Meknès, Maroc. Contact : {email}."
+          ]
+        },
+        {
+          "title": "Données collectées",
+          "body": [
+            "Par le formulaire de demande de devis : nom, nom de l’organisation, type d’organisation, téléphone, email (facultatif), outils utilisés aujourd’hui, description du besoin et langue du site.",
+            "Pour limiter les abus, nous enregistrons aussi une empreinte chiffrée de votre adresse IP. L’adresse IP elle-même n’est jamais conservée."
+          ]
+        },
+        {
+          "title": "Pourquoi nous les utilisons",
+          "body": [
+            "Uniquement pour répondre à votre demande et vous recontacter, par WhatsApp, téléphone ou email. Vos données ne sont ni vendues, ni louées, ni utilisées pour de la publicité."
+          ]
+        },
+        {
+          "title": "Base légale",
+          "body": [
+            "Votre consentement, donné en cochant la case du formulaire, conformément à la loi n° 09-08 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel."
+          ]
+        },
+        {
+          "title": "Qui peut y accéder",
+          "body": [
+            "Seul Oussama, pour NIDAM. Nos prestataires techniques les hébergent ou les transmettent : Vercel (hébergement du site), Neon (base de données) et Telegram (notification d’une nouvelle demande)."
+          ]
+        },
+        {
+          "title": "Durée de conservation",
+          "body": [
+            "12 mois après notre dernier échange si aucun projet n’est engagé, puis suppression."
+          ]
+        },
+        {
+          "title": "Vos droits",
+          "body": [
+            "Vous pouvez demander à accéder à vos données, les corriger, les supprimer ou vous opposer à leur traitement en écrivant à {email}. Nous répondons sous 30 jours.",
+            "Vous pouvez aussi adresser une réclamation à la CNDP (Commission nationale de contrôle de la protection des données à caractère personnel, cndp.ma)."
+          ]
+        },
+        {
+          "title": "Cookies",
+          "body": [
+            "Le site utilise un seul cookie technique (NEXT_LOCALE) pour mémoriser votre langue. Aucun cookie publicitaire ni de mesure d’audience."
+          ]
+        }
+      ]
+    }
+  },
+  "notfound": {
+    "title": "Cette page n’existe pas",
+    "subtitle": "Le lien est peut-être ancien ou mal écrit. Voici où aller ensuite.",
+    "home": "Retour à l’accueil",
+    "projects": "Voir nos réalisations"
+  },
+  "cta_section": {
+    "title": "Prêt à digitaliser votre activité ?",
+    "subtitle": "Écrivez-nous sur WhatsApp ou demandez un devis. Le premier diagnostic de 30 minutes est gratuit.",
+    "whatsapp_cta": "Écrire sur WhatsApp"
+  },
+  "footer": {
+    "tagline": "Des systèmes de gestion sur mesure pour les commerces, PME et associations au Maroc.",
+    "nav_title": "Navigation",
+    "services_title": "Services",
+    "contact_title": "Contact",
+    "service1": "NIDAM Essentiel",
+    "service2": "NIDAM Pro",
+    "service3": "Formation et accompagnement",
+    "location": "Meknès, Maroc",
+    "email_aria": "Nous envoyer un email",
+    "legal_notice": "Mentions légales",
+    "legal_privacy": "Politique de confidentialité"
   }
 }
