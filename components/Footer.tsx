@@ -28,7 +28,7 @@ export default function Footer() {
           <div>
             <h2 className={heading}>{t('services_title')}</h2>
             <ul>
-              {(['service1', 'service2', 'service3'] as const).map((key) => (
+              {(['service1', 'service2', 'service3', 'service4'] as const).map((key) => (
                 <li key={key} className="py-1 text-lg text-nidam-navy">{t(key)}</li>
               ))}
             </ul>

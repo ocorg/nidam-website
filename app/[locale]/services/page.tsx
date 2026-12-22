@@ -11,7 +11,7 @@ import ZelligePattern from '@/components/ui/ZelligePattern';
 import Tiers from '@/components/sections/Tiers';
 import Process from '@/components/sections/Process';
 import CTASection from '@/components/sections/CTASection';
-import { PRICING, formatPrice } from '@/content/pricing';
+import { PRICING, formatPrice, type Tier } from '@/content/pricing';
 import { getProject } from '@/content/projects';
 import { pageMetadata } from '@/lib/metadata';
 
@@ -28,17 +28,19 @@ const SERVICES = [
 ] as const;
 
 const TRAINING = ['onboarding', 'videos', 'guide', 'followup'] as const;
-const COMPARE_ROWS = ['for', 'tools', 'users', 'phone', 'price', 'training', 'hosting'] as const;
+const COMPARE_ROWS = ['for', 'tools', 'users', 'phone', 'internet', 'updates', 'price', 'training', 'hosting'] as const;
+const COMPARE_TIERS = ['essentiel', 'local', 'pro'] as const;
 
 export default function ServicesPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: l } = use(params);
   setRequestLocale(l);
   const t = useTranslations('services');
+  const tTiers = useTranslations('home.tiers');
   const locale = useLocale();
   const faq = t.raw('faq.items') as { q: string; a: string }[];
   const phone = getProject('electro-zaki')!.shots.mobile!;
 
-  const cell = (tier: 'essentiel' | 'pro', row: (typeof COMPARE_ROWS)[number]) =>
+  const cell = (tier: Tier, row: (typeof COMPARE_ROWS)[number]) =>
     row === 'price'
       ? t('compare.price_value', { price: formatPrice(PRICING[tier].from, locale) })
       : t(`compare.${tier}.${row}`);
@@ -77,20 +79,23 @@ export default function ServicesPage({ params }: { params: Promise<{ locale: str
       <section aria-labelledby="compare-title" className="bg-white pb-20 md:pb-32">
         <Reveal className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
           <h2 id="compare-title" className="mb-8 text-2xl font-semibold tracking-[-0.02em] text-nidam-navy sm:text-3xl">{t('compare.title')}</h2>
-          <table className="w-full table-fixed text-sm sm:text-base lg:text-lg">
-            <thead>
-              <tr>
-                <th scope="col" className="w-[28%] pb-4 text-start"><span className="sr-only">{t('compare.criteria')}</span></th>
-                <th scope="col" className="px-3 pb-4 text-start font-semibold text-nidam-navy sm:px-6">NIDAM Essentiel</th>
-                <th scope="col" className="rounded-t-[12px] bg-nidam-green-soft px-3 pb-4 pt-4 text-start font-semibold text-nidam-navy sm:px-6">NIDAM Pro</th>
+          {/* Phones: each criterion gets its own line above the three answers. The roles keep it a table for screen readers. */}
+          <table role="table" className="block w-full table-fixed text-sm sm:table sm:text-base lg:text-lg">
+            <thead role="rowgroup" className="block sm:table-header-group">
+              <tr role="row" className="grid grid-cols-3 sm:table-row">
+                <th role="columnheader" scope="col" className="sr-only text-start sm:not-sr-only sm:w-[19%] sm:pb-4"><span className="sr-only">{t('compare.criteria')}</span></th>
+                {COMPARE_TIERS.map((tier) => (
+                  <th key={tier} role="columnheader" scope="col" className={`px-2 pb-4 pt-4 text-start align-top font-semibold text-nidam-navy sm:px-5 ${tier === 'pro' ? 'rounded-t-[12px] bg-nidam-green-soft' : ''}`}>{tTiers(`${tier}.name`)}</th>
+                ))}
               </tr>
             </thead>
-            <tbody>
+            <tbody role="rowgroup" className="block sm:table-row-group">
               {COMPARE_ROWS.map((row) => (
-                <tr key={row} className="group align-top">
-                  <th scope="row" className="py-3.5 pe-3 text-start font-normal text-nidam-muted sm:py-4">{t(`compare.rows.${row}`)}</th>
-                  <td className="break-words px-3 py-3.5 text-nidam-navy sm:px-6 sm:py-4">{cell('essentiel', row)}</td>
-                  <td className="break-words bg-nidam-green-soft px-3 py-3.5 text-nidam-navy group-last:rounded-b-[12px] group-last:pb-6 sm:px-6 sm:py-4">{cell('pro', row)}</td>
+                <tr key={row} role="row" className="group grid grid-cols-3 align-top sm:table-row">
+                  <th role="rowheader" scope="row" className="col-span-3 px-2 pb-1 pt-5 text-start font-normal text-nidam-muted sm:py-4 sm:pe-3 sm:ps-0">{t(`compare.rows.${row}`)}</th>
+                  {COMPARE_TIERS.map((tier) => (
+                    <td key={tier} role="cell" className={`hyphens-auto break-words px-2 py-3 text-nidam-navy max-[380px]:text-[0.8125rem] sm:px-5 sm:py-4 ${tier === 'pro' ? 'rounded-[8px] bg-nidam-green-soft sm:rounded-none sm:group-last:rounded-b-[12px] sm:group-last:pb-6' : ''}`}>{cell(tier, row)}</td>
+                  ))}
                 </tr>
               ))}
             </tbody>
